@@ -198,10 +198,10 @@ class Plugnmeet_Public {
 		$class         = new Plugnmeet_RoomPage();
 		$roomInfo      = $class->getRoomById( $id );
 		$room_metadata = json_decode( $roomInfo->room_metadata, true );
-		[ $jsFiles, $cssFiles, $assetsPath ] = $this->getClientFiles();
+		[ $jsFiles, $cssFiles, $assetsPath, $serverUrl ] = $this->getClientFiles();
 
 		$custom_design_params = isset( $room_metadata['custom_design'] ) ? $room_metadata['custom_design'] : [];
-		$jsOptions            = $this->getJsOptions( $custom_design_params, $assetsPath );
+		$jsOptions            = $this->getJsOptions( $custom_design_params, $assetsPath, $serverUrl );
 
 		require plugin_dir_path( dirname( __FILE__ ) ) . 'public/partials/plugnmeet-public-display-client.php';
 
@@ -215,14 +215,17 @@ class Plugnmeet_Public {
 			if ( ! class_exists( "plugNmeetConnect" ) ) {
 				require PLUGNMEET_ROOT_PATH . '/helpers/plugNmeetConnect.php';
 			}
-			$connect    = new plugNmeetConnect( $setting_params );
-			$files      = $connect->getClientFiles();
-			$jsFiles    = $files->getJSFiles() ?? [];
-			$cssFiles   = $files->getCSSFiles() ?? [];
-			$assetsPath = rtrim( trim( (string) $setting_params->plugnmeet_server_url ), "/" ) . "/assets";
-			if ( ! empty( $files->getStaticAssetsPath() ) ) {
-				$assetsPath = $files->getStaticAssetsPath();
-			}
+			$connect  = new plugNmeetConnect( $setting_params );
+			$files    = $connect->getClientFiles();
+			$jsFiles  = $files->getJSFiles() ?? [];
+			$cssFiles = $files->getCSSFiles() ?? [];
+
+			// Prefer the values returned by the API; fall back to the configured server URL.
+			$apiServerUrl = trim( (string) $files->getServerUrl() );
+			$serverUrl    = '' !== $apiServerUrl ? $apiServerUrl : rtrim( trim( (string) $setting_params->plugnmeet_server_url ), "/" );
+
+			$apiAssetsPath = trim( (string) $files->getStaticAssetsPath() );
+			$assetsPath    = '' !== $apiAssetsPath ? $apiAssetsPath : rtrim( $serverUrl, "/" ) . "/assets";
 		} else {
 			$clientPath = PLUGNMEET_ROOT_PATH . "/public/client/dist/assets";
 			$js_dir     = $clientPath . "/js";
@@ -234,16 +237,17 @@ class Plugnmeet_Public {
 			$jsFiles    = $js_scan ? array_values( preg_grep( '~\.(js)$~', $js_scan ) ) : [];
 			$cssFiles   = $css_scan ? array_values( preg_grep( '~\.(css)$~', $css_scan ) ) : [];
 			$assetsPath = plugins_url( 'public/client/dist/assets', PLUGNMEET_BASE_NAME );
+			$serverUrl  = rtrim( trim( (string) $setting_params->plugnmeet_server_url ), "/" );
 		}
 
-		return [ $jsFiles, $cssFiles, $assetsPath ];
+		return [ $jsFiles, $cssFiles, $assetsPath, $serverUrl ];
 	}
 
-	private function getJsOptions( $custom_design_params, $assetsPath ) {
+	private function getJsOptions( $custom_design_params, $assetsPath, $serverUrl ) {
 		$config = $this->setting_params;
 
 		$plugNmeetConfig = [
-			'serverUrl'                    => esc_url_raw( trim( (string) $config->plugnmeet_server_url ) ),
+			'serverUrl'                    => esc_url_raw( $serverUrl ),
 			'staticAssetsPath'             => esc_url_raw( $assetsPath ),
 			'enableDynacast'               => filter_var( $config->enable_dynacast, FILTER_VALIDATE_BOOLEAN ),
 			'enableSimulcast'              => filter_var( $config->enable_simulcast, FILTER_VALIDATE_BOOLEAN ),
