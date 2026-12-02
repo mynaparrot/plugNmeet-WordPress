@@ -634,7 +634,7 @@ class Plugnmeet_SettingsPage {
 
 		add_settings_field(
 			'ai_allow_web_fetch_global',
-			__( 'Allow web fetch globally', 'plugnmeet' ),
+			__( 'Allow knowledge sources', 'plugnmeet' ),
 			[ $this, 'labeledSelectCallBack' ],
 			'plugnmeet-settings',
 			'plugnmeet_settings_ai_agent_section',

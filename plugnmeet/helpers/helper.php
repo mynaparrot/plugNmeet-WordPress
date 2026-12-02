@@ -15,6 +15,11 @@ require_once plugin_dir_path( __FILE__ ) . 'plugnmeet-help-texts.php';
 
 class PlugnmeetHelper {
 
+	// Knowledge sources the plugNmeet server downloads itself: files and URLs share one limit.
+	public const MAX_KNOWLEDGE_SOURCES     = 20;
+	public const MAX_KNOWLEDGE_FILE_BYTES  = 10485760;
+	public const KNOWLEDGE_FILE_EXTENSIONS = array( 'pdf', 'doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx', 'png', 'jpg', 'jpeg', 'webp', 'txt', 'md' );
+
 	public static $roomMetadataItems = [
 		'room_features',
 		'recording_features',
@@ -107,6 +112,20 @@ class PlugnmeetHelper {
 			'for' => array()
 		),
 		'hr'       => array(),
+		'ul'       => array(
+			'id'    => array(),
+			'class' => array()
+		),
+		'li'       => array(
+			'class' => array()
+		),
+		'img'      => array(
+			'src'    => array(),
+			'alt'    => array(),
+			'class'  => array(),
+			'width'  => array(),
+			'height' => array()
+		),
 	);
 
 	public static function get_room_url( $room_id ) {
@@ -168,6 +187,9 @@ class PlugnmeetHelper {
 
 				if ( $item["type"] === "section" ) {
 					$html .= '<tr' . ( '' === $rowClass ? ' class="pnm-subsection-title"' : ' class="pnm-subsection-title ' . esc_attr( $item['row_class'] ) . '"' ) . '><th scope="row" colspan="2">' . esc_html( $item['label'] ) . '</th></tr>';
+					if ( ! empty( $item['description'] ) ) {
+						$html .= '<tr' . ( '' === $rowClass ? ' class="pnm-subsection-description"' : ' class="pnm-subsection-description ' . esc_attr( $item['row_class'] ) . '"' ) . '><td colspan="2"><p class="description">' . esc_html( $item['description'] ) . '</p></td></tr>';
+					}
 				} elseif ( $item["type"] === "raw" ) {
 					$html .= $item['html'];
 				} elseif ( $item["type"] === "select" ) {
@@ -223,6 +245,15 @@ class PlugnmeetHelper {
 					$html .= '<textarea id="' . esc_attr( $fieldId ) . '" name="' . esc_attr( $fieldName ) . '[' . esc_attr( $key ) . ']" class="' . esc_attr( $class ) . '"' . $rows . $placeholder . '>' . esc_attr( $value ) . '</textarea>';
 					$html .= $helpText;
 					$html .= '</td></tr>';
+				} elseif ( $item["type"] === "knowledge_files" ) {
+					$ids = isset( $data[ $key ] ) && is_array( $data[ $key ] ) ? $data[ $key ] : array();
+
+					$html .= '<tr' . $rowClass . '>';
+					$html .= '<th scope="row"><label for="' . esc_attr( $fieldId ) . '">' . esc_attr( $item['label'] ) . '</label></th>';
+					$html .= '<td>';
+					$html .= self::knowledgeFilesHtml( $fieldId, $fieldName . '[' . $key . ']', $ids, (string) ( $data['allowed_knowledge_urls'] ?? '' ) );
+					$html .= $helpText;
+					$html .= '</td></tr>';
 				}
 			}
 		}
@@ -232,6 +263,58 @@ class PlugnmeetHelper {
 		}
 
 		return wp_kses( $html, self::$allowedHtml );
+	}
+
+	/**
+	 * Media Library picker markup. The current selection is rendered here so it
+	 * is visible before the admin script runs.
+	 */
+	private static function knowledgeFilesHtml( string $fieldId, string $inputName, array $ids, string $urlsValue ) {
+		$rows = array();
+		foreach ( array_slice( array_values( array_unique( array_map( 'absint', $ids ) ) ), 0, self::MAX_KNOWLEDGE_SOURCES ) as $id ) {
+			if ( $id ) {
+				$rows[] = self::knowledgeFileRowHtml( $id, $inputName . '[]' );
+			}
+		}
+
+		$count = count( $rows ) + count( self::parseKnowledgeUrlLines( $urlsValue ) );
+
+		return '<div class="pnm-knowledge-files">'
+			. '<ul class="pnm-knowledge-file-list">' . implode( '', $rows ) . '</ul>'
+			. '<button type="button" class="button pnm-knowledge-add-files" id="' . esc_attr( $fieldId ) . '">' . esc_html__( 'Add files', 'plugnmeet' ) . '</button>'
+			. '<p class="description pnm-knowledge-counter">' . esc_html( self::knowledgeCounterText( $count ) ) . '</p>'
+			. '</div>';
+	}
+
+	private static function knowledgeFileRowHtml( $attachmentId, string $inputName ) {
+		$input  = '<input type="hidden" name="' . esc_attr( $inputName ) . '" value="' . esc_attr( $attachmentId ) . '">';
+		$remove = '<button type="button" class="button-link pnm-knowledge-file-remove">' . esc_html__( 'Remove', 'plugnmeet' ) . '</button>';
+
+		if ( 'missing' === self::knowledge_file_problem( $attachmentId ) ) {
+			return '<li class="pnm-knowledge-file pnm-knowledge-file-missing">'
+				. '<span class="pnm-knowledge-file-name">' . esc_html__( 'This file no longer exists', 'plugnmeet' ) . '</span>'
+				. $remove . $input . '</li>';
+		}
+
+		$path  = get_attached_file( $attachmentId );
+		$name  = get_the_title( $attachmentId ) ?: wp_basename( $path );
+		$size  = $path ? @filesize( $path ) : false;
+		$thumb = wp_attachment_is_image( $attachmentId ) ? wp_get_attachment_image_src( $attachmentId, 'thumbnail' ) : null;
+
+		if ( ! empty( $thumb[0] ) ) {
+			$icon = '<img class="pnm-knowledge-file-thumb" src="' . esc_url( $thumb[0] ) . '" alt="" width="' . (int) $thumb[1] . '" height="' . (int) $thumb[2] . '">';
+		} else {
+			$icon = '<span class="pnm-knowledge-file-ext">' . esc_html( strtoupper( pathinfo( $path, PATHINFO_EXTENSION ) ) ) . '</span>';
+		}
+
+		return '<li class="pnm-knowledge-file">' . $icon
+			. '<span class="pnm-knowledge-file-name">' . esc_html( $name ) . '</span>'
+			. ( false !== $size ? '<span class="pnm-knowledge-file-size">' . esc_html( size_format( $size ) ) . '</span>' : '' )
+			. $remove . $input . '</li>';
+	}
+
+	private static function knowledgeCounterText( int $count ) {
+		return sprintf( __( '%1$d of %2$d sources', 'plugnmeet' ), $count, self::MAX_KNOWLEDGE_SOURCES );
 	}
 
 	public static function getRoomFeatures( $room_features ) {
@@ -1201,6 +1284,30 @@ class PlugnmeetHelper {
 			);
 		}
 
+		$knowledge = array();
+		if ( ! empty( $settings['ai_allow_web_fetch_global'] ) ) {
+			$knowledge = array(
+				'knowledge_section'      => array(
+					'type'        => 'section',
+					'row_class'   => 'pnm-ai-agent-detail',
+					'label'       => __( 'Knowledge sources', 'plugnmeet' ),
+					'description' => __( 'The AI agent reads these files and pages during the session and grounds its answers in them. Without any source it answers mostly from its general training knowledge.', 'plugnmeet' ),
+				),
+				'knowledge_file_ids'     => array(
+					'label'     => __( 'Knowledge files', 'plugnmeet' ),
+					'type'      => 'knowledge_files',
+					'row_class' => 'pnm-ai-agent-detail',
+				),
+				'allowed_knowledge_urls' => array(
+					'label'     => __( 'Knowledge URLs', 'plugnmeet' ),
+					'default'   => '',
+					'rows'      => 3,
+					'type'      => 'textarea',
+					'row_class' => 'pnm-ai-agent-detail',
+				),
+			);
+		}
+
 		$fields = array_merge( $fields, array(
 			'preset_template'     => array(
 				'label'     => __( 'Preset instructions', 'plugnmeet' ),
@@ -1237,7 +1344,7 @@ class PlugnmeetHelper {
 				'type'      => 'number',
 				'row_class' => 'pnm-ai-agent-detail',
 			),
-		) );
+		), $knowledge );
 
 		$fields = array_merge( $fields, array(
 			'language_section'           => array(
@@ -1325,23 +1432,6 @@ class PlugnmeetHelper {
 				'row_class' => 'pnm-ai-agent-detail',
 			),
 		);
-
-		if ( ! empty( $settings['ai_allow_web_fetch_global'] ) ) {
-			$workspace['allow_web_fetch']        = array(
-				'label'     => __( 'Allow web fetch', 'plugnmeet' ),
-				'options'   => self::yesNoOptions(),
-				'selected'  => 0,
-				'type'      => 'select',
-				'row_class' => 'pnm-ai-agent-detail',
-			);
-			$workspace['allowed_knowledge_urls'] = array(
-				'label'     => __( 'Knowledge URLs', 'plugnmeet' ),
-				'default'   => '',
-				'rows'      => 3,
-				'type'      => 'textarea',
-				'row_class' => 'pnm-ai-agent-detail',
-			);
-		}
 
 		if ( self::hasEnabledMcpServer( $settings ) ) {
 			$workspace['enable_mcp_servers'] = array(
@@ -1587,13 +1677,19 @@ class PlugnmeetHelper {
 			$ai[ $key ] = ! isset( $ai[ $key ] ) || ! empty( $ai[ $key ] );
 		}
 
-		if ( ! empty( $settings['ai_allow_web_fetch_global'] ) && ! empty( $ai['allow_web_fetch'] ) ) {
-			$ai['allow_web_fetch']        = true;
-			$ai['allowed_knowledge_urls'] = self::parseUrlList( $ai['allowed_knowledge_urls'] ?? '' );
-		} else {
-			$ai['allow_web_fetch']        = false;
-			$ai['allowed_knowledge_urls'] = array();
+		// Knowledge sources: selected Media Library files first, then the URL lines.
+		$knowledge_urls = array();
+		if ( ! empty( $settings['ai_allow_web_fetch_global'] ) ) {
+			$file_ids       = isset( $ai['knowledge_file_ids'] ) && is_array( $ai['knowledge_file_ids'] ) ? $ai['knowledge_file_ids'] : array();
+			$knowledge_urls = self::serverReadableKnowledgeUrls( array_merge(
+				self::knowledge_file_urls( $file_ids ),
+				self::parseKnowledgeUrlLines( $ai['allowed_knowledge_urls'] ?? '' )
+			) );
 		}
+		unset( $ai['knowledge_file_ids'] );
+
+		$ai['allow_web_fetch']        = ! empty( $knowledge_urls );
+		$ai['allowed_knowledge_urls'] = $knowledge_urls;
 
 		$ai['topic_anchor_interval_turns'] = (int) max( 3, min( 12, (int) ( $ai['topic_anchor_interval_turns'] ?? 6 ) ) );
 		$speaking_rate                     = (float) ( $ai['speaking_rate'] ?? 1.0 );
@@ -1824,24 +1920,166 @@ class PlugnmeetHelper {
 	}
 
 	/**
-	 * Keep only unique and valid https knowledge URLs.
-	 *
-	 * @param mixed $value Raw value.
-	 *
-	 * @return array
+	 * Candidate knowledge URLs from the textarea, one per line.
 	 */
-	private static function parseUrlList( $value ) {
+	private static function parseKnowledgeUrlLines( $value ) {
 		$items = is_array( $value ) ? $value : preg_split( '/[\r\n]+/', (string) $value );
 		$urls  = array();
 
 		foreach ( $items as $item ) {
 			$item = trim( (string) $item );
-			if ( str_starts_with( $item, 'https://' ) && mb_strlen( $item ) <= 1024 && ! in_array( $item, $urls, true ) ) {
+			if ( '' !== $item && ! in_array( $item, $urls, true ) ) {
 				$urls[] = $item;
 			}
 		}
 
-		return array_slice( $urls, 0, 32 );
+		return $urls;
+	}
+
+	/**
+	 * Keep only sources the plugNmeet server can download, capped at the shared limit.
+	 */
+	private static function serverReadableKnowledgeUrls( array $urls ) {
+		$readable = array();
+
+		foreach ( $urls as $url ) {
+			if ( in_array( $url, $readable, true ) ) {
+				continue;
+			}
+			if ( ! self::is_server_readable_url( $url ) ) {
+				error_log( 'plugnmeet: knowledge source skipped, the server cannot fetch it: ' . $url );
+				continue;
+			}
+			$readable[] = $url;
+			if ( count( $readable ) >= self::MAX_KNOWLEDGE_SOURCES ) {
+				break;
+			}
+		}
+
+		return $readable;
+	}
+
+	/**
+	 * Empty string when the attachment can be used as a knowledge source,
+	 * otherwise 'missing', 'type' or 'size'.
+	 */
+	public static function knowledge_file_problem( $attachment_id ) {
+		$attachment_id = absint( $attachment_id );
+		$path          = $attachment_id ? get_attached_file( $attachment_id ) : '';
+
+		if ( ! $path || 'attachment' !== get_post_type( $attachment_id ) ) {
+			return 'missing';
+		}
+		if ( ! in_array( strtolower( pathinfo( $path, PATHINFO_EXTENSION ) ), self::KNOWLEDGE_FILE_EXTENSIONS, true ) ) {
+			return 'type';
+		}
+
+		$bytes = @filesize( $path );
+		if ( false === $bytes ) {
+			$meta  = wp_get_attachment_metadata( $attachment_id );
+			$bytes = (int) ( is_array( $meta ) && isset( $meta['filesize'] ) ? $meta['filesize'] : 0 );
+		}
+
+		return $bytes > self::MAX_KNOWLEDGE_FILE_BYTES ? 'size' : '';
+	}
+
+	/**
+	 * Public URLs of the selected attachments that can be used as knowledge sources.
+	 */
+	public static function knowledge_file_urls( array $ids ) {
+		$urls = array();
+
+		foreach ( array_unique( array_map( 'absint', $ids ) ) as $id ) {
+			if ( '' !== self::knowledge_file_problem( $id ) ) {
+				continue;
+			}
+			$url = wp_get_attachment_url( $id );
+			if ( $url ) {
+				$urls[] = $url;
+			}
+		}
+
+		return $urls;
+	}
+
+	/**
+	 * Mime types the Media Library offers for the allowed knowledge extensions.
+	 */
+	public static function knowledge_file_mimes() {
+		$mimes = array();
+
+		foreach ( wp_get_mime_types() as $extensions => $mime ) {
+			if ( array_intersect( explode( '|', $extensions ), self::KNOWLEDGE_FILE_EXTENSIONS ) ) {
+				$mimes[] = $mime;
+			}
+		}
+
+		return array_values( array_unique( $mimes ) );
+	}
+
+	/**
+	 * Mirrors the plugNmeet URL rules: public https host on port 443, no credentials,
+	 * no fragment, at most 1024 characters.
+	 */
+	public static function is_server_readable_url( string $url ) {
+		$url = trim( $url );
+
+		if ( '' === $url || strlen( $url ) > 1024 ) {
+			return false;
+		}
+
+		$parts = wp_parse_url( $url );
+		if ( ! is_array( $parts ) || empty( $parts['host'] ) || empty( $parts['scheme'] ) ) {
+			return false;
+		}
+		if ( 'https' !== strtolower( $parts['scheme'] ) ) {
+			return false;
+		}
+		if ( isset( $parts['port'] ) && 443 !== (int) $parts['port'] ) {
+			return false;
+		}
+		if ( isset( $parts['user'] ) || isset( $parts['pass'] ) || isset( $parts['fragment'] ) ) {
+			return false;
+		}
+
+		return self::is_public_host( strtolower( $parts['host'] ) );
+	}
+
+	private static function is_public_host( string $host ) {
+		static $cache = array();
+
+		$host = trim( $host, '[]' );
+		if ( '' === $host || 'localhost' === $host || false === strpos( $host, '.' ) ) {
+			return false;
+		}
+		if ( false !== filter_var( $host, FILTER_VALIDATE_IP ) ) {
+			return false;
+		}
+		foreach ( array( '.local', '.internal', '.localhost', '.localdomain' ) as $suffix ) {
+			if ( str_ends_with( $host, $suffix ) ) {
+				return false;
+			}
+		}
+
+		if ( ! isset( $cache[ $host ] ) ) {
+			$addresses = @gethostbynamel( $host );
+			$addresses = is_array( $addresses ) ? $addresses : array();
+			foreach ( (array) @dns_get_record( $host, DNS_AAAA ) as $record ) {
+				if ( ! empty( $record['ipv6'] ) ) {
+					$addresses[] = $record['ipv6'];
+				}
+			}
+
+			$cache[ $host ] = false;
+			foreach ( $addresses as $ip ) {
+				if ( false !== filter_var( $ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE ) ) {
+					$cache[ $host ] = true;
+					break;
+				}
+			}
+		}
+
+		return $cache[ $host ];
 	}
 
 	public static function getDefaultLockSettings( $default_lock_settings ) {

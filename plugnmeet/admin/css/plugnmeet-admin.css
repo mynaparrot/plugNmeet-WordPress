@@ -220,6 +220,11 @@
     border-top: 1px solid #f0f0f1;
 }
 
+.pnm-card-body .pnm-subsection-description td {
+    background: #f6f7f7;
+    padding-top: 0;
+}
+
 .pnm-subsection-divider th {
     background: #f6f7f7;
     border-top: 1px solid #f0f0f1;
@@ -230,6 +235,59 @@
     justify-content: flex-end;
     gap: 8px;
     margin: 12px 0;
+}
+
+.pnm-knowledge-file-list {
+    margin: 0 0 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.pnm-knowledge-file {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.pnm-knowledge-file-thumb {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.pnm-knowledge-file-ext {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid #dcdcde;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 600;
+    background: #f6f7f7;
+}
+
+.pnm-knowledge-file-name {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.pnm-knowledge-file-size {
+    color: #646970;
+}
+
+.pnm-knowledge-file-remove {
+    margin-left: auto;
+    color: #b32d2e;
+}
+
+.pnm-knowledge-file-missing .pnm-knowledge-file-name,
+.pnm-knowledge-message {
+    color: #b32d2e;
 }
 
 /*

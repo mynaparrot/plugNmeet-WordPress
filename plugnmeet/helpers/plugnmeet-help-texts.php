@@ -123,8 +123,8 @@ if ( ! function_exists( 'plugnmeet_get_help_texts' ) ) {
 			'insights_features.ai_agent_features.allow_polls'                        => __( 'Lets the AI agent create polls during the session.', 'plugnmeet' ),
 			'insights_features.ai_agent_features.allow_notepad_write'                => __( 'Lets the AI agent write in the shared notepad.', 'plugnmeet' ),
 			'insights_features.ai_agent_features.allow_chat_message'                 => __( 'Lets the AI agent post messages in the chat.', 'plugnmeet' ),
-			'insights_features.ai_agent_features.allow_web_fetch'                    => __( 'Lets the AI agent fetch content from the web. Only available when web fetch is allowed site-wide.', 'plugnmeet' ),
-			'insights_features.ai_agent_features.allowed_knowledge_urls'             => __( 'Web pages the AI agent may read for this session, one https:// URL per line. Only used when web fetch is allowed.', 'plugnmeet' ),
+			'insights_features.ai_agent_features.knowledge_file_ids'                 => __( 'PDF, Word, Excel, PowerPoint, PNG, JPEG, WebP, TXT or MD. Maximum 10 MB per file. Only the first 25 pages of a document are read; scanned pages are transcribed only for the first 10. Images and scans need a vision-capable AI provider. Files and URLs share a limit of 20 sources.', 'plugnmeet' ),
+			'insights_features.ai_agent_features.allowed_knowledge_urls'             => __( 'Public web pages the AI agent may read for this session, one https:// URL on port 443 per line. No IP addresses or internal hosts. Files and URLs share a limit of 20 sources.', 'plugnmeet' ),
 
 			// default_lock_settings
 			'default_lock_settings.lock_microphone'                                 => __( 'Lock the microphone for participants. They cannot turn on or use their microphone until a moderator unlocks it.', 'plugnmeet' ),
@@ -203,7 +203,7 @@ if ( ! function_exists( 'plugnmeet_get_help_texts' ) ) {
 			'settings.ai_max_concurrent_sessions_limit'                             => __( 'The highest number of AI sessions a room can allow to run at the same time.', 'plugnmeet' ),
 			'settings.ai_default_max_session_minutes'                               => __( 'Pre-filled maximum AI session duration in minutes for new rooms (applies to session, audio, and avatar).', 'plugnmeet' ),
 			'settings.ai_max_session_minutes_limit'                                 => __( 'The highest AI session duration in minutes that a room can set (maximum 120).', 'plugnmeet' ),
-			'settings.ai_allow_web_fetch_global'                                    => __( 'Master switch for letting the AI agent fetch content from the web. When disabled, rooms cannot enable it.', 'plugnmeet' ),
+			'settings.ai_allow_web_fetch_global'                                    => __( 'Master switch for knowledge sources. When enabled, each room can select uploaded files and public https:// URLs that the AI agent may read. When disabled, the room fields are hidden and no sources are sent to the server.', 'plugnmeet' ),
 			'settings.ai_avatar_enabled_global'                                     => __( 'Allow rooms to enable a realtime talking avatar for the AI agent.', 'plugnmeet' ),
 			'settings.ai_avatar_custom_enabled'                                     => __( 'Use your own avatar provider credentials and avatar instead of the plugNmeet defaults.', 'plugnmeet' ),
 			'settings.ai_avatar_provider'                                           => __( 'The avatar provider used for bring-your-own-key requests.', 'plugnmeet' ),
