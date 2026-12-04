@@ -144,6 +144,99 @@ $ai_groups = array(
         <?php endif; ?>
     <?php endif; ?>
 
+    <?php if ( ! empty( $ai['has_speech_evaluation'] ) ) : ?>
+        <h3 class="pnm-ai-report-heading"><?php echo __( 'Speech evaluation', 'plugnmeet' ); ?></h3>
+        <p class="pnm-ai-report-text">
+            <?php
+            echo esc_html( sprintf(
+                    __( 'Evaluations: %1$d · Average pronunciation score: %2$d', 'plugnmeet' ),
+                    $ai['speech_total_evaluations'],
+                    $ai['speech_average_score']
+            ) );
+            ?>
+            <?php if ( '' !== $ai['speech_overall_verdict'] ) : ?>
+                <span class="pnm-badge <?php echo esc_attr( $ai['speech_verdict_badge_class'] ); ?>"><?php echo esc_html( $ai['speech_overall_verdict'] ); ?></span>
+            <?php endif; ?>
+        </p>
+        <?php if ( ! empty( $ai['speech_languages'] ) ) : ?>
+            <div class="pnm-ai-report-badges">
+                <span class="pnm-ai-report-badges-label"><?php echo __( 'Languages', 'plugnmeet' ); ?></span>
+                <?php foreach ( $ai['speech_languages'] as $ai_language ) : ?>
+                    <span class="pnm-badge pnm-badge-neutral"><?php echo esc_html( $ai_language ); ?></span>
+                <?php endforeach; ?>
+            </div>
+        <?php endif; ?>
+        <?php if ( ! empty( $ai['has_speech_recurring_issues'] ) ) : ?>
+            <table class="wp-list-table widefat striped pnm-ai-report-table">
+                <thead>
+                <tr>
+                    <th><?php echo __( 'Segment', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Heard', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Expected', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Tip', 'plugnmeet' ); ?></th>
+                    <th class="pnm-ai-report-center"><?php echo __( 'Occurrences', 'plugnmeet' ); ?></th>
+                </tr>
+                </thead>
+                <tbody>
+                <?php foreach ( $ai['speech_recurring_issues'] as $ai_issue ) : ?>
+                    <tr>
+                        <td><?php echo esc_html( $ai_issue['segment'] ); ?></td>
+                        <td><?php echo esc_html( $ai_issue['heard'] ); ?></td>
+                        <td><?php echo esc_html( $ai_issue['expected'] ); ?></td>
+                        <td><?php echo esc_html( $ai_issue['tip'] ); ?></td>
+                        <td class="pnm-ai-report-center"><?php echo (int) $ai_issue['occurrences']; ?></td>
+                    </tr>
+                <?php endforeach; ?>
+                </tbody>
+            </table>
+        <?php endif; ?>
+        <?php if ( ! empty( $ai['has_speech_attempts'] ) ) : ?>
+            <table class="wp-list-table widefat striped pnm-ai-report-table">
+                <thead>
+                <tr>
+                    <th><?php echo __( 'Student', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Language', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Expected text', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Phonetic heard', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Intended text', 'plugnmeet' ); ?></th>
+                    <th class="pnm-ai-report-center"><?php echo __( 'Score', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Verdict', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Notes', 'plugnmeet' ); ?></th>
+                </tr>
+                </thead>
+                <tbody>
+                <?php foreach ( $ai['speech_attempts'] as $ai_attempt ) : ?>
+                    <tr>
+                        <td><?php echo esc_html( $ai_attempt['name'] ); ?></td>
+                        <td><?php echo esc_html( $ai_attempt['language'] ); ?></td>
+                        <td><?php echo esc_html( $ai_attempt['expected_text'] ); ?></td>
+                        <td><?php echo esc_html( $ai_attempt['phonetic_heard'] ); ?></td>
+                        <td><?php echo esc_html( $ai_attempt['intended_text'] ); ?></td>
+                        <td class="pnm-ai-report-center"><?php echo (int) $ai_attempt['pronunciation_score']; ?></td>
+                        <td>
+                            <?php if ( '' !== $ai_attempt['verdict'] ) : ?>
+                                <span class="pnm-badge <?php echo esc_attr( $ai_attempt['verdict_badge_class'] ); ?>"><?php echo esc_html( $ai_attempt['verdict'] ); ?></span>
+                            <?php endif; ?>
+                        </td>
+                        <td>
+                            <?php foreach ( $ai_attempt['pronunciation_issues'] as $ai_issue ) : ?>
+                                <div>
+                                    <?php echo esc_html( $ai_issue['segment'] ); ?>
+                                    (<?php echo esc_html( $ai_issue['heard'] ); ?> &rarr; <?php echo esc_html( $ai_issue['expected'] ); ?>):
+                                    <?php echo esc_html( $ai_issue['tip'] ); ?>
+                                </div>
+                            <?php endforeach; ?>
+                            <?php foreach ( $ai_attempt['grammar_issues'] as $ai_grammar ) : ?>
+                                <div><?php echo esc_html( $ai_grammar ); ?></div>
+                            <?php endforeach; ?>
+                        </td>
+                    </tr>
+                <?php endforeach; ?>
+                </tbody>
+            </table>
+        <?php endif; ?>
+    <?php endif; ?>
+
     <?php if ( ! empty( $ai['has_progress_log'] ) ) : ?>
         <h3 class="pnm-ai-report-heading"><?php echo __( 'Progress log', 'plugnmeet' ); ?></h3>
         <table class="wp-list-table widefat striped pnm-ai-report-table">

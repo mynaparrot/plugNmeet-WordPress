@@ -64,6 +64,7 @@ class Plugnmeet_AiSummaryHelper {
 		$evaluation       = (array) ( $summary['evaluation'] ?? [] );
 		$quiz             = (array) ( $summary['quiz_evaluation'] ?? [] );
 		$workspace        = (array) ( $summary['workspace_activity'] ?? [] );
+		$speech           = (array) ( $summary['speech_evaluation'] ?? [] );
 		$continuation     = (array) ( $summary['continuation'] ?? [] );
 		$ex_user_id       = (string) ( $user_info['ex_user_id'] ?? '' );
 		$mastery_level    = (string) ( $evaluation['mastery_level'] ?? '' );
@@ -99,6 +100,47 @@ class Plugnmeet_AiSummaryHelper {
 					'notes'   => (string) ( $entry['notes'] ?? '' ),
 			];
 		}
+
+		$speech_recurring_issues = [];
+		foreach ( (array) ( $speech['recurring_issues'] ?? [] ) as $issue ) {
+			$speech_recurring_issues[] = [
+					'segment'     => (string) ( $issue['segment'] ?? '' ),
+					'heard'       => (string) ( $issue['heard'] ?? '' ),
+					'expected'    => (string) ( $issue['expected'] ?? '' ),
+					'tip'         => (string) ( $issue['tip'] ?? '' ),
+					'occurrences' => (int) ( $issue['occurrences'] ?? 0 ),
+			];
+		}
+
+		$speech_attempts = [];
+		foreach ( (array) ( $speech['attempts'] ?? [] ) as $attempt ) {
+			$raw_verdict = (string) ( $attempt['verdict'] ?? '' );
+
+			$pronunciation_issues = [];
+			foreach ( (array) ( $attempt['pronunciation_issues'] ?? [] ) as $issue ) {
+				$pronunciation_issues[] = [
+						'segment'  => (string) ( $issue['segment'] ?? '' ),
+						'heard'    => (string) ( $issue['heard'] ?? '' ),
+						'expected' => (string) ( $issue['expected'] ?? '' ),
+						'tip'      => (string) ( $issue['tip'] ?? '' ),
+				];
+			}
+
+			$speech_attempts[] = [
+					'name'                 => (string) ( ( $attempt['name'] ?? '' ) ?: ( $attempt['user_id'] ?? '' ) ),
+					'language'             => (string) ( $attempt['language'] ?? '' ),
+					'expected_text'        => (string) ( $attempt['expected_text'] ?? '' ),
+					'phonetic_heard'       => (string) ( $attempt['phonetic_heard'] ?? '' ),
+					'intended_text'        => (string) ( $attempt['intended_text'] ?? '' ),
+					'pronunciation_score'  => (int) ( $attempt['pronunciation_score'] ?? 0 ),
+					'verdict'              => ucfirst( str_replace( '_', ' ', $raw_verdict ) ),
+					'verdict_badge_class'  => $this->verdict_badge_class( $raw_verdict ),
+					'pronunciation_issues' => $pronunciation_issues,
+					'grammar_issues'       => array_values( (array) ( $attempt['grammar_issues'] ?? [] ) ),
+			];
+		}
+
+		$speech_overall_verdict = (string) ( $speech['overall_verdict'] ?? '' );
 
 		$tools_used = [];
 		foreach ( (array) ( $workspace['tools_used'] ?? [] ) as $tool => $count ) {
@@ -169,6 +211,17 @@ class Plugnmeet_AiSummaryHelper {
 				'quiz_accuracy'                    => (int) ( $quiz['accuracy_percent'] ?? 0 ),
 				'quiz_questions'                   => $questions,
 
+				'has_speech_evaluation'            => ! empty( $speech ),
+				'speech_total_evaluations'         => (int) ( $speech['total_evaluations'] ?? 0 ),
+				'speech_average_score'             => max( 0, min( 100, (int) ( $speech['average_pronunciation_score'] ?? 0 ) ) ),
+				'speech_overall_verdict'           => ucfirst( str_replace( '_', ' ', $speech_overall_verdict ) ),
+				'speech_verdict_badge_class'       => $this->verdict_badge_class( $speech_overall_verdict ),
+				'speech_languages'                 => array_values( (array) ( $speech['languages'] ?? [] ) ),
+				'has_speech_recurring_issues'      => ! empty( $speech_recurring_issues ),
+				'speech_recurring_issues'          => $speech_recurring_issues,
+				'has_speech_attempts'              => ! empty( $speech_attempts ),
+				'speech_attempts'                  => $speech_attempts,
+
 				'has_progress_log'                 => ! empty( $progress_log ),
 				'progress_log'                     => $progress_log,
 				'has_workspace'                    => ! empty( $tools_used ) || $whiteboard_used || $notepad_used,
@@ -213,6 +266,7 @@ class Plugnmeet_AiSummaryHelper {
 		$this->format_overview_xlsx( $spreadsheet, $header_style, $data );
 		$this->format_usage_xlsx( $spreadsheet, $header_style, $data );
 		$this->format_quiz_xlsx( $spreadsheet, $header_style, $data );
+		$this->format_speech_evaluation_xlsx( $spreadsheet, $header_style, $data );
 		$this->format_progress_log_xlsx( $spreadsheet, $header_style, $data );
 
 		$writer     = new Xlsx( $spreadsheet );
@@ -261,6 +315,13 @@ class Plugnmeet_AiSummaryHelper {
 			$rows[ __( 'Quizzes', 'plugnmeet' ) ]        = $data['quiz_total'];
 			$rows[ __( 'Correct answers', 'plugnmeet' ) ] = $data['quiz_correct'];
 			$rows[ __( 'Accuracy', 'plugnmeet' ) ]        = $data['quiz_accuracy'] . '%';
+		}
+
+		if ( ! empty( $data['has_speech_evaluation'] ) ) {
+			$rows[ __( 'Evaluations', 'plugnmeet' ) ]                = $data['speech_total_evaluations'];
+			$rows[ __( 'Average pronunciation score', 'plugnmeet' ) ] = $data['speech_average_score'];
+			$rows[ __( 'Overall verdict', 'plugnmeet' ) ]            = $data['speech_overall_verdict'];
+			$rows[ __( 'Languages', 'plugnmeet' ) ]                  = implode( ', ', $data['speech_languages'] );
 		}
 
 		if ( ! empty( $data['has_avatar_usage'] ) ) {
@@ -376,6 +437,96 @@ class Plugnmeet_AiSummaryHelper {
 		}
 	}
 
+	private function format_speech_evaluation_xlsx( $spreadsheet, $header_style, $data ) {
+		if ( empty( $data['has_speech_evaluation'] ) ) {
+			return;
+		}
+
+		$sheet = $spreadsheet->createSheet();
+		$sheet->setTitle( __( 'Speech evaluation', 'plugnmeet' ) );
+
+		$widths = ! empty( $data['has_speech_attempts'] )
+				? array( 20, 12, 30, 25, 25, 8, 16, 40, 30 )
+				: array( 20, 25, 25, 40, 12 );
+		foreach ( $widths as $i => $width ) {
+			$sheet->getColumnDimension( chr( 65 + $i ) )->setWidth( $width );
+		}
+
+		$row_index = 1;
+		if ( ! empty( $data['has_speech_attempts'] ) ) {
+			$headers = array(
+					__( 'Student', 'plugnmeet' ),
+					__( 'Language', 'plugnmeet' ),
+					__( 'Expected text', 'plugnmeet' ),
+					__( 'Phonetic heard', 'plugnmeet' ),
+					__( 'Intended text', 'plugnmeet' ),
+					__( 'Score', 'plugnmeet' ),
+					__( 'Verdict', 'plugnmeet' ),
+					__( 'Pronunciation issues', 'plugnmeet' ),
+					__( 'Grammar issues', 'plugnmeet' ),
+			);
+			foreach ( $headers as $i => $title ) {
+				$sheet->getCell( chr( 65 + $i ) . '1' )->setValue( $title );
+			}
+			$sheet->getStyle( 'A1:I1' )->applyFromArray( $header_style );
+
+			$row_index = 2;
+			foreach ( $data['speech_attempts'] as $attempt ) {
+				$pronunciation = array();
+				foreach ( $attempt['pronunciation_issues'] as $issue ) {
+					$pronunciation[] = sprintf(
+							'%1$s (%2$s → %3$s): %4$s',
+							$issue['segment'],
+							$issue['heard'],
+							$issue['expected'],
+							$issue['tip']
+					);
+				}
+
+				$sheet->getCell( 'A' . $row_index )->setValue( $attempt['name'] );
+				$sheet->getCell( 'B' . $row_index )->setValue( $attempt['language'] );
+				$sheet->getCell( 'C' . $row_index )->setValue( $attempt['expected_text'] );
+				$sheet->getCell( 'D' . $row_index )->setValue( $attempt['phonetic_heard'] );
+				$sheet->getCell( 'E' . $row_index )->setValue( $attempt['intended_text'] );
+				$sheet->getCell( 'F' . $row_index )->setValue( (int) $attempt['pronunciation_score'] );
+				$sheet->getCell( 'G' . $row_index )->setValue( $attempt['verdict'] );
+				$sheet->getCell( 'H' . $row_index )->setValue( implode( '; ', $pronunciation ) );
+				$sheet->getCell( 'I' . $row_index )->setValue( implode( '; ', $attempt['grammar_issues'] ) );
+				$row_index ++;
+			}
+
+			$row_index ++;
+		}
+
+		if ( ! empty( $data['has_speech_recurring_issues'] ) ) {
+			$sheet->getCell( 'A' . $row_index )->setValue( __( 'Recurring pronunciation issues', 'plugnmeet' ) );
+			$sheet->getStyle( 'A' . $row_index . ':E' . $row_index )->getFont()->setBold( true );
+			$row_index ++;
+
+			$headers = array(
+					__( 'Segment', 'plugnmeet' ),
+					__( 'Heard', 'plugnmeet' ),
+					__( 'Expected', 'plugnmeet' ),
+					__( 'Tip', 'plugnmeet' ),
+					__( 'Occurrences', 'plugnmeet' ),
+			);
+			foreach ( $headers as $i => $title ) {
+				$sheet->getCell( chr( 65 + $i ) . $row_index )->setValue( $title );
+			}
+			$sheet->getStyle( 'A' . $row_index . ':E' . $row_index )->applyFromArray( $header_style );
+			$row_index ++;
+
+			foreach ( $data['speech_recurring_issues'] as $issue ) {
+				$sheet->getCell( 'A' . $row_index )->setValue( $issue['segment'] );
+				$sheet->getCell( 'B' . $row_index )->setValue( $issue['heard'] );
+				$sheet->getCell( 'C' . $row_index )->setValue( $issue['expected'] );
+				$sheet->getCell( 'D' . $row_index )->setValue( $issue['tip'] );
+				$sheet->getCell( 'E' . $row_index )->setValue( (int) $issue['occurrences'] );
+				$row_index ++;
+			}
+		}
+	}
+
 	private function format_progress_log_xlsx( $spreadsheet, $header_style, $data ) {
 		if ( ! $data['has_progress_log'] ) {
 			return;
@@ -434,6 +585,19 @@ class Plugnmeet_AiSummaryHelper {
 			case 'proficient':
 				return 'pnm-badge-info';
 			case 'developing':
+				return 'pnm-badge-warning';
+		}
+
+		return 'pnm-badge-neutral';
+	}
+
+	private function verdict_badge_class( $verdict ) {
+		switch ( strtolower( trim( (string) $verdict ) ) ) {
+			case 'native_like':
+				return 'pnm-badge-success';
+			case 'acceptable':
+				return 'pnm-badge-info';
+			case 'needs_practice':
 				return 'pnm-badge-warning';
 		}
 
