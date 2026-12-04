@@ -154,29 +154,55 @@ class Plugnmeet_AiSummaryHelper {
 		$total_prompt      = 0;
 		$total_completion  = 0;
 		$total_tokens      = 0;
+		$total_audio_ms    = 0;
 		$estimated_cost    = 0;
+		$has_cost          = false;
+		$has_unpriced      = false;
 		foreach ( (array) ( $summary['usage'] ?? [] ) as $role => $usage ) {
+			if ( ! is_array( $usage ) ) {
+				continue;
+			}
+
+			$breakdown    = (array) ( $usage['breakdown'] ?? [] );
+			$audio_ms     = (int) ( $breakdown['audio_millis'] ?? 0 ) + (int) ( $breakdown['speech_eval_audio_millis'] ?? 0 );
+			$has_row_cost = array_key_exists( 'total_tokens_estimated_cost', $usage );
+			$row_cost     = $has_row_cost ? (float) $usage['total_tokens_estimated_cost'] : 0.0;
+
 			$row = [
-					'role'              => ucfirst( (string) $role ),
+					'role'              => (string) $role,
+					'role_label'        => $this->usage_role_label( (string) $role ),
 					'prompt_tokens'     => (int) ( $usage['prompt_tokens'] ?? 0 ),
 					'completion_tokens' => (int) ( $usage['completion_tokens'] ?? 0 ),
 					'total_tokens'      => (int) ( $usage['total_tokens'] ?? 0 ),
-					'cost'              => (float) ( $usage['total_tokens_estimated_cost'] ?? 0 ),
+					'has_audio'         => $audio_ms > 0,
+					'audio_formatted'   => $audio_ms > 0 ? $this->format_duration( max( 1, intdiv( $audio_ms, 1000 ) ) ) : '',
+					'has_cost'          => $has_row_cost,
+					'cost'              => $has_row_cost ? number_format( $row_cost, 4 ) : __( 'Included', 'plugnmeet' ),
 			];
-			if ( $row['total_tokens'] < 1 && $row['cost'] <= 0 ) {
+			if ( $row['total_tokens'] < 1 && ! $has_row_cost && $audio_ms < 1 ) {
 				continue;
 			}
-			$usage_rows[]     = $row;
+			$usage_rows[]      = $row;
 			$total_prompt     += $row['prompt_tokens'];
 			$total_completion += $row['completion_tokens'];
 			$total_tokens     += $row['total_tokens'];
-			$estimated_cost   += $row['cost'];
+			$total_audio_ms   += $audio_ms;
+			if ( $has_row_cost ) {
+				$estimated_cost += $row_cost;
+				$has_cost        = true;
+			} else {
+				$has_unpriced = true;
+			}
 		}
 
 		$avatar_usage        = (array) ( $summary['avatar_usage'] ?? [] );
 		$avatar_duration_sec = (int) ( $avatar_usage['duration_sec'] ?? 0 );
 		$avatar_cost         = isset( $avatar_usage['duration_sec_estimated_cost'] )
 				? (float) $avatar_usage['duration_sec_estimated_cost'] : null;
+		if ( $avatar_duration_sec > 0 && null === $avatar_cost ) {
+			$has_unpriced = true;
+		}
+		$grand_total = $estimated_cost + (float) $avatar_cost;
 
 		$unfinished_subtopics = array_values( (array) ( $continuation['unfinished_subtopics'] ?? [] ) );
 		$whiteboard_used      = ! empty( $workspace['whiteboard_used'] );
@@ -237,18 +263,24 @@ class Plugnmeet_AiSummaryHelper {
 				'unfinished_subtopics'             => $unfinished_subtopics,
 				'previous_session_context_prompt'  => (string) ( $continuation['previous_session_context_prompt'] ?? '' ),
 
-				'has_usage'                        => $total_tokens > 0,
+				'has_usage'                        => ! empty( $usage_rows ),
 				'usage_rows'                       => $usage_rows,
 				'total_prompt_tokens'              => $total_prompt,
 				'total_completion_tokens'          => $total_completion,
 				'total_tokens'                     => $total_tokens,
-				'estimated_cost'                   => number_format( $estimated_cost, 4 ),
+				'has_usage_audio'                  => $total_audio_ms > 0,
+				'usage_total_audio_formatted'      => $total_audio_ms > 0 ? $this->format_duration( max( 1, intdiv( $total_audio_ms, 1000 ) ) ) : '',
+				'has_usage_cost'                   => $has_cost,
+				'estimated_cost'                   => $has_cost ? number_format( $estimated_cost, 4 ) : __( 'Included', 'plugnmeet' ),
+				'has_unpriced_usage'               => $has_unpriced,
 
 				'has_avatar_usage'                 => $avatar_duration_sec > 0,
 				'avatar_duration_sec'              => $avatar_duration_sec,
 				'avatar_duration_formatted'        => $this->format_duration( $avatar_duration_sec ),
 				'has_avatar_cost'                  => null !== $avatar_cost,
 				'avatar_estimated_cost'            => number_format( (float) $avatar_cost, 4 ),
+				'has_grand_total'                  => $has_cost || null !== $avatar_cost,
+				'grand_total_estimated_cost'       => number_format( $grand_total, 4 ),
 		];
 	}
 
@@ -329,6 +361,18 @@ class Plugnmeet_AiSummaryHelper {
 			$rows[ __( 'Avatar estimated cost', 'plugnmeet' ) ] = $data['avatar_estimated_cost'];
 		}
 
+		if ( ! empty( $data['has_usage_audio'] ) ) {
+			$rows[ __( 'Billed audio', 'plugnmeet' ) ] = $data['usage_total_audio_formatted'];
+		}
+
+		if ( ! empty( $data['has_grand_total'] ) ) {
+			$rows[ __( 'Grand total', 'plugnmeet' ) ] = $data['grand_total_estimated_cost'];
+		}
+
+		if ( ! empty( $data['has_unpriced_usage'] ) ) {
+			$rows[ __( 'Billing note', 'plugnmeet' ) ] = __( 'Usage marked as included ran on your own provider key and is billed by that provider, not by plugNmeet.', 'plugnmeet' );
+		}
+
 		$row_index = 1;
 		foreach ( $rows as $label => $value ) {
 			$sheet->getCell( 'A' . $row_index )->setValue( $label );
@@ -343,10 +387,12 @@ class Plugnmeet_AiSummaryHelper {
 			return;
 		}
 
+		$has_audio = ! empty( $data['has_usage_audio'] );
+
 		$sheet = $spreadsheet->createSheet();
 		$sheet->setTitle( __( 'Usage', 'plugnmeet' ) );
-		$sheet->getColumnDimension( 'A' )->setWidth( 20 );
-		foreach ( array( 'B', 'C', 'D', 'E' ) as $col ) {
+		$sheet->getColumnDimension( 'A' )->setWidth( 28 );
+		foreach ( array( 'B', 'C', 'D', 'E', 'F' ) as $col ) {
 			$sheet->getColumnDimension( $col )->setWidth( 18 );
 		}
 
@@ -357,20 +403,28 @@ class Plugnmeet_AiSummaryHelper {
 					__( 'Prompt tokens', 'plugnmeet' ),
 					__( 'Completion tokens', 'plugnmeet' ),
 					__( 'Total tokens', 'plugnmeet' ),
-					__( 'Estimated cost', 'plugnmeet' ),
 			);
+			if ( $has_audio ) {
+				$headers[] = __( 'Billed audio', 'plugnmeet' );
+			}
+			$headers[] = __( 'Estimated cost', 'plugnmeet' );
+
 			foreach ( $headers as $i => $title ) {
 				$sheet->getCell( chr( 65 + $i ) . '1' )->setValue( $title );
 			}
-			$sheet->getStyle( 'A1:E1' )->applyFromArray( $header_style );
+			$cost_col = chr( 64 + count( $headers ) );
+			$sheet->getStyle( 'A1:' . $cost_col . '1' )->applyFromArray( $header_style );
 
 			$row_index = 2;
 			foreach ( $data['usage_rows'] as $row ) {
-				$sheet->getCell( 'A' . $row_index )->setValue( $row['role'] );
+				$sheet->getCell( 'A' . $row_index )->setValue( $row['role_label'] );
 				$sheet->getCell( 'B' . $row_index )->setValue( $row['prompt_tokens'] );
 				$sheet->getCell( 'C' . $row_index )->setValue( $row['completion_tokens'] );
 				$sheet->getCell( 'D' . $row_index )->setValue( $row['total_tokens'] );
-				$sheet->getCell( 'E' . $row_index )->setValue( $row['cost'] );
+				if ( $has_audio ) {
+					$sheet->getCell( 'E' . $row_index )->setValue( $row['audio_formatted'] );
+				}
+				$sheet->getCell( $cost_col . $row_index )->setValue( $row['has_cost'] ? (float) $row['cost'] : $row['cost'] );
 				$row_index ++;
 			}
 
@@ -378,8 +432,11 @@ class Plugnmeet_AiSummaryHelper {
 			$sheet->getCell( 'B' . $row_index )->setValue( $data['total_prompt_tokens'] );
 			$sheet->getCell( 'C' . $row_index )->setValue( $data['total_completion_tokens'] );
 			$sheet->getCell( 'D' . $row_index )->setValue( $data['total_tokens'] );
-			$sheet->getCell( 'E' . $row_index )->setValue( (float) $data['estimated_cost'] );
-			$sheet->getStyle( 'A' . $row_index . ':E' . $row_index )->getFont()->setBold( true );
+			if ( $has_audio ) {
+				$sheet->getCell( 'E' . $row_index )->setValue( $data['usage_total_audio_formatted'] );
+			}
+			$sheet->getCell( $cost_col . $row_index )->setValue( $data['has_usage_cost'] ? (float) $data['estimated_cost'] : $data['estimated_cost'] );
+			$sheet->getStyle( 'A' . $row_index . ':' . $cost_col . $row_index )->getFont()->setBold( true );
 			$row_index += 2;
 		}
 
@@ -398,6 +455,20 @@ class Plugnmeet_AiSummaryHelper {
 				$sheet->getCell( 'B' . $row_index )->setValue( $value );
 				$row_index ++;
 			}
+
+			$row_index ++;
+		}
+
+		if ( ! empty( $data['has_grand_total'] ) ) {
+			$sheet->getCell( 'A' . $row_index )->setValue( __( 'Grand total', 'plugnmeet' ) );
+			$sheet->getStyle( 'A' . $row_index )->getFont()->setBold( true );
+			$sheet->getCell( 'B' . $row_index )->setValue( (float) $data['grand_total_estimated_cost'] );
+			$row_index ++;
+		}
+
+		if ( ! empty( $data['has_unpriced_usage'] ) ) {
+			$sheet->getCell( 'A' . $row_index )->setValue( __( 'Usage marked as included ran on your own provider key and is billed by that provider, not by plugNmeet.', 'plugnmeet' ) );
+			$row_index ++;
 		}
 	}
 
@@ -551,6 +622,18 @@ class Plugnmeet_AiSummaryHelper {
 			$sheet->getCell( 'C' . $row_index )->setValue( $entry['notes'] );
 			$row_index ++;
 		}
+	}
+
+	private function usage_role_label( string $role ): string {
+		$labels = [
+				'session'     => __( 'Session', 'plugnmeet' ),
+				'delegation'  => __( 'Delegated model', 'plugnmeet' ),
+				'summary'     => __( 'Summaries', 'plugnmeet' ),
+				'speech_eval' => __( 'Pronunciation assessment', 'plugnmeet' ),
+				'vision'      => __( 'Image reading (vision)', 'plugnmeet' ),
+		];
+
+		return $labels[ $role ] ?? ucfirst( str_replace( '_', ' ', $role ) );
 	}
 
 	private function format_time( $milliseconds ) {

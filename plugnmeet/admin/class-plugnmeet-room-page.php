@@ -189,6 +189,10 @@ class Plugnmeet_RoomPage {
                 'meeting_summary_content' => '',
                 'ai_summary'              => [],
                 'details'                 => [],
+                'has_usage_breakdown'     => false,
+                'usage_breakdown'         => [],
+                'usage_breakdown_has_audio' => false,
+                'has_usage_billing_note'  => false,
         ];
 
         $details = [
@@ -207,17 +211,30 @@ class Plugnmeet_RoomPage {
             if ( $metadata->hasTokenUsage() ) {
                 $usage                                          = $metadata->getTokenUsage();
                 $details[ __( 'Token Usage', 'plugnmeet' ) ]    = $usage->getTotalTokens();
-                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = number_format( $usage->getTotalTokensEstimatedCost(), 4 );
+                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = $usage->hasTotalTokensEstimatedCost()
+                        ? number_format( $usage->getTotalTokensEstimatedCost(), 4 )
+                        : __( 'Included', 'plugnmeet' );
+
+                $breakdown                                = $this->build_usage_breakdown( (array) $usage->getBreakdown() );
+                $context['has_usage_breakdown']           = $breakdown['has_rows'];
+                $context['usage_breakdown']               = $breakdown['rows'];
+                $context['usage_breakdown_has_audio']     = $breakdown['has_audio'];
+                $context['usage_breakdown_totals']        = $breakdown['totals'];
+                $context['has_usage_billing_note']        = ! $usage->hasTotalTokensEstimatedCost();
             }
             if ( $metadata->hasDurationUsage() ) {
                 $usage                                          = $metadata->getDurationUsage();
                 $details[ __( 'Duration Usage', 'plugnmeet' ) ] = $usage->getDurationSec() . 's';
-                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = number_format( $usage->getDurationSecEstimatedCost(), 4 );
+                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = $usage->hasDurationSecEstimatedCost()
+                        ? number_format( $usage->getDurationSecEstimatedCost(), 4 )
+                        : __( 'Included', 'plugnmeet' );
             }
             if ( $metadata->hasCharacterCountUsage() ) {
                 $usage                                                 = $metadata->getCharacterCountUsage();
                 $details[ __( 'Character Count Usage', 'plugnmeet' ) ] = $usage->getTotalCharacters();
-                $details[ __( 'Estimated Cost', 'plugnmeet' ) ]        = number_format( $usage->getTotalCharactersEstimatedCost(), 4 );
+                $details[ __( 'Estimated Cost', 'plugnmeet' ) ]        = $usage->hasTotalCharactersEstimatedCost()
+                        ? number_format( $usage->getTotalCharactersEstimatedCost(), 4 )
+                        : __( 'Included', 'plugnmeet' );
             }
         }
 
@@ -253,6 +270,70 @@ class Plugnmeet_RoomPage {
         $artifact_info = $info;
 
         require_once plugin_dir_path( dirname( __FILE__ ) ) . 'admin/partials/plugnmeet-admin-display-artifact-details.php';
+    }
+
+    private function build_usage_breakdown( array $breakdown ): array {
+        $labels = [
+                'session'     => __( 'Session', 'plugnmeet' ),
+                'delegation'  => __( 'Delegated model', 'plugnmeet' ),
+                'summary'     => __( 'Summaries', 'plugnmeet' ),
+                'speech_eval' => __( 'Pronunciation assessment', 'plugnmeet' ),
+                'vision'      => __( 'Image reading (vision)', 'plugnmeet' ),
+        ];
+
+        $rows       = [];
+        $prompt     = 0;
+        $completion = 0;
+        $audio_ms   = 0;
+
+        foreach ( $labels as $role => $label ) {
+            $row_prompt     = (int) ( $breakdown[ $role . '_prompt_tokens' ] ?? 0 );
+            $row_completion = (int) ( $breakdown[ $role . '_completion_tokens' ] ?? 0 );
+            $row_audio      = 0;
+
+            if ( 'session' === $role ) {
+                $row_audio = (int) ( $breakdown['audio_millis'] ?? 0 );
+            } elseif ( 'speech_eval' === $role ) {
+                $row_audio = (int) ( $breakdown['speech_eval_audio_millis'] ?? 0 );
+            }
+
+            if ( $row_prompt < 1 && $row_completion < 1 && $row_audio < 1 ) {
+                continue;
+            }
+
+            $rows[] = [
+                    'role_label'        => $label,
+                    'prompt_tokens'     => $row_prompt,
+                    'completion_tokens' => $row_completion,
+                    'total_tokens'      => $row_prompt + $row_completion,
+                    'has_audio'         => $row_audio > 0,
+                    'audio_formatted'   => $row_audio > 0 ? $this->format_usage_audio( $row_audio ) : '',
+            ];
+
+            $prompt     += $row_prompt;
+            $completion += $row_completion;
+            $audio_ms   += $row_audio;
+        }
+
+        return [
+                'rows'      => $rows,
+                'has_rows'  => ! empty( $rows ),
+                'has_audio' => $audio_ms > 0,
+                'totals'    => [
+                        'prompt_tokens'     => $prompt,
+                        'completion_tokens' => $completion,
+                        'total_tokens'      => $prompt + $completion,
+                        'audio_formatted'   => $audio_ms > 0 ? $this->format_usage_audio( $audio_ms ) : '',
+                ],
+        ];
+    }
+
+    private function format_usage_audio( int $millis ): string {
+        $seconds = max( 1, intdiv( $millis, 1000 ) );
+        $minutes = intdiv( $seconds, 60 );
+        $rest    = $seconds % 60;
+
+        return $minutes > 0 ? sprintf( '%dm %ds', $minutes, $rest ) : sprintf( '%ds', $rest );
     }
 
     private function populate_meeting_summary_context( $artifact_id, &$context ) {

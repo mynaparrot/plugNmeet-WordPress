@@ -312,17 +312,23 @@ $ai_groups = array(
                 <th class="pnm-ai-report-center"><?php echo __( 'Prompt tokens', 'plugnmeet' ); ?></th>
                 <th class="pnm-ai-report-center"><?php echo __( 'Completion tokens', 'plugnmeet' ); ?></th>
                 <th class="pnm-ai-report-center"><?php echo __( 'Total tokens', 'plugnmeet' ); ?></th>
+                <?php if ( ! empty( $ai['has_usage_audio'] ) ) : ?>
+                    <th class="pnm-ai-report-center"><?php echo __( 'Billed audio', 'plugnmeet' ); ?></th>
+                <?php endif; ?>
                 <th class="pnm-ai-report-center"><?php echo __( 'Estimated cost', 'plugnmeet' ); ?></th>
             </tr>
             </thead>
             <tbody>
             <?php foreach ( $ai['usage_rows'] as $ai_usage ) : ?>
                 <tr>
-                    <td><?php echo esc_html( $ai_usage['role'] ); ?></td>
+                    <td><?php echo esc_html( $ai_usage['role_label'] ); ?></td>
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai_usage['prompt_tokens'] ); ?></td>
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai_usage['completion_tokens'] ); ?></td>
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai_usage['total_tokens'] ); ?></td>
-                    <td class="pnm-ai-report-center"><?php echo esc_html( number_format_i18n( $ai_usage['cost'], 4 ) ); ?></td>
+                    <?php if ( ! empty( $ai['has_usage_audio'] ) ) : ?>
+                        <td class="pnm-ai-report-center"><?php echo esc_html( $ai_usage['audio_formatted'] ?: '—' ); ?></td>
+                    <?php endif; ?>
+                    <td class="pnm-ai-report-center"><?php echo esc_html( $ai_usage['cost'] ); ?></td>
                 </tr>
             <?php endforeach; ?>
             </tbody>
@@ -332,6 +338,9 @@ $ai_groups = array(
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai['total_prompt_tokens'] ); ?></td>
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai['total_completion_tokens'] ); ?></td>
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai['total_tokens'] ); ?></td>
+                <?php if ( ! empty( $ai['has_usage_audio'] ) ) : ?>
+                    <td class="pnm-ai-report-center"><?php echo esc_html( $ai['usage_total_audio_formatted'] ); ?></td>
+                <?php endif; ?>
                 <td class="pnm-ai-report-center"><?php echo esc_html( $ai['estimated_cost'] ); ?></td>
             </tr>
             </tfoot>
@@ -354,5 +363,18 @@ $ai_groups = array(
             </tr>
             </tbody>
         </table>
+    <?php endif; ?>
+
+    <?php if ( ! empty( $ai['has_grand_total'] ) ) : ?>
+        <p class="pnm-ai-report-text">
+            <strong><?php echo __( 'Grand total estimated cost', 'plugnmeet' ); ?>:</strong>
+            <?php echo esc_html( $ai['grand_total_estimated_cost'] ); ?>
+        </p>
+    <?php endif; ?>
+
+    <?php if ( ! empty( $ai['has_unpriced_usage'] ) ) : ?>
+        <p class="pnm-ai-report-meta">
+            <?php echo __( 'Usage marked as included ran on your own provider key and is billed by that provider, not by plugNmeet.', 'plugnmeet' ); ?>
+        </p>
     <?php endif; ?>
 </div>

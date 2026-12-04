@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 08:58+0000\n"
+"POT-Creation-Date: 2026-12-04 19:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -14,16 +14,48 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Loco https://localise.biz/"
 
-#: admin/class-plugnmeet-settings-page.php:225
+#: admin/class-plugnmeet-settings-page.php:226
 msgid " can't be empty."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:229
+#: admin/class-plugnmeet-admin.php:184
+#, php-format
+msgid "\"%1$s\" is larger than %2$s and was skipped."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:185
+#, php-format
+msgid "\"%1$s\" is not a supported file type and was skipped."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:567
+#, php-format
+msgid "\"%s\" is larger than 10 MB and will be skipped."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:562
+#, php-format
+msgid ""
+"\"%s\" is not a PDF, Word, Excel, PowerPoint, image, TXT or MD file and will "
+"be skipped."
+msgstr ""
+
+#: helpers/helper.php:317 admin/class-plugnmeet-admin.php:183
+#, php-format
+msgid "%1$d of %2$d sources"
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:589
+msgid ""
+"%d knowledge URLs cannot be read by the plugNmeet server and will be skipped."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:326
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:25
 msgid "%d min"
 msgstr ""
 
-#: helpers/helper.php:1426
+#: helpers/helper.php:1575
 msgid "+ Select users"
 msgstr ""
 
@@ -31,11 +63,11 @@ msgstr ""
 msgid "1-on-1 Autonomous AI Session"
 msgstr ""
 
-#: helpers/helper.php:1122
+#: helpers/helper.php:1207
 msgid "1-on-1 Tutor & Concept Explainer"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:563
+#: admin/class-plugnmeet-admin.php:668
 msgid "A controlled AI session needs between 1 and 32 selected users."
 msgstr ""
 
@@ -43,13 +75,21 @@ msgstr ""
 msgid "A password is required to join this room."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:139
+#: admin/class-plugnmeet-admin.php:552
+msgid "A selected knowledge file could not be read and was ignored."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:559
+msgid "A selected knowledge file no longer exists and will be skipped."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:144
 msgid ""
 "A short description of the room. Useful for internal notes and for "
 "identifying the session."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:252
+#: helpers/aiSummaryHelper.php:349
 msgid "Accuracy"
 msgstr ""
 
@@ -57,39 +97,43 @@ msgstr ""
 msgid "Action"
 msgstr ""
 
-#: helpers/helper.php:672
+#: helpers/helper.php:757
 msgid "Activate waiting room"
+msgstr ""
+
+#: helpers/helper.php:284
+msgid "Add files"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-rooms.php:23
 msgid "Add New"
 msgstr ""
 
-#: helpers/helper.php:303
+#: helpers/helper.php:388
 msgid "Admin only webcams"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:171
+#: helpers/plugnmeet-help-texts.php:176
 msgid ""
 "Advanced option for using your own customized plugNmeet client. The Update "
 "button downloads the client zip from this URL to your server. Only used when "
 "client load is set to Local."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:225
+#: helpers/aiSummaryHelper.php:322
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:15
 msgid "Agent"
 msgstr ""
 
-#: helpers/helper.php:1188
+#: helpers/helper.php:1320
 msgid "Agent display name"
 msgstr ""
 
-#: helpers/helper.php:1201
+#: helpers/helper.php:1333
 msgid "Agent instructions"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:174
+#: admin/class-plugnmeet-admin.php:200
 msgid "AI Agent"
 msgstr ""
 
@@ -97,36 +141,44 @@ msgstr ""
 msgid "AI Agent & 1-on-1 autonomous session"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:601
+#: admin/class-plugnmeet-settings-page.php:602
 msgid "AI Agent & Autonomous Session Settings"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:712
+#: admin/class-plugnmeet-room-page.php:379
+msgid "AI Agent Avatar Usage"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:775
 msgid "AI agent only"
 msgstr ""
 
-#: helpers/ajaxHelper.php:734 admin/class-plugnmeet-room-page.php:293
+#: helpers/ajaxHelper.php:734 admin/class-plugnmeet-room-page.php:376
 msgid "AI Agent Usage"
 msgstr ""
 
-#: helpers/helper.php:1189 helpers/helper.php:1519
+#: helpers/helper.php:1321 helpers/helper.php:1669
 #: public/partials/plugnmeet-public-display.php:51
 msgid "AI Assistant"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:657
+msgid "AI Avatar (BYOK)"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:38
 msgid "AI Session Report"
 msgstr ""
 
-#: helpers/ajaxHelper.php:731 admin/class-plugnmeet-room-page.php:290
+#: helpers/ajaxHelper.php:731 admin/class-plugnmeet-room-page.php:373
 msgid "AI Session Summary"
 msgstr ""
 
-#: helpers/ajaxHelper.php:737 admin/class-plugnmeet-room-page.php:296
+#: helpers/ajaxHelper.php:737 admin/class-plugnmeet-room-page.php:382
 msgid "AI Session Transcript"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:713
+#: admin/class-plugnmeet-settings-page.php:776
 msgid "AI text chat only"
 msgstr ""
 
@@ -134,37 +186,41 @@ msgstr ""
 msgid "All roles"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:197
+#: helpers/plugnmeet-help-texts.php:202
 msgid ""
 "Allow AI agents in rooms and in 1-on-1 autonomous sessions. When disabled, "
 "no room can start an AI agent session."
 msgstr ""
 
-#: helpers/helper.php:1042
+#: admin/class-plugnmeet-settings-page.php:646
+msgid "Allow AI avatar"
+msgstr ""
+
+#: helpers/helper.php:1127
 msgid "Allow AI text chat"
 msgstr ""
 
-#: helpers/helper.php:704
+#: helpers/helper.php:789
 msgid "Allow breakout rooms"
 msgstr ""
 
-#: helpers/helper.php:549
+#: helpers/helper.php:634
 msgid "Allow chat"
 msgstr ""
 
-#: helpers/helper.php:1332
+#: helpers/helper.php:1428
 msgid "Allow chat messages"
 msgstr ""
 
-#: helpers/helper.php:1009
+#: helpers/helper.php:1094
 msgid "Allow chat translation"
 msgstr ""
 
-#: helpers/helper.php:450
+#: helpers/helper.php:535
 msgid "Allow cloud recording"
 msgstr ""
 
-#: helpers/helper.php:763
+#: helpers/helper.php:848
 msgid "Allow create ingress"
 msgstr ""
 
@@ -172,7 +228,7 @@ msgstr ""
 msgid "Allow Delete <br/>Recordings"
 msgstr ""
 
-#: helpers/helper.php:736
+#: helpers/helper.php:821
 msgid "Allow Display External Link"
 msgstr ""
 
@@ -180,27 +236,31 @@ msgstr ""
 msgid "Allow Download <br/>Recordings"
 msgstr ""
 
-#: helpers/helper.php:507
+#: helpers/helper.php:592
 msgid "Allow External Broadcasting Features"
 msgstr ""
 
-#: helpers/helper.php:645
+#: helpers/helper.php:730
 msgid "Allow external media player"
 msgstr ""
 
-#: helpers/helper.php:564
+#: helpers/helper.php:649
 msgid "Allow file upload"
 msgstr ""
 
-#: helpers/helper.php:480
+#: admin/class-plugnmeet-settings-page.php:637
+msgid "Allow knowledge sources"
+msgstr ""
+
+#: helpers/helper.php:565
 msgid "Allow local recording"
 msgstr ""
 
-#: helpers/helper.php:1059
+#: helpers/helper.php:1144
 msgid "Allow meeting summarization"
 msgstr ""
 
-#: helpers/helper.php:1325
+#: helpers/helper.php:1421
 msgid "Allow notepad writing"
 msgstr ""
 
@@ -236,65 +296,69 @@ msgstr ""
 msgid "Allow Play <br/>Recordings"
 msgstr ""
 
-#: helpers/helper.php:790 helpers/helper.php:1318
+#: helpers/helper.php:875 helpers/helper.php:1414
 msgid "Allow polls"
 msgstr ""
 
-#: helpers/helper.php:363
+#: helpers/helper.php:448
 msgid "Allow raise hand"
 msgstr ""
 
-#: helpers/helper.php:378
+#: helpers/helper.php:463
 msgid "Allow reactions"
 msgstr ""
 
-#: helpers/helper.php:435
+#: helpers/helper.php:520
 msgid "Allow recording"
 msgstr ""
 
-#: helpers/helper.php:522
+#: helpers/plugnmeet-help-texts.php:207
+msgid "Allow rooms to enable a realtime talking avatar for the AI agent."
+msgstr ""
+
+#: helpers/helper.php:607
 msgid "Allow RTMP broadcasting"
 msgstr ""
 
-#: helpers/helper.php:318
+#: helpers/helper.php:403
 msgid "Allow screen share"
 msgstr ""
 
-#: helpers/helper.php:591
+#: helpers/helper.php:676
 msgid "Allow shared notepad"
 msgstr ""
 
-#: helpers/helper.php:889
+#: helpers/helper.php:974
 msgid "Allow SIP/VoIP dial in"
 msgstr ""
 
-#: helpers/helper.php:992
+#: helpers/helper.php:1077
 msgid "Allow speech synthesis"
 msgstr ""
 
-#: helpers/helper.php:962
+#: helpers/helper.php:1047
 msgid "Allow transcription"
 msgstr ""
 
-#: helpers/helper.php:977
+#: helpers/helper.php:1062
 msgid "Allow translation feature"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:165
+#: helpers/plugnmeet-help-texts.php:170
 msgid ""
 "Allow users with this role to delete this room's recordings. Not applicable "
 "for guests."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:164
+#: helpers/plugnmeet-help-texts.php:169
 msgid "Allow users with this role to download this room's recordings."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:163
+#: helpers/plugnmeet-help-texts.php:168
 msgid "Allow users with this role to play this room's recordings."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:162
+#: helpers/plugnmeet-help-texts.php:167
 msgid "Allow users with this role to view this room's recordings."
 msgstr ""
 
@@ -302,47 +366,39 @@ msgstr ""
 msgid "Allow View <br/>Recordings"
 msgstr ""
 
-#: helpers/helper.php:333
+#: helpers/helper.php:418
 msgid "Allow view other users list"
 msgstr ""
 
-#: helpers/helper.php:288
+#: helpers/helper.php:373
 msgid "Allow view other webcams"
 msgstr ""
 
-#: helpers/helper.php:348
+#: helpers/helper.php:433
 msgid "Allow virtual background"
 msgstr ""
 
-#: helpers/helper.php:1342
-msgid "Allow web fetch"
-msgstr ""
-
-#: admin/class-plugnmeet-settings-page.php:638
-msgid "Allow web fetch globally"
-msgstr ""
-
-#: helpers/helper.php:273
+#: helpers/helper.php:358
 msgid "Allow webcams"
 msgstr ""
 
-#: helpers/helper.php:618
+#: helpers/helper.php:703
 msgid "Allow whiteboard"
 msgstr ""
 
-#: helpers/helper.php:1311
+#: helpers/helper.php:1407
 msgid "Allow whiteboard vision"
 msgstr ""
 
-#: helpers/helper.php:1304
+#: helpers/helper.php:1400
 msgid "Allow whiteboard writing"
 msgstr ""
 
-#: helpers/helper.php:1422
+#: helpers/helper.php:1571
 msgid "Allowed participants"
 msgstr ""
 
-#: helpers/helper.php:1226
+#: helpers/helper.php:1453
 msgid "Allowed subtopics"
 msgstr ""
 
@@ -401,19 +457,23 @@ msgid ""
 "supporting multilingual sessions."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:142
+#: admin/class-plugnmeet-settings-page.php:683
+msgid "Anam"
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:147
 msgid ""
 "Any text entered here will appear as the first message in the public chat "
 "when users join the room. This is useful for sharing instructions, links, or "
 "important information with participants as they enter."
 msgstr ""
 
-#: public/class-plugnmeet-public.php:423 admin/class-plugnmeet-admin.php:123
-#: admin/class-plugnmeet-admin.php:172
+#: public/class-plugnmeet-public.php:434 admin/class-plugnmeet-admin.php:126
+#: admin/class-plugnmeet-admin.php:198
 msgid "Are you sure to delete?"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:148
+#: admin/class-plugnmeet-admin.php:151
 msgid "Are you sure you want to delete this artifact?"
 msgstr ""
 
@@ -425,17 +485,17 @@ msgstr ""
 msgid "Artifact Details"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:193
+#: admin/class-plugnmeet-room-page.php:199
 #: admin/partials/plugnmeet-admin-display-artifacts.php:37
 msgid "Artifact ID"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:235
+#: admin/class-plugnmeet-admin.php:261
 #: admin/class-plugnmeet-rooms-list-table.php:109
 msgid "Artifacts"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:418
+#: admin/class-plugnmeet-admin.php:444
 msgid "attendee & moderator password can't be same"
 msgstr ""
 
@@ -444,11 +504,11 @@ msgstr ""
 msgid "Attendee Password"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:397
+#: admin/class-plugnmeet-settings-page.php:398
 msgid "Audio preset"
 msgstr ""
 
-#: helpers/helper.php:408
+#: helpers/helper.php:493
 msgid "Auto generate user ID"
 msgstr ""
 
@@ -480,38 +540,79 @@ msgstr ""
 msgid "Autonomous AI Agent (1-on-1)"
 msgstr ""
 
+#: admin/class-plugnmeet-settings-page.php:693
+msgid "Avatar API endpoint"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:692
+msgid "Avatar API key"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:694
+msgid "Avatar authorization header"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:360 helpers/aiSummaryHelper.php:448
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:355
+msgid "Avatar duration"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:361 helpers/aiSummaryHelper.php:450
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:356
+msgid "Avatar estimated cost"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:675
+msgid "Avatar provider"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:444
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:351
+msgid "Avatar usage"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:354
+msgid "Average pronunciation score"
+msgstr ""
+
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:24
 msgid "Back to Artifacts"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:524
+#: admin/class-plugnmeet-settings-page.php:525
 #: admin/partials/form-parts/design.php:47
 msgid "Background Color"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:155 helpers/plugnmeet-help-texts.php:190
+#: helpers/plugnmeet-help-texts.php:160 helpers/plugnmeet-help-texts.php:195
 msgid "Background color for the bottom toolbar."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:156 helpers/plugnmeet-help-texts.php:191
+#: helpers/plugnmeet-help-texts.php:161 helpers/plugnmeet-help-texts.php:196
 msgid ""
 "Background color for the right-side panels (Chat and Participants list)."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:154 helpers/plugnmeet-help-texts.php:189
+#: helpers/plugnmeet-help-texts.php:159 helpers/plugnmeet-help-texts.php:194
 msgid "Background color for the top navigation bar."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:533
+#: admin/class-plugnmeet-settings-page.php:534
 #: admin/partials/form-parts/design.php:55
 msgid "Background Image"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:152 helpers/plugnmeet-help-texts.php:188
+#: helpers/plugnmeet-help-texts.php:157 helpers/plugnmeet-help-texts.php:193
 msgid "Background wallpaper. For best results, use a 1920x1080 image."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:209
+#: helpers/plugnmeet-help-texts.php:212
+msgid ""
+"Base endpoint of the avatar provider. Leave empty to use the provider "
+"default."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:219
 msgid ""
 "Base endpoint of the custom AI provider. Leave empty to use the provider "
 "default."
@@ -525,7 +626,21 @@ msgstr ""
 msgid "Basic information"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:181
+#: admin/class-plugnmeet-settings-page.php:682
+msgid "Beyond Presence"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:365 helpers/aiSummaryHelper.php:408
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:316
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:67
+msgid "Billed audio"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:373
+msgid "Billing note"
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:186
 msgid ""
 "Branding text displayed in the client footer. HTML is supported for links or "
 "custom styling."
@@ -539,7 +654,7 @@ msgstr ""
 msgid "Breakout rooms"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:291
+#: admin/class-plugnmeet-admin.php:317
 msgid "Can't write file"
 msgstr ""
 
@@ -548,11 +663,11 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: helpers/helper.php:1130
+#: helpers/helper.php:1215
 msgid "Candidate Interview & Skill Assessment"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:217
+#: admin/class-plugnmeet-room-page.php:234
 msgid "Character Count Usage"
 msgstr ""
 
@@ -568,7 +683,7 @@ msgstr ""
 msgid "Checking..."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:170
+#: helpers/plugnmeet-help-texts.php:175
 msgid ""
 "Choose how the meeting client is delivered. Remote (default): the meeting "
 "opens on a standalone page served by this plugin, with the client files "
@@ -578,7 +693,7 @@ msgid ""
 "your plugNmeet server's interface and leave your site."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:192
+#: helpers/plugnmeet-help-texts.php:197
 msgid ""
 "Choose how the room page (login form and recordings) looks. Theme default "
 "(no plugin CSS): your theme's own styling. Clean: a minimal, light design "
@@ -587,15 +702,15 @@ msgid ""
 "apply to the selected design."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:461
+#: admin/class-plugnmeet-settings-page.php:462
 msgid "Clean"
 msgstr ""
 
-#: helpers/helper.php:1427
+#: helpers/helper.php:1576
 msgid "Clear all"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:313
+#: admin/class-plugnmeet-settings-page.php:314
 msgid "Client load"
 msgstr ""
 
@@ -615,30 +730,37 @@ msgstr ""
 msgid "Colors, logo and background."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:222
+#: helpers/plugnmeet-help-texts.php:232
 msgid ""
 "Comma separated tool names exposed from MCP server %d. Leave empty to expose "
 "all tools."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:279
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:220
+#: helpers/aiSummaryHelper.php:404
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:313
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:64
 msgid "Completion tokens"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:353
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:152
+#: helpers/aiSummaryHelper.php:612
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:245
 msgid "Concept"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:236
+#: helpers/aiSummaryHelper.php:333
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:32
 msgid "Concepts mastered"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:237
+#: helpers/aiSummaryHelper.php:334
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:33
 msgid "Concepts practiced"
+msgstr ""
+
+#: admin/class-plugnmeet-room-page.php:78
+msgid ""
+"Configure the realtime talking avatar for the AI agent. Avatar video minutes "
+"are billed separately from AI audio and token usage."
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:70
@@ -646,7 +768,7 @@ msgstr ""
 msgid "Confirm Merge"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:218
+#: helpers/plugnmeet-help-texts.php:228
 msgid "Connect MCP server %d so AI agents and AI text chat can use its tools."
 msgstr ""
 
@@ -658,24 +780,24 @@ msgstr ""
 msgid "Connection Quality"
 msgstr ""
 
-#: helpers/helper.php:1160
+#: helpers/helper.php:1253
 msgid "Controlled session for selected users"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:587
+#: admin/class-plugnmeet-settings-page.php:588
 msgid "Copyright text"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:251
+#: helpers/aiSummaryHelper.php:348
 msgid "Correct answers"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:321
+#: helpers/aiSummaryHelper.php:490
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:120
 msgid "Correct option"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:323
+#: helpers/aiSummaryHelper.php:492
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:122
 msgid "Correct votes"
 msgstr ""
@@ -685,53 +807,53 @@ msgid "Created"
 msgstr ""
 
 #: helpers/analyticsHelper.php:238 helpers/analyticsHelper.php:268
-#: admin/class-plugnmeet-room-page.php:196
+#: admin/class-plugnmeet-room-page.php:202
 msgid "Created At"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:667
+#: admin/class-plugnmeet-settings-page.php:730
 msgid "Custom AI provider"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:649
+#: admin/class-plugnmeet-settings-page.php:712
 msgid "Custom AI Provider (BYOK)"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:683
+#: admin/class-plugnmeet-settings-page.php:746
 msgid "Custom API endpoint"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:682
+#: admin/class-plugnmeet-settings-page.php:745
 msgid "Custom API key"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:684
+#: admin/class-plugnmeet-settings-page.php:747
 msgid "Custom authorization header"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:497
+#: admin/class-plugnmeet-settings-page.php:498
 #: admin/partials/form-parts/design.php:23
 msgid "Custom CSS URL"
 msgstr ""
 
-#: helpers/helper.php:1110
+#: helpers/helper.php:1195
 msgid "Custom instructions"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:542
+#: admin/class-plugnmeet-settings-page.php:543
 msgid "Custom logo"
 msgstr ""
 
-#: helpers/helper.php:1114
+#: helpers/helper.php:1199
 msgid "Customer Support & Product Specialist"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:621
-msgid "Default AI audio minutes"
+#: admin/class-plugnmeet-settings-page.php:620
+msgid "Default AI session duration (minutes)"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:619
-msgid "Default AI session duration (seconds)"
+#: admin/class-plugnmeet-settings-page.php:691
+msgid "Default avatar ID"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-edit-room.php:66
@@ -751,17 +873,21 @@ msgid ""
 "or you can end the current session to apply it immediately."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:686
+#: helpers/aiSummaryHelper.php:630 admin/class-plugnmeet-room-page.php:278
+msgid "Delegated model"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:749
 msgid "Delegation model"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:426 admin/class-plugnmeet-admin.php:125
+#: public/class-plugnmeet-public.php:437 admin/class-plugnmeet-admin.php:128
 #: admin/class-plugnmeet-rooms-list-table.php:111
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:40
 msgid "Delete"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:173
+#: helpers/plugnmeet-help-texts.php:178
 msgid ""
 "Delivers multiple video quality layers to ensure a smooth experience for "
 "users on weak connections. <strong>Note:</strong> Simulcast will be "
@@ -777,7 +903,7 @@ msgstr ""
 msgid "Design customization"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:579
+#: admin/class-plugnmeet-settings-page.php:580
 msgid "Display copyright text"
 msgstr ""
 
@@ -785,7 +911,7 @@ msgstr ""
 msgid "Display external link"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:180
+#: helpers/plugnmeet-help-texts.php:185
 msgid "Display the copyright text in the client footer."
 msgstr ""
 
@@ -793,7 +919,7 @@ msgstr ""
 msgid "Done"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:425 admin/class-plugnmeet-admin.php:124
+#: public/class-plugnmeet-public.php:436 admin/class-plugnmeet-admin.php:127
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:28
 msgid "Download"
 msgstr ""
@@ -803,12 +929,12 @@ msgstr ""
 msgid "Download Excel"
 msgstr ""
 
-#: helpers/analyticsHelper.php:382 helpers/aiSummaryHelper.php:229
+#: helpers/analyticsHelper.php:382 helpers/aiSummaryHelper.php:326
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:24
 msgid "Duration"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:212
+#: admin/class-plugnmeet-room-page.php:227
 msgid "Duration Usage"
 msgstr ""
 
@@ -820,59 +946,67 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:610
+#: helpers/helper.php:1278
+msgid "Enable a talking avatar"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:611
 msgid "Enable AI Agent"
 msgstr ""
 
-#: helpers/helper.php:1026
+#: helpers/helper.php:1111
 msgid "Enable AI features"
 msgstr ""
 
-#: helpers/helper.php:393
+#: helpers/helper.php:478
 msgid "Enable analytics"
 msgstr ""
 
-#: helpers/helper.php:465
+#: helpers/helper.php:550
 msgid "Enable auto cloud recording"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:658
+#: admin/class-plugnmeet-settings-page.php:721
 msgid "Enable custom AI provider"
 msgstr ""
 
-#: helpers/helper.php:904
+#: admin/class-plugnmeet-settings-page.php:666
+msgid "Enable custom avatar provider (BYOK)"
+msgstr ""
+
+#: helpers/helper.php:989
 msgid "Enable dial in on create"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:344
+#: admin/class-plugnmeet-settings-page.php:345
 msgid "Enable Dynacast"
 msgstr ""
 
-#: helpers/helper.php:847
+#: helpers/helper.php:932
 msgid "Enable encryption for chat"
 msgstr ""
 
-#: helpers/helper.php:862
+#: helpers/helper.php:947
 msgid "Enable encryption for whiteboard"
 msgstr ""
 
-#: helpers/helper.php:817
+#: helpers/helper.php:902
 msgid "Enable End-To-End Encryption (E2EE)"
 msgstr ""
 
-#: helpers/helper.php:946
+#: helpers/helper.php:1031
 msgid "Enable insights features"
 msgstr ""
 
-#: helpers/helper.php:1211
+#: helpers/helper.php:1438
 msgid "Enable MCP servers"
 msgstr ""
 
-#: helpers/helper.php:832
+#: helpers/helper.php:917
 msgid "Enable self insert key"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:353
+#: admin/class-plugnmeet-settings-page.php:354
 msgid "Enable Simulcast"
 msgstr ""
 
@@ -947,7 +1081,7 @@ msgstr ""
 msgid "Encrypt media streams between participants."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:231
+#: helpers/aiSummaryHelper.php:328
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:19
 msgid "End reason"
 msgstr ""
@@ -956,15 +1090,13 @@ msgstr ""
 msgid "End-to-end encryption"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:228
+#: helpers/aiSummaryHelper.php:325
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:18
 msgid "Ended at"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:114
-msgid ""
-"Ends the AI session automatically after this many seconds. Cannot be higher "
-"than the site-wide maximum AI session duration."
+#: admin/class-plugnmeet-admin.php:715
+msgid "Enter at most 16 milestones of 240 characters or fewer, one per line."
 msgstr ""
 
 #: public/partials/parts/login-form.php:44
@@ -975,15 +1107,24 @@ msgstr ""
 msgid "Enter your name"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:208
-#: admin/class-plugnmeet-room-page.php:213
-#: admin/class-plugnmeet-room-page.php:218
+#: admin/class-plugnmeet-room-page.php:214
+#: admin/class-plugnmeet-room-page.php:228
+#: admin/class-plugnmeet-room-page.php:235
 msgid "Estimated Cost"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:281
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:222
+#: helpers/aiSummaryHelper.php:410
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:318
 msgid "Estimated cost"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:353
+msgid "Evaluations"
+msgstr ""
+
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:152
+#, php-format
+msgid "Evaluations: %1$d · Average pronunciation score: %2$d"
 msgstr ""
 
 #: helpers/analyticsHelper.php:408
@@ -992,6 +1133,16 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-edit-room.php:114
 msgid "Expand all"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:580
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:175
+msgid "Expected"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:531
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:199
+msgid "Expected text"
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:81
@@ -1026,7 +1177,7 @@ msgstr ""
 msgid "File Name"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:202
+#: admin/class-plugnmeet-room-page.php:208
 msgid "File Size"
 msgstr ""
 
@@ -1042,24 +1193,24 @@ msgid ""
 "replaces the instructions that are currently written."
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:191
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:284
 msgid "Focus"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:560
+#: admin/class-plugnmeet-settings-page.php:561
 #: admin/partials/form-parts/design.php:89
 msgid "Footer Color"
 msgstr ""
 
-#: helpers/helper.php:1233
+#: helpers/helper.php:1460
 msgid "Forbidden topics"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:446
+#: admin/class-plugnmeet-settings-page.php:447
 msgid "Frontend design"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:453
+#: admin/class-plugnmeet-settings-page.php:454
 msgid "Frontend theme"
 msgstr ""
 
@@ -1079,16 +1230,33 @@ msgstr ""
 msgid "Good"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:674
+#: admin/class-plugnmeet-settings-page.php:737
 msgid "Google Gemini"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:551
+#: helpers/aiSummaryHelper.php:537
+msgid "Grammar issues"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:369 helpers/aiSummaryHelper.php:463
+msgid "Grand total"
+msgstr ""
+
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:370
+msgid "Grand total estimated cost"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:552
 #: admin/partials/form-parts/design.php:81
 msgid "Header Color"
 msgstr ""
 
-#: helpers/helper.php:919
+#: helpers/aiSummaryHelper.php:579
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:174
+msgid "Heard"
+msgstr ""
+
+#: helpers/helper.php:1004
 msgid "Hide phone number"
 msgstr ""
 
@@ -1114,6 +1282,12 @@ msgid ""
 "than the site-wide maximum concurrent AI sessions."
 msgstr ""
 
+#: helpers/plugnmeet-help-texts.php:115
+msgid ""
+"How many minutes each AI session may run. This limit applies to the session, "
+"AI audio, and talking avatar."
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:108
 msgid ""
 "How often, in conversation turns, the AI agent restates the session topic to "
@@ -1128,7 +1302,7 @@ msgid ""
 "session."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:145
+#: helpers/plugnmeet-help-texts.php:150
 msgid ""
 "How this room runs. Live web conference is a standard room where "
 "participants join and an AI agent can take part once it is enabled under the "
@@ -1150,6 +1324,17 @@ msgstr ""
 msgid "ID"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:633 admin/class-plugnmeet-room-page.php:281
+msgid "Image reading (vision)"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:180 helpers/aiSummaryHelper.php:274
+#: admin/class-plugnmeet-room-page.php:216
+#: admin/class-plugnmeet-room-page.php:230
+#: admin/class-plugnmeet-room-page.php:237
+msgid "Included"
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:82
 msgid ""
 "Includes all whiteboard drawings and annotations in the end-to-end "
@@ -1168,12 +1353,12 @@ msgstr ""
 msgid "Insights & AI meeting tools"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:173
+#: admin/class-plugnmeet-admin.php:199
 #: admin/partials/plugnmeet-admin-edit-room.php:63
 msgid "Insights AI"
 msgstr ""
 
-#: helpers/helper.php:1274
+#: helpers/helper.php:1370
 msgid "Instructions language"
 msgstr ""
 
@@ -1187,6 +1372,11 @@ msgid ""
 "explain complex concepts, and facilitate discussion."
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:533
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:201
+msgid "Intended text"
+msgstr ""
+
 #: admin/partials/plugnmeet-admin-edit-room.php:208
 msgid "Interactive drawing and annotation space."
 msgstr ""
@@ -1195,7 +1385,7 @@ msgstr ""
 msgid "Interactive polls and quizzes."
 msgstr ""
 
-#: helpers/helper.php:1118
+#: helpers/helper.php:1203
 msgid "Interactive Product Demo & Onboarding Guide"
 msgstr ""
 
@@ -1232,20 +1422,33 @@ msgstr ""
 msgid "Joined At"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:239
+#: helpers/aiSummaryHelper.php:336
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
 msgid "Key terms"
 msgstr ""
 
-#: helpers/helper.php:1349
+#: helpers/helper.php:1297
+msgid "Knowledge files"
+msgstr ""
+
+#: helpers/helper.php:1293
+msgid "Knowledge sources"
+msgstr ""
+
+#: helpers/helper.php:1302
 msgid "Knowledge URLs"
 msgstr ""
 
-#: helpers/helper.php:1126
+#: helpers/aiSummaryHelper.php:530
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:198
+msgid "Language"
+msgstr ""
+
+#: helpers/helper.php:1211
 msgid "Language & Communication Coach"
 msgstr ""
 
-#: helpers/helper.php:1257
+#: helpers/helper.php:1353
 msgid "Language & voice"
 msgstr ""
 
@@ -1267,29 +1470,28 @@ msgid ""
 "Leave empty to detect it automatically."
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:356
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:163
+msgid "Languages"
+msgstr ""
+
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:118
+#: helpers/plugnmeet-help-texts.php:123
 msgid "Lets the AI agent create polls during the session."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:116
+#: helpers/plugnmeet-help-texts.php:121
 msgid "Lets the AI agent draw and write on the shared whiteboard."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:121
-msgid ""
-"Lets the AI agent fetch content from the web. Only available when web fetch "
-"is allowed site-wide."
-msgstr ""
-
-#: helpers/plugnmeet-help-texts.php:120
+#: helpers/plugnmeet-help-texts.php:125
 msgid "Lets the AI agent post messages in the chat."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:117
+#: helpers/plugnmeet-help-texts.php:122
 msgid ""
 "Lets the AI agent see the whiteboard so it can read and comment on what "
 "participants draw."
@@ -1302,11 +1504,11 @@ msgid ""
 "tools."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:119
+#: helpers/plugnmeet-help-texts.php:124
 msgid "Lets the AI agent write in the shared notepad."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:148 helpers/plugnmeet-help-texts.php:184
+#: helpers/plugnmeet-help-texts.php:153 helpers/plugnmeet-help-texts.php:189
 msgid ""
 "Link an external .css file to overwrite or customize the interface styles."
 msgstr ""
@@ -1315,113 +1517,113 @@ msgstr ""
 msgid "Live Web Conference"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:427
+#: public/class-plugnmeet-public.php:438
 #: public/partials/parts/recordings.php:33
 msgid "Loading..."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:322
+#: admin/class-plugnmeet-settings-page.php:323
 msgid "Local client download url"
 msgstr ""
 
-#: helpers/helper.php:1800
+#: helpers/helper.php:2163
 msgid "Lock chat"
 msgstr ""
 
-#: helpers/helper.php:1830
+#: helpers/helper.php:2193
 msgid "Lock chat file share"
 msgstr ""
 
-#: helpers/helper.php:1815
+#: helpers/helper.php:2178
 msgid "Lock chat send message"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:132
+#: helpers/plugnmeet-help-texts.php:137
 msgid ""
 "Lock file sharing in chat for participants. They cannot share files in the "
 "chat until a moderator unlocks it."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:131
+#: helpers/plugnmeet-help-texts.php:136
 msgid ""
 "Lock message sending for participants. They can still read the chat but "
 "cannot send messages until a moderator unlocks it."
 msgstr ""
 
-#: helpers/helper.php:1725
+#: helpers/helper.php:2088
 msgid "Lock microphone"
 msgstr ""
 
-#: helpers/helper.php:1845
+#: helpers/helper.php:2208
 msgid "Lock private chat"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:133
+#: helpers/plugnmeet-help-texts.php:138
 msgid ""
 "Lock private chat for participants. They cannot send private messages to "
 "other participants until a moderator unlocks it. They can still send private "
 "messages to moderators."
 msgstr ""
 
-#: helpers/helper.php:1860
+#: helpers/helper.php:2223
 msgid "Lock reactions"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:134
+#: helpers/plugnmeet-help-texts.php:139
 msgid ""
 "Lock reactions for participants. They cannot send reactions until a "
 "moderator unlocks it."
 msgstr ""
 
-#: helpers/helper.php:1755
+#: helpers/helper.php:2118
 msgid "Lock screen sharing"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:127
+#: helpers/plugnmeet-help-texts.php:132
 msgid ""
 "Lock screen sharing for participants. They cannot share their screen until a "
 "moderator unlocks it."
 msgstr ""
 
-#: helpers/helper.php:1785
+#: helpers/helper.php:2148
 msgid "Lock shared notepad"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:130
+#: helpers/plugnmeet-help-texts.php:135
 msgid ""
 "Lock the chat for participants. They cannot use the chat until a moderator "
 "unlocks it."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:125
+#: helpers/plugnmeet-help-texts.php:130
 msgid ""
 "Lock the microphone for participants. They cannot turn on or use their "
 "microphone until a moderator unlocks it."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:129
+#: helpers/plugnmeet-help-texts.php:134
 msgid ""
 "Lock the shared notepad for participants. They cannot write in the shared "
 "notepad until a moderator unlocks it."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:126
+#: helpers/plugnmeet-help-texts.php:131
 msgid ""
 "Lock the webcam for participants. They cannot share their camera until a "
 "moderator unlocks it."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:128
+#: helpers/plugnmeet-help-texts.php:133
 msgid ""
 "Lock the whiteboard for participants. They cannot draw or annotate on the "
 "whiteboard until a moderator unlocks it."
 msgstr ""
 
-#: helpers/helper.php:1740
+#: helpers/helper.php:2103
 msgid "Lock webcam"
 msgstr ""
 
-#: helpers/helper.php:1770
+#: helpers/helper.php:2133
 msgid "Lock whiteboard"
 msgstr ""
 
@@ -1429,55 +1631,46 @@ msgstr ""
 msgid "Logo"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:149 helpers/plugnmeet-help-texts.php:185
+#: helpers/plugnmeet-help-texts.php:154 helpers/plugnmeet-help-texts.php:190
 msgid "Main accent color used for buttons, active states, and highlights."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:234
+#: admin/class-plugnmeet-admin.php:260
 msgid "Manage artifacts"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:224
+#: admin/class-plugnmeet-admin.php:250
 msgid "Manage recordings"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:214
+#: admin/class-plugnmeet-admin.php:240
 msgid "Manage Rooms"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:203
-msgid ""
-"Master switch for letting the AI agent fetch content from the web. When "
-"disabled, rooms cannot enable it."
+#: helpers/helper.php:1482
+msgid "Mandatory agent actions & milestones"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:234
+#: helpers/plugnmeet-help-texts.php:206
+msgid ""
+"Master switch for knowledge sources. When enabled, each room can select "
+"uploaded files and public https:// URLs that the AI agent may read. When "
+"disabled, the room fields are hidden and no sources are sent to the server."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:331
 msgid "Mastery level"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:622
-msgid "Maximum AI audio minutes"
+#: admin/class-plugnmeet-settings-page.php:621
+msgid "Maximum AI session duration (minutes)"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:620
-msgid "Maximum AI session duration (seconds)"
-msgstr ""
-
-#: helpers/helper.php:1372
-msgid "Maximum audio minutes"
-msgstr ""
-
-#: helpers/plugnmeet-help-texts.php:115
-msgid ""
-"Maximum audio minutes an AI session can use in this room. Cannot be higher "
-"than the site-wide maximum AI audio minutes."
-msgstr ""
-
-#: admin/class-plugnmeet-settings-page.php:618
+#: admin/class-plugnmeet-settings-page.php:619
 msgid "Maximum concurrent AI sessions"
 msgstr ""
 
-#: helpers/helper.php:1168
+#: helpers/helper.php:1261
 msgid "Maximum concurrent sessions"
 msgstr ""
 
@@ -1485,35 +1678,35 @@ msgstr ""
 msgid "Maximum participants"
 msgstr ""
 
-#: helpers/helper.php:1364
-msgid "Maximum session duration (seconds)"
+#: helpers/helper.php:1340
+msgid "Maximum session duration (minutes)"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:761
+#: admin/class-plugnmeet-settings-page.php:824
 msgid "MCP server %d allowed tools"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:720
+#: admin/class-plugnmeet-settings-page.php:783
 msgid "MCP server %d enabled"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:747
+#: admin/class-plugnmeet-settings-page.php:810
 msgid "MCP server %d headers"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:729
+#: admin/class-plugnmeet-settings-page.php:792
 msgid "MCP server %d name"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:770
+#: admin/class-plugnmeet-settings-page.php:833
 msgid "MCP server %d scope"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:738
+#: admin/class-plugnmeet-settings-page.php:801
 msgid "MCP server %d URL"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:705
+#: admin/class-plugnmeet-settings-page.php:768
 msgid "MCP Servers"
 msgstr ""
 
@@ -1522,7 +1715,7 @@ msgstr ""
 msgid "Meeting date"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:96
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:140
 msgid "Meeting Summary"
 msgstr ""
 
@@ -1542,15 +1735,56 @@ msgstr ""
 msgid "Mic Status Changes"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:203
+#: admin/class-plugnmeet-room-page.php:209
 msgid "MIME Type"
+msgstr ""
+
+#: helpers/helper.php:1504
+msgid "Minimum notepad entries"
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:119
+msgid ""
+"Minimum number of hands-on exercises where the AI agent unlocks the "
+"whiteboard or notepad for participant practice (0 to 20)."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:117
+msgid ""
+"Minimum number of quizzes or polls the AI agent must run during the session "
+"(0 to 20). Only applies when polls are allowed."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:118
+msgid ""
+"Minimum number of structured shared-notepad entries the AI agent must write "
+"during the session (0 to 20). Only applies when notepad writing is allowed."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:116
+msgid ""
+"Minimum number of whiteboard drawings or diagrams the AI agent must create "
+"during the session (0 to 20). Only applies when whiteboard writing is "
+"allowed."
+msgstr ""
+
+#: helpers/helper.php:1512
+msgid "Minimum participant exercises"
+msgstr ""
+
+#: helpers/helper.php:1496
+msgid "Minimum quizzes"
+msgstr ""
+
+#: helpers/helper.php:1488
+msgid "Minimum whiteboard drawings"
 msgstr ""
 
 #: admin/class-plugnmeet-rooms-list-table.php:89
 msgid "Mode"
 msgstr ""
 
-#: helpers/helper.php:243
+#: helpers/helper.php:328
 msgid "Moderator join first"
 msgstr ""
 
@@ -1559,11 +1793,11 @@ msgstr ""
 msgid "Moderator Password"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:462
+#: admin/class-plugnmeet-settings-page.php:463
 msgid "Modern"
 msgstr ""
 
-#: helpers/helper.php:258
+#: helpers/helper.php:343
 msgid "Mute on start"
 msgstr ""
 
@@ -1571,7 +1805,7 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:240
+#: helpers/aiSummaryHelper.php:337
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:83
 msgid "Narrative summary"
 msgstr ""
@@ -1580,50 +1814,51 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:242
+#: helpers/aiSummaryHelper.php:339
 msgid "Next session focus"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:189
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:282
 msgid "Next session plan"
 msgstr ""
 
 #: helpers/analyticsHelper.php:106 helpers/analyticsHelper.php:122
 #: helpers/analyticsHelper.php:288 helpers/analyticsHelper.php:326
-#: helpers/helper.php:250 helpers/helper.php:265 helpers/helper.php:280
-#: helpers/helper.php:295 helpers/helper.php:310 helpers/helper.php:325
-#: helpers/helper.php:340 helpers/helper.php:355 helpers/helper.php:370
-#: helpers/helper.php:385 helpers/helper.php:400 helpers/helper.php:415
-#: helpers/helper.php:442 helpers/helper.php:457 helpers/helper.php:472
-#: helpers/helper.php:487 helpers/helper.php:514 helpers/helper.php:529
-#: helpers/helper.php:556 helpers/helper.php:571 helpers/helper.php:598
-#: helpers/helper.php:625 helpers/helper.php:652 helpers/helper.php:679
-#: helpers/helper.php:711 helpers/helper.php:743 helpers/helper.php:770
-#: helpers/helper.php:797 helpers/helper.php:824 helpers/helper.php:839
-#: helpers/helper.php:854 helpers/helper.php:869 helpers/helper.php:896
-#: helpers/helper.php:911 helpers/helper.php:926 helpers/helper.php:953
-#: helpers/helper.php:969 helpers/helper.php:984 helpers/helper.php:999
-#: helpers/helper.php:1016 helpers/helper.php:1033 helpers/helper.php:1049
-#: helpers/helper.php:1066 helpers/helper.php:1387 helpers/helper.php:1732
-#: helpers/helper.php:1747 helpers/helper.php:1762 helpers/helper.php:1777
-#: helpers/helper.php:1792 helpers/helper.php:1807 helpers/helper.php:1822
-#: helpers/helper.php:1837 helpers/helper.php:1852 helpers/helper.php:1867
-#: helpers/aiSummaryHelper.php:337 admin/class-plugnmeet-settings-page.php:606
-#: admin/class-plugnmeet-settings-page.php:654
-#: admin/class-plugnmeet-settings-page.php:710
+#: helpers/helper.php:335 helpers/helper.php:350 helpers/helper.php:365
+#: helpers/helper.php:380 helpers/helper.php:395 helpers/helper.php:410
+#: helpers/helper.php:425 helpers/helper.php:440 helpers/helper.php:455
+#: helpers/helper.php:470 helpers/helper.php:485 helpers/helper.php:500
+#: helpers/helper.php:527 helpers/helper.php:542 helpers/helper.php:557
+#: helpers/helper.php:572 helpers/helper.php:599 helpers/helper.php:614
+#: helpers/helper.php:641 helpers/helper.php:656 helpers/helper.php:683
+#: helpers/helper.php:710 helpers/helper.php:737 helpers/helper.php:764
+#: helpers/helper.php:796 helpers/helper.php:828 helpers/helper.php:855
+#: helpers/helper.php:882 helpers/helper.php:909 helpers/helper.php:924
+#: helpers/helper.php:939 helpers/helper.php:954 helpers/helper.php:981
+#: helpers/helper.php:996 helpers/helper.php:1011 helpers/helper.php:1038
+#: helpers/helper.php:1054 helpers/helper.php:1069 helpers/helper.php:1084
+#: helpers/helper.php:1101 helpers/helper.php:1118 helpers/helper.php:1134
+#: helpers/helper.php:1151 helpers/helper.php:1536 helpers/helper.php:2095
+#: helpers/helper.php:2110 helpers/helper.php:2125 helpers/helper.php:2140
+#: helpers/helper.php:2155 helpers/helper.php:2170 helpers/helper.php:2185
+#: helpers/helper.php:2200 helpers/helper.php:2215 helpers/helper.php:2230
+#: helpers/aiSummaryHelper.php:506 admin/class-plugnmeet-settings-page.php:607
+#: admin/class-plugnmeet-settings-page.php:662
+#: admin/class-plugnmeet-settings-page.php:717
+#: admin/class-plugnmeet-settings-page.php:773
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:137
 msgid "No"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:618
+#: admin/class-plugnmeet-admin.php:753
 msgid "No id was sent"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:422
+#: public/class-plugnmeet-public.php:433
 msgid "No recordings found"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:361
+#: public/class-plugnmeet-public.php:365
 msgid "no room found"
 msgstr ""
 
@@ -1631,16 +1866,16 @@ msgstr ""
 msgid "No rooms found."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:178
+#: admin/class-plugnmeet-admin.php:204
 msgid "No users found."
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:174
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:178
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:267
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:271
 msgid "Not used"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:176
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:269
 msgid "Notepad"
 msgstr ""
 
@@ -1648,25 +1883,35 @@ msgstr ""
 msgid "Notepad Status Count"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:353
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:154
+#: helpers/aiSummaryHelper.php:612
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:204
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:247
 msgid "Notes"
 msgstr ""
 
-#: helpers/helper.php:719
+#: helpers/helper.php:804
 msgid "Number of rooms"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:232
+#: helpers/aiSummaryHelper.php:582
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:177
+msgid "Occurrences"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:329
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:20
 msgid "Off-topic redirects"
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:186
+msgid "Only %d knowledge sources can be used. Remove a file or a URL first."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:24
 msgid "Only allow moderators to use their webcams."
 msgstr ""
 
-#: helpers/helper.php:1159
+#: helpers/helper.php:1252
 msgid "Open session for each user"
 msgstr ""
 
@@ -1677,62 +1922,79 @@ msgid ""
 "the users you select below can start it."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:675
+#: admin/class-plugnmeet-settings-page.php:738
 msgid "OpenAI / Compatible"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:172
+#: helpers/plugnmeet-help-texts.php:177
 msgid ""
 "Optimizes performance by dynamically pausing video layers that are not being "
 "viewed by participants. This significantly reduces server-side CPU and "
 "bandwidth usage."
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:78
+#: admin/class-plugnmeet-room-page.php:79
 msgid ""
 "Optional custom API credentials and model overrides for AI agent sessions."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:210
+#: helpers/plugnmeet-help-texts.php:220
 msgid ""
 "Optional header format used to send the API key, for example Bearer {key}. "
 "Leave empty to use the provider default."
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:79
+#: helpers/plugnmeet-help-texts.php:213
+msgid ""
+"Optional header name used to send the avatar API key, for example <code>x-"
+"api-key</code> or <code>Authorization</code>."
+msgstr ""
+
+#: admin/class-plugnmeet-room-page.php:80
 msgid ""
 "Optional Model Context Protocol (MCP) tool servers available to AI agents "
 "and AI text chat."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:221
+#: helpers/plugnmeet-help-texts.php:231
 msgid ""
 "Optional request headers for MCP server %d as a JSON object, for example "
 "{\"Authorization\": \"Bearer YOUR_TOKEN\"}."
 msgstr ""
 
-#: helpers/analyticsHelper.php:237 admin/class-plugnmeet-settings-page.php:337
+#: helpers/analyticsHelper.php:237 admin/class-plugnmeet-settings-page.php:338
 msgid "Options"
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:120
+msgid ""
+"Ordered list of mandatory milestones or activities the AI agent must "
+"complete during the session, one per line (up to 16 milestones of 240 "
+"characters each)."
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-edit-room.php:60
 msgid "Other features"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:233
+#: helpers/aiSummaryHelper.php:330
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:53
 msgid "Overall score"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:218
+#: helpers/aiSummaryHelper.php:355
+msgid "Overall verdict"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:315
 msgid "Overview"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:127 admin/class-plugnmeet-admin.php:150
+#: admin/class-plugnmeet-admin.php:130 admin/class-plugnmeet-admin.php:153
 msgid "Page"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:235
+#: helpers/aiSummaryHelper.php:332
 msgid "Participation"
 msgstr ""
 
@@ -1741,7 +2003,7 @@ msgstr ""
 msgid "Participation: %s"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:324
+#: helpers/aiSummaryHelper.php:493
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:123
 msgid "Passed"
 msgstr ""
@@ -1750,12 +2012,25 @@ msgstr ""
 msgid "Password"
 msgstr ""
 
+#: helpers/plugnmeet-help-texts.php:126
+msgid ""
+"PDF, Word, Excel, PowerPoint, PNG, JPEG, WebP, TXT or MD. Maximum 10 MB per "
+"file. Only the first 25 pages of a document are read; scanned pages are "
+"transcribed only for the first 10. Images and scans need a vision-capable AI "
+"provider. Files and URLs share a limit of 20 sources."
+msgstr ""
+
 #: admin/partials/plugnmeet-admin-edit-room.php:72
 #: admin/partials/plugnmeet-admin-edit-room.php:421
 msgid "Permission"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:424
+#: helpers/aiSummaryHelper.php:532
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:200
+msgid "Phonetic heard"
+msgstr ""
+
+#: public/class-plugnmeet-public.php:435
 msgid "Play"
 msgstr ""
 
@@ -1767,7 +2042,7 @@ msgstr ""
 msgid "Please enter your name to join the meeting."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:203 admin/class-plugnmeet-admin.php:204
+#: admin/class-plugnmeet-admin.php:229 admin/class-plugnmeet-admin.php:230
 msgid "Plug-N-Meet"
 msgstr ""
 
@@ -1779,19 +2054,19 @@ msgstr ""
 msgid "Plug-N-Meet web conference integration with WordPress"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:290
+#: admin/class-plugnmeet-settings-page.php:291
 msgid "plugNmeet API Key"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:490
+#: admin/class-plugnmeet-settings-page.php:491
 msgid "plugNmeet Client design"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:299
+#: admin/class-plugnmeet-settings-page.php:300
 msgid "plugNmeet Secret"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:281
+#: admin/class-plugnmeet-settings-page.php:282
 msgid "plugNmeet Server URL"
 msgstr ""
 
@@ -1808,24 +2083,22 @@ msgstr ""
 msgid "Pre"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:199
-msgid "Pre-filled maximum AI session duration, in seconds, for new rooms."
+#: helpers/plugnmeet-help-texts.php:204
+msgid ""
+"Pre-filled maximum AI session duration in minutes for new rooms (applies to "
+"session, audio, and avatar)."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:201
-msgid "Pre-filled maximum audio minutes for AI sessions in new rooms."
-msgstr ""
-
-#: helpers/helper.php:1181
+#: helpers/helper.php:1313
 msgid "Preset instructions"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:208
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:301
 msgid "Previous session context"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:470
-#: admin/class-plugnmeet-settings-page.php:506
+#: admin/class-plugnmeet-settings-page.php:471
+#: admin/class-plugnmeet-settings-page.php:507
 #: admin/partials/form-parts/design.php:31
 msgid "Primary Color"
 msgstr ""
@@ -1834,17 +2107,26 @@ msgstr ""
 msgid "Private Chat Messages"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:348
+#: helpers/aiSummaryHelper.php:607
 msgid "Progress Log"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:148
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:241
 msgid "Progress log"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:278
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:219
+#: helpers/aiSummaryHelper.php:403
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:312
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:63
 msgid "Prompt tokens"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:632 admin/class-plugnmeet-room-page.php:280
+msgid "Pronunciation assessment"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:536
+msgid "Pronunciation issues"
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:79
@@ -1862,11 +2144,18 @@ msgstr ""
 msgid "Public Chat Messages"
 msgstr ""
 
-#: helpers/helper.php:1888 admin/class-plugnmeet-rooms-list-table.php:77
+#: helpers/plugnmeet-help-texts.php:127
+msgid ""
+"Public web pages the AI agent may read for this session, one https:// URL on "
+"port 443 per line. No IP addresses or internal hosts. Files and URLs share a "
+"limit of 20 sources."
+msgstr ""
+
+#: helpers/helper.php:2251 admin/class-plugnmeet-rooms-list-table.php:77
 msgid "Published"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:144
+#: helpers/plugnmeet-help-texts.php:149
 msgid ""
 "Published rooms are available to users on the room page. Unpublished rooms "
 "stay hidden until you publish them again."
@@ -1876,12 +2165,12 @@ msgstr ""
 msgid "Push high-quality streams via OBS/RTMP/WHIP."
 msgstr ""
 
-#: helpers/analyticsHelper.php:236 helpers/aiSummaryHelper.php:320
+#: helpers/analyticsHelper.php:236 helpers/aiSummaryHelper.php:489
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:119
 msgid "Question"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:312
+#: helpers/aiSummaryHelper.php:481
 msgid "Quiz"
 msgstr ""
 
@@ -1889,7 +2178,7 @@ msgstr ""
 msgid "Quiz evaluation"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:250
+#: helpers/aiSummaryHelper.php:347
 msgid "Quizzes"
 msgstr ""
 
@@ -1902,7 +2191,7 @@ msgstr ""
 msgid "Raise Hand Count"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:685
+#: admin/class-plugnmeet-settings-page.php:748
 msgid "Realtime model"
 msgstr ""
 
@@ -1927,10 +2216,14 @@ msgstr ""
 msgid "Recording Status Count"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:225
+#: admin/class-plugnmeet-admin.php:251
 #: admin/class-plugnmeet-rooms-list-table.php:110
 #: public/partials/parts/recordings.php:20
 msgid "Recordings"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:573
+msgid "Recurring pronunciation issues"
 msgstr ""
 
 #: helpers/ajaxHelper.php:631
@@ -1941,15 +2234,19 @@ msgstr ""
 msgid "Redirecting..."
 msgstr ""
 
-#: helpers/helper.php:1414 admin/class-plugnmeet-admin.php:179
+#: helpers/helper.php:291 admin/class-plugnmeet-admin.php:187
+msgid "Remove"
+msgstr ""
+
+#: helpers/helper.php:1563 admin/class-plugnmeet-admin.php:205
 msgid "Remove user"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:175
+#: admin/class-plugnmeet-admin.php:201
 msgid "Replace the current agent instructions with the selected preset?"
 msgstr ""
 
-#: helpers/helper.php:1267
+#: helpers/helper.php:1363
 msgid "Reply language"
 msgstr ""
 
@@ -1957,14 +2254,19 @@ msgstr ""
 msgid "Require <br/> Password"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:161
+#: helpers/plugnmeet-help-texts.php:166
 msgid ""
 "Require users with this role to enter a password before joining, depending "
 "on their join mode."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:277
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:218
+#: helpers/helper.php:1520
+msgid "Required milestones (one per line)"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:402
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:311
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:62
 #: admin/partials/form-parts/permission.php:81
 msgid "Role"
 msgstr ""
@@ -1977,7 +2279,7 @@ msgstr ""
 msgid "Room access per WordPress role."
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:58
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:102
 msgid "Room Analytics"
 msgstr ""
 
@@ -1985,7 +2287,7 @@ msgstr ""
 msgid "Room Creation Time"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:638
+#: admin/class-plugnmeet-admin.php:773
 msgid "Room deleted successfully"
 msgstr ""
 
@@ -1997,7 +2299,7 @@ msgstr ""
 msgid "Room Duration"
 msgstr ""
 
-#: helpers/helper.php:238
+#: helpers/helper.php:323
 msgid "Room duration"
 msgstr ""
 
@@ -2010,11 +2312,11 @@ msgstr ""
 msgid "Room features"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:426
+#: admin/class-plugnmeet-settings-page.php:427
 msgid "Room Host Page"
 msgstr ""
 
-#: helpers/analyticsHelper.php:357 admin/class-plugnmeet-room-page.php:194
+#: helpers/analyticsHelper.php:357 admin/class-plugnmeet-room-page.php:200
 msgid "Room ID"
 msgstr ""
 
@@ -2027,7 +2329,7 @@ msgstr ""
 msgid "room Id is missing"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:344
+#: public/class-plugnmeet-public.php:348
 msgid "Room ID not provided for the shortcode."
 msgstr ""
 
@@ -2043,11 +2345,11 @@ msgstr ""
 msgid "Room mode"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:435
+#: admin/class-plugnmeet-settings-page.php:436
 msgid "Room Slug Path"
 msgstr ""
 
-#: helpers/helper.php:1897
+#: helpers/helper.php:2260
 msgid "Room Status"
 msgstr ""
 
@@ -2060,7 +2362,7 @@ msgstr ""
 msgid "Room title"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:215
+#: admin/class-plugnmeet-admin.php:241
 #: admin/class-plugnmeet-rooms-list-table.php:24
 #: admin/partials/plugnmeet-admin-display-rooms.php:21
 msgid "Rooms"
@@ -2070,12 +2372,12 @@ msgstr ""
 msgid "RTMP Status Count"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:241
+#: helpers/aiSummaryHelper.php:338
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:88
 msgid "Rubric notes"
 msgstr ""
 
-#: helpers/helper.php:1150
+#: helpers/helper.php:1243
 msgid "Run AI agent in this room"
 msgstr ""
 
@@ -2086,11 +2388,16 @@ msgid ""
 "agent always runs, so this option is not shown."
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:534
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:202
+msgid "Score"
+msgstr ""
+
 #: helpers/analyticsHelper.php:396
 msgid "Screen Share Status Changes"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:384
+#: admin/class-plugnmeet-settings-page.php:385
 msgid "Screen Sharing Resolution"
 msgstr ""
 
@@ -2102,12 +2409,12 @@ msgstr ""
 msgid "Search by name or email"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:177
+#: admin/class-plugnmeet-admin.php:203
 msgid "Searching…"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:479
-#: admin/class-plugnmeet-settings-page.php:515
+#: admin/class-plugnmeet-settings-page.php:480
+#: admin/class-plugnmeet-settings-page.php:516
 #: admin/partials/form-parts/design.php:39
 msgid "Secondary Color"
 msgstr ""
@@ -2116,12 +2423,21 @@ msgstr ""
 msgid "See Excel Report"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:151
+#: helpers/aiSummaryHelper.php:578
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:173
+msgid "Segment"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:152
 msgid "Select a page"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:41
 msgid "Select All"
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:181
+msgid "Select knowledge files"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifacts.php:23
@@ -2137,27 +2453,27 @@ msgstr ""
 msgid "Selected"
 msgstr ""
 
-#: helpers/helper.php:1425
+#: helpers/helper.php:1574
 msgid "Selected users"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:274
+#: admin/class-plugnmeet-settings-page.php:275
 msgid "Server Settings"
 msgstr ""
 
-#: helpers/helper.php:1361
-msgid "Session limits"
+#: helpers/aiSummaryHelper.php:629 admin/class-plugnmeet-room-page.php:277
+msgid "Session"
 msgstr ""
 
-#: helpers/helper.php:1157
+#: helpers/helper.php:1250
 msgid "Session mode"
 msgstr ""
 
-#: helpers/helper.php:1194
+#: helpers/helper.php:1326
 msgid "Session topic"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:143
+#: helpers/plugnmeet-help-texts.php:148
 msgid ""
 "Set this value to limit how many users can join the session at the same time."
 " Set it to 0 to allow unlimited participants. This value cannot be changed "
@@ -2165,15 +2481,15 @@ msgid ""
 "session, or you can end the current session to apply it immediately."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:243
+#: admin/class-plugnmeet-settings-page.php:244
 msgid "Setting saved"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:244 admin/class-plugnmeet-admin.php:245
+#: admin/class-plugnmeet-admin.php:270 admin/class-plugnmeet-admin.php:271
 msgid "Settings"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:714
+#: admin/class-plugnmeet-settings-page.php:777
 msgid "Shared (AI agent and text chat)"
 msgstr ""
 
@@ -2181,7 +2497,7 @@ msgstr ""
 msgid "Shared notepad"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:219
+#: helpers/plugnmeet-help-texts.php:229
 msgid "Short identifier used to reference MCP server %d."
 msgstr ""
 
@@ -2201,17 +2517,30 @@ msgstr ""
 msgid "Show recordings"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:569
+#: helpers/plugnmeet-help-texts.php:114
+msgid "Show the AI agent with a lip-synced talking avatar during the session."
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:570
 #: admin/partials/form-parts/design.php:97
 msgid "Side Panel Color"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:684
+msgid "Simli"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-edit-room.php:309
 msgid "SIP dial-in"
 msgstr ""
 
-#: helpers/helper.php:1287
+#: helpers/helper.php:1383
 msgid "Speaking rate"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:517
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:148
+msgid "Speech evaluation"
 msgstr ""
 
 #: helpers/analyticsHelper.php:366
@@ -2226,7 +2555,7 @@ msgstr ""
 msgid "Split participants into sub-rooms."
 msgstr ""
 
-#: helpers/helper.php:1260
+#: helpers/helper.php:1356
 msgid "Spoken language"
 msgstr ""
 
@@ -2234,18 +2563,18 @@ msgstr ""
 msgid "Start AI Session"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:227
+#: helpers/aiSummaryHelper.php:324
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:17
 msgid "Started at"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:353
+#: helpers/aiSummaryHelper.php:612
 #: admin/class-plugnmeet-rooms-list-table.php:93
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:153
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:246
 msgid "Status"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:417
+#: admin/class-plugnmeet-settings-page.php:418
 msgid "Stop mic track on mute"
 msgstr ""
 
@@ -2253,16 +2582,17 @@ msgstr ""
 msgid "Stream the session to external platforms."
 msgstr ""
 
-#: helpers/helper.php:1240
+#: helpers/helper.php:1467
 msgid "Strict topic enforcement"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:238
+#: helpers/aiSummaryHelper.php:335
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:34
 msgid "Struggled with"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:223
+#: helpers/aiSummaryHelper.php:320 helpers/aiSummaryHelper.php:529
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:197
 msgid "Student"
 msgstr ""
 
@@ -2280,19 +2610,23 @@ msgid ""
 "subtopic of the session topic."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:459
+#: admin/class-plugnmeet-admin.php:483
 msgid "Successfully saved room data"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:499
+#: admin/class-plugnmeet-admin.php:520
 msgid "Successfully updated room data"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:687
+#: helpers/aiSummaryHelper.php:631 admin/class-plugnmeet-room-page.php:279
+msgid "Summaries"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:750
 msgid "Summarize model"
 msgstr ""
 
-#: helpers/helper.php:1074
+#: helpers/helper.php:1159
 msgid "Summary instructions"
 msgstr ""
 
@@ -2311,43 +2645,65 @@ msgid ""
 "private chat will be possible."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:150 helpers/plugnmeet-help-texts.php:186
+#: helpers/plugnmeet-help-texts.php:155 helpers/plugnmeet-help-texts.php:191
 msgid "The accent color used for secondary UI elements."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:546
+#: admin/class-plugnmeet-admin.php:651
 msgid "The AI agent needs a topic. Please fill in the session topic."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:552
+#: admin/class-plugnmeet-admin.php:657
 msgid "The AI agent needs instructions. Please fill in the agent instructions."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:549
+#: helpers/helper.php:1294
+msgid ""
+"The AI agent reads these files and pages during the session and grounds its "
+"answers in them. Without any source it answers mostly from its general "
+"training knowledge."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:654
 msgid "The AI agent session topic must be 200 characters or shorter."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:208
+#: admin/class-plugnmeet-admin.php:576
+msgid ""
+"The AI agent uses at most %d knowledge sources. Remove some files or URLs."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:211
+msgid ""
+"The API key used to authenticate against the avatar provider. It is never "
+"stored in the room metadata."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:218
 msgid ""
 "The API key used to authenticate against the custom AI provider. It is "
 "stored unencrypted in the WordPress options table."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:169
+#: helpers/plugnmeet-help-texts.php:174
 msgid ""
 "The API secret provided by your PlugNmeet server used for secure "
 "authentication."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:177
+#: helpers/plugnmeet-help-texts.php:182
 msgid "The audio quality profile optimized for the session."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:167
+#: helpers/plugnmeet-help-texts.php:209
+msgid "The avatar provider used for bring-your-own-key requests."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:172
 msgid "The base URL of your PlugNmeet server (e.g., https://pnm.example.com)."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:174
+#: helpers/plugnmeet-help-texts.php:179
 msgid ""
 "The encoding standard for video transmission. VP8 is the default and offers "
 "the widest browser compatibility. VP9 offers a superior balance of video "
@@ -2357,11 +2713,11 @@ msgid ""
 "if you deviate from the default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:220
+#: helpers/plugnmeet-help-texts.php:230
 msgid "The endpoint URL of MCP server %d."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:183
+#: helpers/plugnmeet-help-texts.php:188
 msgid ""
 "The first part of every room link. The default plugnmeet/room gives links "
 "like yoursite.com/plugnmeet/room/room-id; you can change it to any word you "
@@ -2369,24 +2725,21 @@ msgid ""
 "simply click \"Save Changes\"."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:200
-msgid "The highest AI session duration, in seconds, that a room can set."
+#: helpers/plugnmeet-help-texts.php:205
+msgid ""
+"The highest AI session duration in minutes that a room can set (maximum 120)."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:202
-msgid "The highest audio minutes a room can set for an AI session."
-msgstr ""
-
-#: helpers/plugnmeet-help-texts.php:198
+#: helpers/plugnmeet-help-texts.php:203
 msgid ""
 "The highest number of AI sessions a room can allow to run at the same time."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:175
+#: helpers/plugnmeet-help-texts.php:180
 msgid "The initial resolution setting for participant cameras."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:176
+#: helpers/plugnmeet-help-texts.php:181
 msgid "The initial resolution setting for screen sharing."
 msgstr ""
 
@@ -2394,7 +2747,7 @@ msgstr ""
 msgid "The item was deleted successfully."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:193
+#: helpers/plugnmeet-help-texts.php:198
 msgid ""
 "The main color of the selected frontend design: the Join button, accents and "
 "focus rings on the room page. Leave blank to use the design's default."
@@ -2419,19 +2772,19 @@ msgid ""
 "session."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:211
+#: helpers/plugnmeet-help-texts.php:221
 msgid ""
 "The model used for realtime voice sessions. Leave empty to use the provider "
 "default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:212
+#: helpers/plugnmeet-help-texts.php:222
 msgid ""
 "The model used for tool delegation tasks. Leave empty to use the provider "
 "default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:213
+#: helpers/plugnmeet-help-texts.php:223
 msgid ""
 "The model used to summarize AI sessions. Leave empty to use the provider "
 "default."
@@ -2441,13 +2794,13 @@ msgstr ""
 msgid "The name participants see for the AI agent."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:138
+#: helpers/plugnmeet-help-texts.php:143
 msgid ""
 "The name used for the meeting header. It helps participants identify the "
 "session."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:182
+#: helpers/plugnmeet-help-texts.php:187
 msgid ""
 "The page a room link opens on. By default the room opens inside your theme's "
 "normal layout; for a clean, distraction-free meeting view, create an empty "
@@ -2455,13 +2808,13 @@ msgid ""
 "Permalinks and simply click \"Save Changes\"."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:140
+#: helpers/plugnmeet-help-texts.php:145
 msgid ""
 "The password required to join this room as a moderator. It is auto-generated "
 "when the room is created and can be replaced."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:141
+#: helpers/plugnmeet-help-texts.php:146
 msgid ""
 "The password required to join this room as an attendee. It is auto-generated "
 "when the room is created and can be replaced."
@@ -2471,7 +2824,7 @@ msgstr ""
 msgid "The password you entered is incorrect. Please try again."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:151 helpers/plugnmeet-help-texts.php:187
+#: helpers/plugnmeet-help-texts.php:156 helpers/plugnmeet-help-texts.php:192
 msgid "The primary background color of the interface."
 msgstr ""
 
@@ -2494,8 +2847,14 @@ msgid ""
 "cloud and local recording options will be hidden from moderators."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:207
+#: helpers/plugnmeet-help-texts.php:217
 msgid "The provider used for bring-your-own-key requests."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:210
+msgid ""
+"The provider-specific avatar or face ID used for custom avatar requests. "
+"Leave empty to use the provider default."
 msgstr ""
 
 #: helpers/ajaxHelper.php:414
@@ -2506,21 +2865,25 @@ msgstr ""
 msgid "The recordings are being merged. This may take a few moments."
 msgstr ""
 
+#: admin/class-plugnmeet-admin.php:696
+msgid "The required activity count must be between 0 and 20."
+msgstr ""
+
 #: helpers/ajaxHelper.php:504 helpers/ajaxHelper.php:655
 msgid "The room you are trying to join does not exist."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:194
+#: helpers/plugnmeet-help-texts.php:199
 msgid ""
 "The secondary color of the selected frontend design: soft backgrounds and "
 "the recordings table header. Leave blank to use the design's default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:168
+#: helpers/plugnmeet-help-texts.php:173
 msgid "The unique API key provided by your PlugNmeet server."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:137
+#: helpers/plugnmeet-help-texts.php:142
 msgid ""
 "The unique ID of this room and everything tied to it. The SDK uses this ID "
 "to create the room, and recordings, artifacts and other room data will "
@@ -2536,7 +2899,7 @@ msgid ""
 "selected."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:460
+#: admin/class-plugnmeet-settings-page.php:461
 msgid "Theme default (no plugin CSS)"
 msgstr ""
 
@@ -2552,6 +2915,10 @@ msgid ""
 "available; please log in with an authorized account."
 msgstr ""
 
+#: helpers/helper.php:295
+msgid "This file no longer exists"
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:58
 msgid ""
 "This message is shown to users while they are waiting to be admitted to the "
@@ -2563,25 +2930,30 @@ msgstr ""
 msgid "This room is not currently active. Please contact the administrator."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:265 admin/class-plugnmeet-admin.php:367
-#: admin/class-plugnmeet-admin.php:609
+#: helpers/aiSummaryHelper.php:581
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:176
+msgid "Tip"
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:291 admin/class-plugnmeet-admin.php:393
+#: admin/class-plugnmeet-admin.php:744
 msgid "Token mismatched"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:207
+#: admin/class-plugnmeet-room-page.php:213
 msgid "Token Usage"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:226
+#: helpers/aiSummaryHelper.php:323
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:16
 msgid "Topic"
 msgstr ""
 
-#: helpers/helper.php:1223
+#: helpers/helper.php:1450
 msgid "Topic boundaries & guardrails"
 msgstr ""
 
-#: helpers/helper.php:1247
+#: helpers/helper.php:1474
 msgid "Topic reminder interval (turns)"
 msgstr ""
 
@@ -2592,16 +2964,17 @@ msgid ""
 "the session topic."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:298
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:238
+#: helpers/aiSummaryHelper.php:431
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:337
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:86
 msgid "Total"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:149
+#: admin/class-plugnmeet-admin.php:152
 msgid "Total artifacts"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:246
+#: helpers/aiSummaryHelper.php:343
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:29
 msgid "Total cost"
 msgstr ""
@@ -2610,13 +2983,14 @@ msgstr ""
 msgid "Total Participants"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:126
+#: admin/class-plugnmeet-admin.php:129
 msgid "Total recordings"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:245 helpers/aiSummaryHelper.php:280
+#: helpers/aiSummaryHelper.php:342 helpers/aiSummaryHelper.php:405
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:28
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:221
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:314
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:65
 msgid "Total tokens"
 msgstr ""
 
@@ -2628,18 +3002,24 @@ msgstr ""
 msgid "Transcription, chat translation and AI tools."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:230
+#: helpers/aiSummaryHelper.php:327
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:27
 msgid "Turns"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:195
+#: admin/class-plugnmeet-room-page.php:201
 #: admin/partials/plugnmeet-admin-display-artifacts.php:40
 msgid "Type"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:244
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:198
+#: helpers/helper.php:1523
+msgid ""
+"Understand the problem statement\n"
+"Complete a practice example"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:341
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:291
 msgid "Unfinished subtopics"
 msgstr ""
 
@@ -2650,59 +3030,78 @@ msgid ""
 "shared content."
 msgstr ""
 
-#: helpers/helper.php:1892 admin/class-plugnmeet-rooms-list-table.php:77
+#: helpers/helper.php:2255 admin/class-plugnmeet-rooms-list-table.php:77
 msgid "Unpublished"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:312
+#: admin/class-plugnmeet-admin.php:338
 msgid "Unzip failed"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:198
+#: admin/class-plugnmeet-settings-page.php:199
 msgid "Update"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:309
+#: admin/class-plugnmeet-admin.php:335
 msgid "Updated client successfully"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:153 helpers/plugnmeet-help-texts.php:179
+#: helpers/plugnmeet-help-texts.php:158 helpers/plugnmeet-help-texts.php:184
 msgid ""
 "Upload your logo to the meeting room. If left blank, the default PlugNmeet "
 "logo will be used."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:183
+#: admin/class-plugnmeet-settings-page.php:184
 #: admin/partials/form-parts/design.php:64
 #: admin/partials/form-parts/design.php:77
 msgid "Upload/Select image"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:270
+#: helpers/aiSummaryHelper.php:393
 msgid "Usage"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:214
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:307
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:58
 msgid "Usage breakdown"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:206
+#: helpers/aiSummaryHelper.php:373 helpers/aiSummaryHelper.php:470
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:377
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:97
+msgid ""
+"Usage marked as included ran on your own provider key and is billed by that "
+"provider, not by plugNmeet."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:182
+msgid "Use these files"
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:216
 msgid ""
 "Use your own AI provider credentials and models instead of the plugNmeet "
 "defaults."
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:174
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:178
+#: helpers/plugnmeet-help-texts.php:208
+msgid ""
+"Use your own avatar provider credentials and avatar instead of the plugNmeet "
+"defaults."
+msgstr ""
+
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:267
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:271
 msgid "Used"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:71
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:115
 msgid "User Analytics"
 msgstr ""
 
 #: helpers/analyticsHelper.php:378 helpers/analyticsHelper.php:379
-#: helpers/analyticsHelper.php:380 helpers/aiSummaryHelper.php:224
+#: helpers/analyticsHelper.php:380 helpers/aiSummaryHelper.php:321
 msgid "User ID"
 msgstr ""
 
@@ -2715,27 +3114,32 @@ msgstr ""
 msgid "Users Info"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:160
+#: helpers/plugnmeet-help-texts.php:165
 msgid ""
 "Users with this role join as attendees: regular participants whose "
 "permissions are limited by the room features and default lock settings."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:159
+#: helpers/plugnmeet-help-texts.php:164
 msgid ""
 "Users with this role join as moderators and can manage the session: mute or "
 "lock participants, control recordings, polls and breakout rooms."
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:362
+#: helpers/aiSummaryHelper.php:535
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:203
+msgid "Verdict"
+msgstr ""
+
+#: admin/class-plugnmeet-settings-page.php:363
 msgid "Video Codec"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:147
+#: admin/class-plugnmeet-admin.php:150
 msgid "View"
 msgstr ""
 
-#: helpers/helper.php:1281
+#: helpers/helper.php:1377
 msgid "Voice"
 msgstr ""
 
@@ -2749,7 +3153,7 @@ msgstr ""
 msgid "Voted Poll Count"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:322
+#: helpers/aiSummaryHelper.php:491
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:121
 msgid "Votes"
 msgstr ""
@@ -2758,12 +3162,12 @@ msgstr ""
 msgid "Waiting room"
 msgstr ""
 
-#: helpers/helper.php:687
+#: helpers/helper.php:772
 msgid "Waiting room message"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:243
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:194
+#: helpers/aiSummaryHelper.php:340
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:287
 msgid "Warm up"
 msgstr ""
 
@@ -2806,17 +3210,11 @@ msgstr ""
 msgid "Web Conference + AI"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:122
-msgid ""
-"Web pages the AI agent may read for this session, one https:// URL per line. "
-"Only used when web fetch is allowed."
-msgstr ""
-
 #: helpers/analyticsHelper.php:391
 msgid "Webcam Enabled Duration"
 msgstr ""
 
-#: admin/class-plugnmeet-settings-page.php:371
+#: admin/class-plugnmeet-settings-page.php:372
 msgid "Webcam Resolution"
 msgstr ""
 
@@ -2850,7 +3248,7 @@ msgid ""
 "participant but reminds them of the session topic."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:178
+#: helpers/plugnmeet-help-texts.php:183
 msgid ""
 "When enabled, the microphone track is fully stopped while muted instead of "
 "just being silenced, so no audio data is sent while muted."
@@ -2874,14 +3272,14 @@ msgid ""
 "recommended to keep this off so duplicate joins are prevented."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:223
+#: helpers/plugnmeet-help-texts.php:233
 msgid ""
 "Where the tools of MCP server %d are available: AI agent only, AI text chat "
 "only, or shared between both."
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-edit-room.php:207
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:172
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:265
 msgid "Whiteboard"
 msgstr ""
 
@@ -2897,37 +3295,38 @@ msgstr ""
 msgid "Whiteboard Files Count"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:170
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:263
 msgid "Workspace activity"
 msgstr ""
 
-#: helpers/helper.php:1301
+#: helpers/helper.php:1397
 msgid "Workspace tools"
 msgstr ""
 
 #: helpers/analyticsHelper.php:106 helpers/analyticsHelper.php:122
 #: helpers/analyticsHelper.php:288 helpers/analyticsHelper.php:326
-#: helpers/helper.php:246 helpers/helper.php:261 helpers/helper.php:276
-#: helpers/helper.php:291 helpers/helper.php:306 helpers/helper.php:321
-#: helpers/helper.php:336 helpers/helper.php:351 helpers/helper.php:366
-#: helpers/helper.php:381 helpers/helper.php:396 helpers/helper.php:411
-#: helpers/helper.php:438 helpers/helper.php:453 helpers/helper.php:468
-#: helpers/helper.php:483 helpers/helper.php:510 helpers/helper.php:525
-#: helpers/helper.php:552 helpers/helper.php:567 helpers/helper.php:594
-#: helpers/helper.php:621 helpers/helper.php:648 helpers/helper.php:675
-#: helpers/helper.php:707 helpers/helper.php:739 helpers/helper.php:766
-#: helpers/helper.php:793 helpers/helper.php:820 helpers/helper.php:835
-#: helpers/helper.php:850 helpers/helper.php:865 helpers/helper.php:892
-#: helpers/helper.php:907 helpers/helper.php:922 helpers/helper.php:949
-#: helpers/helper.php:965 helpers/helper.php:980 helpers/helper.php:995
-#: helpers/helper.php:1012 helpers/helper.php:1029 helpers/helper.php:1045
-#: helpers/helper.php:1062 helpers/helper.php:1386 helpers/helper.php:1728
-#: helpers/helper.php:1743 helpers/helper.php:1758 helpers/helper.php:1773
-#: helpers/helper.php:1788 helpers/helper.php:1803 helpers/helper.php:1818
-#: helpers/helper.php:1833 helpers/helper.php:1848 helpers/helper.php:1863
-#: helpers/aiSummaryHelper.php:337 admin/class-plugnmeet-settings-page.php:606
-#: admin/class-plugnmeet-settings-page.php:654
-#: admin/class-plugnmeet-settings-page.php:710
+#: helpers/helper.php:331 helpers/helper.php:346 helpers/helper.php:361
+#: helpers/helper.php:376 helpers/helper.php:391 helpers/helper.php:406
+#: helpers/helper.php:421 helpers/helper.php:436 helpers/helper.php:451
+#: helpers/helper.php:466 helpers/helper.php:481 helpers/helper.php:496
+#: helpers/helper.php:523 helpers/helper.php:538 helpers/helper.php:553
+#: helpers/helper.php:568 helpers/helper.php:595 helpers/helper.php:610
+#: helpers/helper.php:637 helpers/helper.php:652 helpers/helper.php:679
+#: helpers/helper.php:706 helpers/helper.php:733 helpers/helper.php:760
+#: helpers/helper.php:792 helpers/helper.php:824 helpers/helper.php:851
+#: helpers/helper.php:878 helpers/helper.php:905 helpers/helper.php:920
+#: helpers/helper.php:935 helpers/helper.php:950 helpers/helper.php:977
+#: helpers/helper.php:992 helpers/helper.php:1007 helpers/helper.php:1034
+#: helpers/helper.php:1050 helpers/helper.php:1065 helpers/helper.php:1080
+#: helpers/helper.php:1097 helpers/helper.php:1114 helpers/helper.php:1130
+#: helpers/helper.php:1147 helpers/helper.php:1535 helpers/helper.php:2091
+#: helpers/helper.php:2106 helpers/helper.php:2121 helpers/helper.php:2136
+#: helpers/helper.php:2151 helpers/helper.php:2166 helpers/helper.php:2181
+#: helpers/helper.php:2196 helpers/helper.php:2211 helpers/helper.php:2226
+#: helpers/aiSummaryHelper.php:506 admin/class-plugnmeet-settings-page.php:607
+#: admin/class-plugnmeet-settings-page.php:662
+#: admin/class-plugnmeet-settings-page.php:717
+#: admin/class-plugnmeet-settings-page.php:773
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:135
 msgid "Yes"
 msgstr ""
@@ -2936,7 +3335,7 @@ msgstr ""
 msgid "You are not allowed to search users."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:176
+#: admin/class-plugnmeet-admin.php:202
 msgid "You can select up to 32 users."
 msgstr ""
 
@@ -2970,6 +3369,13 @@ msgstr ""
 #: helpers/ajaxHelper.php:424 helpers/ajaxHelper.php:471
 #: helpers/ajaxHelper.php:755
 msgid "Your session has expired. Please refresh the page and try again."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:597
+msgid ""
+"Your uploads folder is not reachable at a public https:// URL on port 443, "
+"so uploaded knowledge files cannot be downloaded by the plugNmeet server. "
+"Use public https knowledge URLs instead."
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:25
