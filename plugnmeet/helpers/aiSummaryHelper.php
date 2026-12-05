@@ -14,6 +14,10 @@ if ( ! defined( 'PLUGNMEET_BASE_NAME' ) ) {
 	die;
 }
 
+if ( ! class_exists( 'PlugnmeetHelper' ) ) {
+	require_once plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/helper.php';
+}
+
 class Plugnmeet_AiSummaryHelper {
 	private $artifact_id;
 	private $setting_params;
@@ -38,7 +42,7 @@ class Plugnmeet_AiSummaryHelper {
 		$pnc = new plugNmeetConnect( $this->setting_params );
 		$res = $pnc->getArtifactDownloadToken( $this->artifact_id );
 		if ( ! $res->getStatus() ) {
-			throw new Exception( $res->getMsg() );
+			throw new Exception( PlugnmeetHelper::get_response_message( $res ) );
 		}
 
 		$server_url = rtrim( trim( (string) $this->setting_params->plugnmeet_server_url ), '/' );

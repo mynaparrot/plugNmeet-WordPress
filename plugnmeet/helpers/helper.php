@@ -150,6 +150,146 @@ class PlugnmeetHelper {
 		return implode( '', $pieces );
 	}
 
+
+	/**
+	 * Returns the localized message of a PlugNmeet API response.
+	 * Prefers the server msg_key when a translation exists.
+	 *
+	 * @param object $res
+	 * @return string
+	 */
+	public static function get_response_message( $res ) {
+		if ( ! is_object( $res ) ) {
+			return '';
+		}
+
+		if ( ! $res->getStatus() && method_exists( $res, 'getMsgKey' ) ) {
+			$translated = self::translate_msg_key( $res->getMsgKey() );
+			if ( $translated !== '' ) {
+				return $translated;
+			}
+		}
+
+		return $res->getMsg();
+	}
+
+	/**
+	 * Maps a PlugNmeet i18n key to its translated text.
+	 *
+	 * @param string $msg_key
+	 * @return string Empty when there is no mapping.
+	 */
+	private static function translate_msg_key( string $msg_key ): string {
+		return match ( $msg_key ) {
+			'analytics.errors.delete-failed' => __('The analytics file could not be deleted.', 'plugnmeet'),
+			'analytics.errors.download-token-failed',
+			'artifact.errors.download-token-failed',
+			'recording.errors.download-token-failed' => __('The download link could not be created.', 'plugnmeet'),
+			'analytics.errors.fetch-failed' => __('The analytics could not be fetched.', 'plugnmeet'),
+			'analytics.errors.invalid-request' => __('Your analytics request could not be validated.', 'plugnmeet'),
+			'analytics.errors.not-found' => __('The analytics file could not be found.', 'plugnmeet'),
+			'artifact.errors.delete-failed' => __('The artifact could not be deleted.', 'plugnmeet'),
+			'artifact.errors.delete-not-allowed' => __('Deleting this artifact type is not allowed.', 'plugnmeet'),
+			'artifact.errors.fetch-failed' => __('The artifacts could not be fetched.', 'plugnmeet'),
+			'artifact.errors.invalid-request' => __('Your artifact request could not be validated.', 'plugnmeet'),
+			'artifact.errors.no-downloadable-file' => __('The artifact does not have a downloadable file.', 'plugnmeet'),
+			'artifact.errors.not-downloadable' => __('This artifact type is not downloadable.', 'plugnmeet'),
+			'artifact.errors.not-found' => __('The artifact could not be found.', 'plugnmeet'),
+			'auth.errors.api-key-invalid' => __('API key is invalid', 'plugnmeet'),
+			'auth.errors.api-key-missing' => __('API key is missing', 'plugnmeet'),
+			'auth.errors.room-id-header-missing' => __('Room-Id header is missing', 'plugnmeet'),
+			'auth.errors.signature-invalid' => __('Hash signature could not be verified', 'plugnmeet'),
+			'auth.errors.signature-missing' => __('Hash signature is missing', 'plugnmeet'),
+			'file.errors.chunks-not-found' => __('The uploaded file parts could not be found. Please upload the file again.', 'plugnmeet'),
+			'file.errors.conversion-failed' => __('The file could not be converted.', 'plugnmeet'),
+			'file.errors.file-path-required' => __('The file path is missing.', 'plugnmeet'),
+			'file.errors.invalid-document-link' => __('The document link is not a valid URL.', 'plugnmeet'),
+			'file.errors.invalid-path' => __('The file path is not valid.', 'plugnmeet'),
+			'file.errors.invalid-request' => __('Your file request could not be validated.', 'plugnmeet'),
+			'file.errors.merge-failed' => __('The file could not be finalized. Please try again.', 'plugnmeet'),
+			'file.errors.missing-file' => __('No file was received.', 'plugnmeet'),
+			'file.errors.not-found' => __('The file could not be found.', 'plugnmeet'),
+			'file.errors.only-presenter' => __('Only the presenter can perform this task.', 'plugnmeet'),
+			'file.errors.too-large' => __('The file is larger than the maximum allowed size.', 'plugnmeet'),
+			'file.errors.type-not-allowed' => __('This file type is not allowed.', 'plugnmeet'),
+			'file.errors.unexpected',
+			'polls.errors.generic',
+			'room.errors.unexpected',
+			'user.errors.unexpected' => __('Something went wrong. Please try again.', 'plugnmeet'),
+			'file.errors.upload-failed' => __('The file could not be uploaded. Please try again.', 'plugnmeet'),
+			'file.errors.upload-in-progress' => __('Another whiteboard file upload is already in progress for this room.', 'plugnmeet'),
+			'notifications.error-occurred' => __('Error occurred', 'plugnmeet'),
+			'notifications.max-num-participates-exceeded' => __('The meeting is full. You cannot join at this time.', 'plugnmeet'),
+			'polls.errors.already-voted' => __('You have already voted in this poll.', 'plugnmeet'),
+			'polls.errors.duration-cap' => __('Poll duration cannot exceed 60 minutes.', 'plugnmeet'),
+			'polls.errors.min-options' => __('A poll must have at least two options.', 'plugnmeet'),
+			'polls.errors.no-option-selected' => __('Please select an option before submitting.', 'plugnmeet'),
+			'polls.errors.only-admin',
+			'room.errors.only-admin',
+			'user.errors.only-admin' => __('Only admin can perform this task.', 'plugnmeet'),
+			'polls.errors.only-admin-view-selection' => __('Only admin can view other users\' selections.', 'plugnmeet'),
+			'polls.errors.option-required' => __('Please enter text for every option.', 'plugnmeet'),
+			'polls.errors.poll-closed' => __('This poll is closed.', 'plugnmeet'),
+			'polls.errors.poll-id-required' => __('Poll ID is required.', 'plugnmeet'),
+			'polls.errors.poll-not-found' => __('Poll not found.', 'plugnmeet'),
+			'polls.errors.question-required' => __('Please enter your question.', 'plugnmeet'),
+			'polls.errors.quiz-needs-correct' => __('Quiz polls must have at least one correct answer.', 'plugnmeet'),
+			'polls.errors.room-id-required' => __('Room ID is required.', 'plugnmeet'),
+			'polls.errors.text-answer-required' => __('Please enter your answer before submitting.', 'plugnmeet'),
+			'polls.errors.text-answer-too-long' => __('Your answer cannot exceed 500 characters.', 'plugnmeet'),
+			'polls.errors.user-and-poll-id-required' => __('Both user ID and poll ID are required.', 'plugnmeet'),
+			'polls.errors.wait-for-close' => __('Results will be available once the poll is closed.', 'plugnmeet'),
+			'recording.errors.delete-failed' => __('The recording could not be deleted.', 'plugnmeet'),
+			'recording.errors.fetch-failed' => __('The recordings could not be fetched.', 'plugnmeet'),
+			'recording.errors.invalid-request' => __('Your recording request could not be validated.', 'plugnmeet'),
+			'recording.errors.invalid-rtmp-url' => __('Only rtmp and rtmps URLs are allowed.', 'plugnmeet'),
+			'recording.errors.max-recorder-limit-reached' => __('The maximum number of concurrent recorder tasks has been reached.', 'plugnmeet'),
+			'recording.errors.max-storage-capacity-exceeded' => __('The maximum allowed storage capacity has been exceeded.', 'plugnmeet'),
+			'recording.errors.merge-failed' => __('The recordings could not be merged.', 'plugnmeet'),
+			'recording.errors.merge-in-progress' => __('A recording merge is already in progress for this room.', 'plugnmeet'),
+			'recording.errors.merge-min-recordings' => __('At least two recordings are required to merge.', 'plugnmeet'),
+			'recording.errors.not-found' => __('The recording could not be found.', 'plugnmeet'),
+			'recording.errors.operation-failed' => __('The recording request could not be completed. Please try again.', 'plugnmeet'),
+			'recording.errors.requested-not-found' => __('One or more of the requested recordings could not be found.', 'plugnmeet'),
+			'recording.errors.room-sid-required' => __('The room information is missing, so the recording task cannot be started.', 'plugnmeet'),
+			'recording.errors.rtmp-url-required' => __('An RTMP URL is required to start RTMP streaming.', 'plugnmeet'),
+			'recording.errors.task-in-progress' => __('Another recording request is already in progress. Please wait a moment and try again.', 'plugnmeet'),
+			'recording.errors.update-failed' => __('The recording could not be updated.', 'plugnmeet'),
+			'room.errors.end-failed' => __('The room could not be ended. Please try again.', 'plugnmeet'),
+			'room.errors.feature-not-allowed' => __('This feature is not enabled for this room.', 'plugnmeet'),
+			'room.errors.ingress-already-created' => __('A live stream is already running for this room.', 'plugnmeet'),
+			'room.errors.invalid-request',
+			'user.errors.invalid-request' => __('Your request could not be validated.', 'plugnmeet'),
+			'room.errors.invalid-url' => __('Only http and https URLs are allowed.', 'plugnmeet'),
+			'room.errors.no-active-room-found' => __('No active room found', 'plugnmeet'),
+			'room.errors.no-online-admin' => __('No administrator is online in the room.', 'plugnmeet'),
+			'room.errors.no-online-user' => __('No user is online in the room.', 'plugnmeet'),
+			'room.errors.no-room-found' => __('No room found.', 'plugnmeet'),
+			'room.errors.preassigned-limit' => __('Too many pre-assigned breakout rooms.', 'plugnmeet'),
+			'room.errors.preassigned-user' => __('A user is pre-assigned to multiple breakout rooms.', 'plugnmeet'),
+			'room.errors.room-id-mismatch',
+			'user.errors.room-id-mismatch' => __('The requested room does not match your session.', 'plugnmeet'),
+			'room.errors.room-id-not-allowed' => __('This room ID is not allowed.', 'plugnmeet'),
+			'room.errors.room-id-required' => __('The room ID is missing.', 'plugnmeet'),
+			'room.errors.room-not-active' => __('This room is not active.', 'plugnmeet'),
+			'room.errors.room-not-found' => __('The room could not be found.', 'plugnmeet'),
+			'room.errors.sip-dial-in-already-enabled' => __('SIP dial-in is already enabled for this room.', 'plugnmeet'),
+			'room.errors.user-not-found',
+			'user.errors.user-not-found' => __('The user could not be found.', 'plugnmeet'),
+			'user.errors.cannot-remove-self' => __('You can\'t remove yourself.', 'plugnmeet'),
+			'user.errors.invalid-user-id' => __('The user ID may only contain letters, numbers, \'-\' and \'_\'.', 'plugnmeet'),
+			'user.errors.reserved-name' => __('This name is reserved and can\'t be used.', 'plugnmeet'),
+			'user.errors.reserved-user-id' => __('This user ID is reserved and can\'t be used.', 'plugnmeet'),
+			'user.errors.room-ended' => __('This meeting has ended.', 'plugnmeet'),
+			'user.errors.room-info-not-found' => __('The room information could not be found.', 'plugnmeet'),
+			'user.errors.room-not-running' => __('This meeting is not running.', 'plugnmeet'),
+			'user.errors.room-sid-mismatch' => __('The room session does not match your session.', 'plugnmeet'),
+			'user.errors.user-info-required' => __('User information is required.', 'plugnmeet'),
+			'user.errors.user-not-online' => __('This user is not online.', 'plugnmeet'),
+			default => '',
+		};
+	}
+
 	private static $sectionTitles = array(
 		"insights_features.transcription_features"    => "Transcription",
 		"insights_features.chat_translation_features" => "Chat translation",

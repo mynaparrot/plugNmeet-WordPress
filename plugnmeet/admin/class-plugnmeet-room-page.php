@@ -11,6 +11,10 @@ if ( ! defined( 'PLUGNMEET_BASE_NAME' ) ) {
     die;
 }
 
+if ( ! class_exists( 'PlugnmeetHelper' ) ) {
+    require_once plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/helper.php';
+}
+
 class Plugnmeet_RoomPage {
 
     public function roomsPage() {
@@ -173,7 +177,7 @@ class Plugnmeet_RoomPage {
         $res     = $pnc->getArtifactInfo( $artifact_id );
 
         if ( ! $res->getStatus() ) {
-            echo '<div class="notice notice-error"><p>' . $res->getMsg() . '</p></div>';
+            echo '<div class="notice notice-error"><p>' . PlugnmeetHelper::get_response_message( $res ) . '</p></div>';
 
             return;
         }
@@ -364,7 +368,7 @@ class Plugnmeet_RoomPage {
                 $context['meeting_summary_content'] = $cleancontent;
             }
         } else {
-            echo '<div class="notice notice-error"><p>' . esc_html( $res->getMsg() ) . '</p></div>';
+            echo '<div class="notice notice-error"><p>' . esc_html( PlugnmeetHelper::get_response_message( $res ) ) . '</p></div>';
         }
     }
 

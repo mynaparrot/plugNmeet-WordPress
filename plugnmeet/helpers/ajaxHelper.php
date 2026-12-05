@@ -20,6 +20,10 @@ if ( ! class_exists( "plugNmeetConnect" ) ) {
 	require plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/plugNmeetConnect.php';
 }
 
+if ( ! class_exists( 'PlugnmeetHelper' ) ) {
+	require_once plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/helper.php';
+}
+
 class PlugNmeetAjaxHelper {
 	private $setting_params;
 
@@ -115,7 +119,7 @@ class PlugNmeetAjaxHelper {
 		$res     = $connect->getRecordings( $roomIds, null, (int) $from, (int) $limit, $orderBy );
 
 		$output->status = $res->getStatus();
-		$output->msg    = $res->getMsg();
+		$output->msg    = PlugnmeetHelper::get_response_message( $res );
 		if ( $res->getStatus() ) {
 			$output->result = $res->getResult()->serializeToJsonString();
 			wp_cache_set( $cache_key, $output, 'pnm_recordings', HOUR_IN_SECONDS );
@@ -161,7 +165,7 @@ class PlugNmeetAjaxHelper {
 		$res     = $connect->getArtifacts( $roomIds, null, null, (int) $from, (int) $limit, $orderBy );
 
 		$output->status = $res->getStatus();
-		$output->msg    = $res->getMsg();
+		$output->msg    = PlugnmeetHelper::get_response_message( $res );
 		if ( $res->getStatus() ) {
 			$artifacts        = $res->getResult()->getArtifactsList();
 			$result_artifacts = [];
@@ -219,7 +223,7 @@ class PlugNmeetAjaxHelper {
 		$connect        = new plugNmeetConnect( $params );
 		$res            = $connect->getArtifactDownloadToken( $artifact_id );
 		$output->status = $res->getStatus();
-		$output->msg    = $res->getMsg();
+		$output->msg    = PlugnmeetHelper::get_response_message( $res );
 
 		if ( $res->getStatus() && $res->getToken() ) {
 			$output->url = rtrim( trim( (string) $params->plugnmeet_server_url ), "/" ) . "/download/artifact/" . $res->getToken();
@@ -330,7 +334,7 @@ class PlugNmeetAjaxHelper {
 		$res     = $connect->deleteArtifact( $artifact_id );
 
 		$output->status = $res->getStatus();
-		$output->msg    = $res->getMsg();
+		$output->msg    = PlugnmeetHelper::get_response_message( $res );
 
 		if ( $output->status ) {
 			$output->msg = __( "The item was deleted successfully.", "plugnmeet" );
@@ -372,7 +376,7 @@ class PlugNmeetAjaxHelper {
 		$connect        = new plugNmeetConnect( $params );
 		$res            = $connect->getRecordingDownloadLink( $recordingId );
 		$output->status = $res->getStatus();
-		$output->msg    = $res->getMsg();
+		$output->msg    = PlugnmeetHelper::get_response_message( $res );
 
 		if ( $res->getStatus() && $res->getToken() ) {
 			$output->url = rtrim( trim( (string) $params->plugnmeet_server_url ), "/" ) . "/download/recording/" . $res->getToken();
@@ -408,7 +412,7 @@ class PlugNmeetAjaxHelper {
 		$connect        = new plugNmeetConnect( $params );
 		$res            = $connect->deleteRecording( $recordingId );
 		$output->status = $res->getStatus();
-		$output->msg    = $res->getMsg();
+		$output->msg    = PlugnmeetHelper::get_response_message( $res );
 
 		if ( $output->status ) {
 			$output->msg = __( "The recording was deleted successfully.", "plugnmeet" );
@@ -453,7 +457,7 @@ class PlugNmeetAjaxHelper {
 
 			$res            = $connect->mergeRecordings( $mergeReq );
 			$output->status = $res->getStatus();
-			$output->msg    = $res->getMsg();
+			$output->msg    = PlugnmeetHelper::get_response_message( $res );
 		} catch ( Exception $e ) {
 			$output->msg = $e->getMessage();
 		}
@@ -546,7 +550,7 @@ class PlugNmeetAjaxHelper {
 		try {
 			$res = $connect->isRoomActive( $roomInfo->room_id );
 			if ( ! $res->getStatus() ) {
-				$output->msg = $res->getMsg();
+				$output->msg = PlugnmeetHelper::get_response_message( $res );
 				wp_send_json( $output );
 			}
 			$isRoomActive = $res->getIsActive();
@@ -585,7 +589,7 @@ class PlugNmeetAjaxHelper {
 				$create     = $connect->createRoom( $roomInfo->room_id, $roomInfo->room_title, $room_metadata, $roomInfo->welcome_message, $logoutUrl, $webHookUrl, $roomInfo->max_participants, 0, $extraData );
 
 				if ( ! $create->getStatus() ) {
-					$output->msg = $create->getMsg();
+					$output->msg = PlugnmeetHelper::get_response_message( $create );
 					wp_send_json( $output );
 				}
 				$isRoomActive = true;
@@ -613,7 +617,7 @@ class PlugNmeetAjaxHelper {
 				$join = $connect->getJoinToken( $roomInfo->room_id, $name, $userId, $isAdmin, false, $userMetadata );
 
 				if ( ! $join->getStatus() ) {
-					$output->msg = $join->getMsg();
+					$output->msg = PlugnmeetHelper::get_response_message( $join );
 					wp_send_json( $output );
 				}
 

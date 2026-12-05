@@ -3401,3 +3401,383 @@ msgid ""
 "Provider specific avatar or face ID for this room. Leave empty to use the "
 "site default."
 msgstr ""
+
+#: helpers/helper.php
+msgid "The analytics file could not be deleted."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The download link could not be created."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The analytics could not be fetched."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Your analytics request could not be validated."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The analytics file could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The artifact could not be deleted."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Deleting this artifact type is not allowed."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The artifacts could not be fetched."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Your artifact request could not be validated."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The artifact does not have a downloadable file."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This artifact type is not downloadable."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The artifact could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "API key is invalid"
+msgstr ""
+
+#: helpers/helper.php
+msgid "API key is missing"
+msgstr ""
+
+#: helpers/helper.php
+msgid "Room-Id header is missing"
+msgstr ""
+
+#: helpers/helper.php
+msgid "Hash signature could not be verified"
+msgstr ""
+
+#: helpers/helper.php
+msgid "Hash signature is missing"
+msgstr ""
+
+#: helpers/helper.php
+msgid "The uploaded file parts could not be found. Please upload the file again."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The file could not be converted."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The file path is missing."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The document link is not a valid URL."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The file path is not valid."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Your file request could not be validated."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The file could not be finalized. Please try again."
+msgstr ""
+
+#: helpers/helper.php
+msgid "No file was received."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The file could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Only the presenter can perform this task."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The file is larger than the maximum allowed size."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This file type is not allowed."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The file could not be uploaded. Please try again."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Another whiteboard file upload is already in progress for this room."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Error occurred"
+msgstr ""
+
+#: helpers/helper.php
+msgid "You have already voted in this poll."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Poll duration cannot exceed 60 minutes."
+msgstr ""
+
+#: helpers/helper.php
+msgid "A poll must have at least two options."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Please select an option before submitting."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Only admin can perform this task."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Only admin can view other users' selections."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Please enter text for every option."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This poll is closed."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Poll ID is required."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Poll not found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Please enter your question."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Quiz polls must have at least one correct answer."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Room ID is required."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Please enter your answer before submitting."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Your answer cannot exceed 500 characters."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Both user ID and poll ID are required."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Results will be available once the poll is closed."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The recording could not be deleted."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The recordings could not be fetched."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Your recording request could not be validated."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Only rtmp and rtmps URLs are allowed."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The maximum number of concurrent recorder tasks has been reached."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The maximum allowed storage capacity has been exceeded."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The recordings could not be merged."
+msgstr ""
+
+#: helpers/helper.php
+msgid "A recording merge is already in progress for this room."
+msgstr ""
+
+#: helpers/helper.php
+msgid "At least two recordings are required to merge."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The recording could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The recording request could not be completed. Please try again."
+msgstr ""
+
+#: helpers/helper.php
+msgid "One or more of the requested recordings could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The room information is missing, so the recording task cannot be started."
+msgstr ""
+
+#: helpers/helper.php
+msgid "An RTMP URL is required to start RTMP streaming."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Another recording request is already in progress. Please wait a moment and try again."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The recording could not be updated."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The room could not be ended. Please try again."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This feature is not enabled for this room."
+msgstr ""
+
+#: helpers/helper.php
+msgid "A live stream is already running for this room."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Your request could not be validated."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Only http and https URLs are allowed."
+msgstr ""
+
+#: helpers/helper.php
+msgid "No active room found"
+msgstr ""
+
+#: helpers/helper.php
+msgid "No administrator is online in the room."
+msgstr ""
+
+#: helpers/helper.php
+msgid "No user is online in the room."
+msgstr ""
+
+#: helpers/helper.php
+msgid "No room found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "Too many pre-assigned breakout rooms."
+msgstr ""
+
+#: helpers/helper.php
+msgid "A user is pre-assigned to multiple breakout rooms."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The requested room does not match your session."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This room ID is not allowed."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The room ID is missing."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This room is not active."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The room could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "SIP dial-in is already enabled for this room."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The user could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "You can't remove yourself."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The user ID may only contain letters, numbers, '-' and '_'."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This name is reserved and can't be used."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This user ID is reserved and can't be used."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This meeting has ended."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The room information could not be found."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This meeting is not running."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The room session does not match your session."
+msgstr ""
+
+#: helpers/helper.php
+msgid "User information is required."
+msgstr ""
+
+#: helpers/helper.php
+msgid "This user is not online."
+msgstr ""
+
+#: helpers/helper.php
+msgid "The meeting is full. You cannot join at this time."
+msgstr ""
