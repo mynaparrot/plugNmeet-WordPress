@@ -3381,3 +3381,23 @@ msgstr ""
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:25
 msgid "—"
 msgstr ""
+
+#: helpers/helper.php:1289
+msgid "Avatar ID (optional)"
+msgstr ""
+
+#: helpers/helper.php:1281
+msgid "Talking avatar"
+msgstr ""
+
+#: helpers/helper.php:1282
+msgid ""
+"Show the AI agent as a lip-synced talking avatar during the session. Avatar "
+"video minutes are limited by the session duration and billed separately."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:115
+msgid ""
+"Provider specific avatar or face ID for this room. Leave empty to use the "
+"site default."
+msgstr ""

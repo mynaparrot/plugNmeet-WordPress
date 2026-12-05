@@ -719,9 +719,13 @@ class Plugnmeet_Admin {
         if ( empty( $settings['ai_avatar_enabled_global'] ) ) {
             unset( $ai_agent['avatar'] );
         } elseif ( isset( $ai_agent['avatar'] ) && is_array( $ai_agent['avatar'] ) ) {
+            $avatar_id = mb_substr( trim( (string) ( $ai_agent['avatar']['avatar_id'] ?? '' ) ), 0, 256 );
             $ai_agent['avatar'] = [
                 'is_enabled' => ! empty( $ai_agent['avatar']['is_enabled'] ) ? 1 : 0,
             ];
+            if ( '' !== $avatar_id ) {
+                $ai_agent['avatar']['avatar_id'] = $avatar_id;
+            }
         }
         // The AI agent card lives in the Insights tab, so keep both flags consistent.
         if ( 'ai_agent' === $room_mode || ! empty( $ai_agent['is_allow'] ) ) {

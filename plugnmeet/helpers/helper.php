@@ -1272,14 +1272,30 @@ class PlugnmeetHelper {
 			),
 		);
 
+		$avatar = array();
 		if ( ! empty( $settings['ai_avatar_enabled_global'] ) ) {
-			$fields['avatar'] = array(
-				'is_enabled' => array(
-					'label'     => __( 'Enable a talking avatar', 'plugnmeet' ),
-					'options'   => self::yesNoOptions(),
-					'selected'  => 0,
-					'type'      => 'select',
-					'row_class' => 'pnm-ai-agent-detail',
+			$avatar = array(
+				'avatar_section' => array(
+					'type'        => 'section',
+					'row_class'   => 'pnm-ai-agent-detail',
+					'label'       => __( 'Talking avatar', 'plugnmeet' ),
+					'description' => __( 'Show the AI agent as a lip-synced talking avatar during the session. Avatar video minutes are limited by the session duration and billed separately.', 'plugnmeet' ),
+				),
+				'avatar'         => array(
+					'is_enabled' => array(
+						'label'     => __( 'Enable a talking avatar', 'plugnmeet' ),
+						'options'   => self::yesNoOptions(),
+						'selected'  => 0,
+						'type'      => 'select',
+						'row_class' => 'pnm-ai-agent-detail',
+					),
+					'avatar_id'  => array(
+						'label'     => __( 'Avatar ID (optional)', 'plugnmeet' ),
+						'default'   => '',
+						'maxlength' => 256,
+						'type'      => 'text',
+						'row_class' => 'pnm-ai-agent-detail pnm-ai-avatar-id',
+					),
 				),
 			);
 		}
@@ -1344,7 +1360,7 @@ class PlugnmeetHelper {
 				'type'      => 'number',
 				'row_class' => 'pnm-ai-agent-detail',
 			),
-		), $knowledge );
+		), $avatar, $knowledge );
 
 		$fields = array_merge( $fields, array(
 			'language_section'           => array(
@@ -1723,11 +1739,12 @@ class PlugnmeetHelper {
 				$avatar['provider'] = $avatar_provider;
 			}
 
-			if ( ! empty( $settings['ai_avatar_custom_enabled'] ) ) {
+			$avatar_id = mb_substr( trim( (string) ( $ai['avatar']['avatar_id'] ?? '' ) ), 0, 256 );
+			if ( '' === $avatar_id && ! empty( $settings['ai_avatar_custom_enabled'] ) ) {
 				$avatar_id = mb_substr( trim( (string) ( $settings['ai_avatar_id'] ?? '' ) ), 0, 256 );
-				if ( '' !== $avatar_id ) {
-					$avatar['avatar_id'] = $avatar_id;
-				}
+			}
+			if ( '' !== $avatar_id ) {
+				$avatar['avatar_id'] = $avatar_id;
 			}
 
 			if ( ! empty( $settings['ai_avatar_custom_enabled'] ) && '' !== trim( (string) ( $settings['ai_avatar_api_key'] ?? '' ) ) ) {

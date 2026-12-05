@@ -112,6 +112,7 @@ if ( ! function_exists( 'plugnmeet_get_help_texts' ) ) {
 			'insights_features.ai_agent_features.voice'                              => __( 'Voice the AI agent speaks with. Must be a voice available on your plugNmeet server. Leave empty to use the server default voice.', 'plugnmeet' ),
 			'insights_features.ai_agent_features.speaking_rate'                      => __( 'How fast the AI agent speaks, from 0.5 (slow) to 2.0 (fast). 1.0 is the normal speed.', 'plugnmeet' ),
 			'insights_features.ai_agent_features.avatar.is_enabled'                  => __( 'Show the AI agent with a lip-synced talking avatar during the session.', 'plugnmeet' ),
+			'insights_features.ai_agent_features.avatar.avatar_id'                   => __( 'Provider specific avatar or face ID for this room. Leave empty to use the site default.', 'plugnmeet' ),
 			'insights_features.ai_agent_features.max_session_minutes'                => __( 'How many minutes each AI session may run. This limit applies to the session, AI audio, and talking avatar.', 'plugnmeet' ),
 			'insights_features.ai_agent_features.activity_rules.min_whiteboard_drawings' => __( 'Minimum number of whiteboard drawings or diagrams the AI agent must create during the session (0 to 20). Only applies when whiteboard writing is allowed.', 'plugnmeet' ),
 			'insights_features.ai_agent_features.activity_rules.min_quizzes'          => __( 'Minimum number of quizzes or polls the AI agent must run during the session (0 to 20). Only applies when polls are allowed.', 'plugnmeet' ),
