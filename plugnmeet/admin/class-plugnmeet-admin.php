@@ -128,6 +128,8 @@ class Plugnmeet_Admin {
                                 'delete'           => __( 'Delete', 'plugnmeet' ),
                                 'total_recordings' => __( 'Total recordings', 'plugnmeet' ),
                                 'page'             => __( 'Page', 'plugnmeet' ),
+                                'no_recordings'    => __( 'No recordings found', 'plugnmeet' ),
+                                'select_room'      => __( 'Please select a room to view recordings.', 'plugnmeet' ),
                         ),
                 ) );
             }
@@ -151,6 +153,8 @@ class Plugnmeet_Admin {
                                 'confirm_delete'  => __( 'Are you sure you want to delete this artifact?', 'plugnmeet' ),
                                 'total_artifacts' => __( 'Total artifacts', 'plugnmeet' ),
                                 'page'            => __( 'Page', 'plugnmeet' ),
+                                'no_artifacts'    => __( 'No artifacts found', 'plugnmeet' ),
+                                'select_room'     => __( 'Please select a room to view artifacts.', 'plugnmeet' ),
                         ),
                 ) );
             }

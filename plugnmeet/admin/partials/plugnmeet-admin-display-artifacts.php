@@ -45,7 +45,11 @@ $selected_room = isset( $_GET['room_id'] ) ? sanitize_text_field( $_GET['room_id
             <th class="manage-column" style="width: 22%"></th>
         </tr>
         </thead>
-        <tbody id="artifactListsBody"></tbody>
+        <tbody id="artifactListsBody">
+        <tr>
+            <td colspan="4" class="center"><?php echo __( "Please select a room to view artifacts.", "plugnmeet" ); ?></td>
+        </tr>
+        </tbody>
     </table>
     <div class="plugnmeet-pagination-wrapper">
         <div id="plugnmeet-artifacts-info"></div>

@@ -97,6 +97,10 @@ jQuery(document).ready(function ($) {
     function initLoadRecordings() {
         roomId = $('#plugnmeet-selected-roomId').val();
         if (!roomId) {
+            showMessage(plugnmeet_recordings_data.i18n.select_room);
+            $('#recordingListsFooter').hide();
+            $('#plugnmeet-recordings-info').hide();
+            $('#plugnmeet-merge-recordings').hide();
             return;
         }
         const data = {
@@ -136,7 +140,7 @@ jQuery(document).ready(function ($) {
                 totalRecordings = result.totalRecordings;
 
                 if (!recordings || recordings.length === 0) {
-                    showMessage('no recordings found');
+                    showMessage(plugnmeet_recordings_data.i18n.no_recordings);
                     $('#plugnmeet-recordings-info').hide(); // Hide info div if no recordings
                     return;
                 }
@@ -190,7 +194,7 @@ jQuery(document).ready(function ($) {
         const data =
             '<tr>' +
             '<td ' +
-            'colspan="5" ' +
+            'colspan="6" ' +
             'class="center">' +
             msg +
             '</td>' +

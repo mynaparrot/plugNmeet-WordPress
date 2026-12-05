@@ -20,6 +20,9 @@ jQuery(document).ready(function ($) {
     function initLoadArtifacts() {
         roomId = $('#plugnmeet-selected-roomId').val();
         if (!roomId) {
+            showMessage(plugnmeet_artifacts_data.i18n.select_room);
+            $('#artifactListsFooter').hide();
+            $('#plugnmeet-artifacts-info').hide();
             return;
         }
         const from = (currentPage - 1) * limitPerPage;
@@ -55,7 +58,7 @@ jQuery(document).ready(function ($) {
                 totalArtifacts = result.totalArtifacts;
 
                 if (!artifacts || artifacts.length === 0) {
-                    showMessage('no artifacts found');
+                    showMessage(plugnmeet_artifacts_data.i18n.no_artifacts);
                     $('#plugnmeet-artifacts-info').hide();
                     return;
                 }

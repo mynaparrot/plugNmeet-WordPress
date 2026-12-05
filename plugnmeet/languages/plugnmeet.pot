@@ -3781,3 +3781,15 @@ msgstr ""
 #: helpers/helper.php
 msgid "The meeting is full. You cannot join at this time."
 msgstr ""
+
+#: admin/class-plugnmeet-admin.php
+msgid "No artifacts found"
+msgstr ""
+
+#: admin/partials/plugnmeet-admin-display-recordings.php
+msgid "Please select a room to view recordings."
+msgstr ""
+
+#: admin/partials/plugnmeet-admin-display-artifacts.php
+msgid "Please select a room to view artifacts."
+msgstr ""
