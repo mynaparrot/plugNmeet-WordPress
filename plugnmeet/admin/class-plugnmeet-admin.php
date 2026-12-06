@@ -46,6 +46,9 @@ class Plugnmeet_Admin {
 
     private $setting_params;
 
+    // Knowledge source problems, shown next to the save notice.
+    private $knowledge_warnings = [];
+
     /**
      * Initialize the class and set its properties.
      *
@@ -84,7 +87,11 @@ class Plugnmeet_Admin {
             }
 
             if ( $hook_suffix === 'plug-n-meet_page_plugnmeet-artifacts' ) {
-                wp_enqueue_style( $this->plugin_name . '-artifacts', plugin_dir_url( __FILE__ ) . 'css/plugnmeet-admin-artifacts.css', array(), $this->version );
+                $artifacts_css_ver = (string) @filemtime( plugin_dir_path( __FILE__ ) . 'css/plugnmeet-admin-artifacts.css' );
+                if ( '' === $artifacts_css_ver ) {
+                    $artifacts_css_ver = $this->version;
+                }
+                wp_enqueue_style( $this->plugin_name . '-artifacts', plugin_dir_url( __FILE__ ) . 'css/plugnmeet-admin-artifacts.css', array(), $artifacts_css_ver );
             }
         }
     }
@@ -121,34 +128,85 @@ class Plugnmeet_Admin {
                                 'delete'           => __( 'Delete', 'plugnmeet' ),
                                 'total_recordings' => __( 'Total recordings', 'plugnmeet' ),
                                 'page'             => __( 'Page', 'plugnmeet' ),
+                                'no_recordings'    => __( 'No recordings found', 'plugnmeet' ),
+                                'select_room'      => __( 'Please select a room to view recordings.', 'plugnmeet' ),
                         ),
                 ) );
             }
 
             if ( $hook_suffix === 'plug-n-meet_page_plugnmeet-artifacts' ) {
-                wp_enqueue_script( $this->plugin_name . '-artifacts', plugin_dir_url( __FILE__ ) . 'js/plugnmeet-admin-artifacts.js', array( 'jquery' ), $this->version );
+                $artifacts_js_ver = (string) @filemtime( plugin_dir_path( __FILE__ ) . 'js/plugnmeet-admin-artifacts.js' );
+                if ( '' === $artifacts_js_ver ) {
+                    $artifacts_js_ver = $this->version;
+                }
+                wp_enqueue_script( $this->plugin_name . '-artifacts', plugin_dir_url( __FILE__ ) . 'js/plugnmeet-admin-artifacts.js', array( 'jquery' ), $artifacts_js_ver );
                 wp_localize_script( $this->plugin_name . '-artifacts', 'plugnmeet_artifacts_data', array(
                         'nonce' => array(
-                                'get_artifacts'      => wp_create_nonce( 'plugnmeet_get_artifacts' ),
-                                'download_artifact'  => wp_create_nonce( 'plugnmeet_download_artifact' ),
-                                'download_analytics' => wp_create_nonce( 'plugnmeet_download_analytics' ),
-                                'delete_artifact'    => wp_create_nonce( 'plugnmeet_delete_artifact' ),
+                                'get_artifacts'       => wp_create_nonce( 'plugnmeet_get_artifacts' ),
+                                'download_artifact'   => wp_create_nonce( 'plugnmeet_download_artifact' ),
+                                'download_analytics'  => wp_create_nonce( 'plugnmeet_download_analytics' ),
+                                'download_ai_summary' => wp_create_nonce( 'plugnmeet_download_ai_summary' ),
+                                'delete_artifact'     => wp_create_nonce( 'plugnmeet_delete_artifact' ),
                         ),
                         'i18n'  => array(
                                 'view'            => __( 'View', 'plugnmeet' ),
                                 'confirm_delete'  => __( 'Are you sure you want to delete this artifact?', 'plugnmeet' ),
                                 'total_artifacts' => __( 'Total artifacts', 'plugnmeet' ),
                                 'page'            => __( 'Page', 'plugnmeet' ),
+                                'no_artifacts'    => __( 'No artifacts found', 'plugnmeet' ),
+                                'select_room'     => __( 'Please select a room to view artifacts.', 'plugnmeet' ),
                         ),
                 ) );
             }
         }
 
+        $ai_presets = array();
+        if ( preg_match( "/plugnmeet/", $hook_suffix ) ) {
+            if ( ! class_exists( 'PlugnmeetHelper' ) ) {
+                require_once plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/helper.php';
+            }
+            foreach ( PlugnmeetHelper::getAiAgentPresets() as $preset_key => $preset ) {
+                $ai_presets[ $preset_key ] = $preset['prompt'];
+            }
+
+            $knowledge_js_ver = (string) @filemtime( plugin_dir_path( __FILE__ ) . 'js/plugnmeet-admin-knowledge.js' );
+            if ( '' === $knowledge_js_ver ) {
+                $knowledge_js_ver = $this->version;
+            }
+            wp_enqueue_script( $this->plugin_name . '-knowledge', plugin_dir_url( __FILE__ ) . 'js/plugnmeet-admin-knowledge.js', array( 'jquery' ), $knowledge_js_ver );
+            wp_localize_script( $this->plugin_name . '-knowledge', 'plugnmeet_knowledge_data', array(
+                    'mimes'       => PlugnmeetHelper::knowledge_file_mimes(),
+                    'extensions'  => PlugnmeetHelper::KNOWLEDGE_FILE_EXTENSIONS,
+                    'max_sources' => PlugnmeetHelper::MAX_KNOWLEDGE_SOURCES,
+                    'max_bytes'   => PlugnmeetHelper::MAX_KNOWLEDGE_FILE_BYTES,
+                    'field_name'  => 'insights_features[ai_agent_features][knowledge_file_ids][]',
+                    'urls_field'  => 'insights_features[ai_agent_features][allowed_knowledge_urls]',
+                    'i18n'       => array(
+                            'frame_title'  => __( 'Select knowledge files', 'plugnmeet' ),
+                            'frame_button' => __( 'Use these files', 'plugnmeet' ),
+                            'counter'      => __( '%1$d of %2$d sources', 'plugnmeet' ),
+                            'size_error'   => __( '"%1$s" is larger than %2$s and was skipped.', 'plugnmeet' ),
+                            'type_error'   => __( '"%1$s" is not a supported file type and was skipped.', 'plugnmeet' ),
+                            'limit_error'  => __( 'Only %d knowledge sources can be used. Remove a file or a URL first.', 'plugnmeet' ),
+                            'remove'       => __( 'Remove', 'plugnmeet' ),
+                    ),
+            ) );
+        }
+
         $nonce  = wp_create_nonce( 'ajax_admin' );
         $script = array(
-                'nonce' => $nonce,
-                'i18n'  => array(
-                        'confirm_delete' => __( 'Are you sure to delete?', 'plugnmeet' ),
+                'nonce'              => $nonce,
+                'nonce_search_users' => wp_create_nonce( 'plugnmeet_search_users' ),
+                'ai_presets'         => $ai_presets,
+                'i18n'               => array(
+                        'confirm_delete'  => __( 'Are you sure to delete?', 'plugnmeet' ),
+                        'insights_tab'    => __( 'Insights AI', 'plugnmeet' ),
+                        'ai_agent_tab'    => __( 'AI Agent', 'plugnmeet' ),
+                        'replace_prompt'  => __( 'Replace the current agent instructions with the selected preset?', 'plugnmeet' ),
+                        'max_users'       => __( 'You can select up to 32 users.', 'plugnmeet' ),
+                        'searching'       => __( 'Searching…', 'plugnmeet' ),
+                        'no_users'        => __( 'No users found.', 'plugnmeet' ),
+                        'remove_user'     => __( 'Remove user', 'plugnmeet' ),
                 ),
         );
         wp_localize_script( $this->plugin_name, 'ajax_admin', $script );
@@ -366,6 +424,16 @@ class Plugnmeet_Admin {
             }
         }
 
+        // Multi-line field: keep its line breaks, which sanitize_text_field would strip.
+        $summarization_prompt = $_POST['insights_features']['ai_features']['meeting_summarization_features']['summarization_prompt'] ?? null;
+        if ( is_string( $summarization_prompt ) ) {
+            $room_metadata['insights_features']['ai_features']['meeting_summarization_features']['summarization_prompt'] = sanitize_textarea_field( wp_unslash( $summarization_prompt ) );
+        }
+
+        $room_mode                  = 'ai_agent' === $this->get_post_param( 'room_mode' ) ? 'ai_agent' : 'conference';
+        $room_metadata['room_mode'] = $room_mode;
+        $this->validate_ai_agent_metadata( $room_metadata, $room_mode );
+
         if ( empty( $moderator_pass ) ) {
             $moderator_pass = PlugnmeetHelper::secureRandomKey( 10 );
         }
@@ -416,10 +484,7 @@ class Plugnmeet_Admin {
                 // because $wpdb->insert_id may not give correct value
                 $new_id         = $wpdb->get_var( $wpdb->prepare( "SELECT id FROM " . $wpdb->prefix . "plugnmeet_rooms WHERE room_id = %s", $room_id ) );
                 $output->status = true;
-                set_transient( 'plugnmeet_admin_notice', array(
-                        'type'    => 'success',
-                        'message' => __( 'Successfully saved room data', 'plugnmeet' ),
-                ), 5 * MINUTE_IN_SECONDS );
+                $this->set_room_saved_notice( __( 'Successfully saved room data', 'plugnmeet' ) );
                 $output->url = admin_url( 'admin.php?page=plugnmeet&task=edit&id=' . $new_id );
             } else {
                 set_transient( 'plugnmeet_admin_notice', array(
@@ -456,15 +521,224 @@ class Plugnmeet_Admin {
                 ), 5 * MINUTE_IN_SECONDS );
             } else {
                 $output->status = true;
-                set_transient( 'plugnmeet_admin_notice', array(
-                        'type'    => 'success',
-                        'message' => __( 'Successfully updated room data', 'plugnmeet' ),
-                ), 5 * MINUTE_IN_SECONDS );
+                $this->set_room_saved_notice( __( 'Successfully updated room data', 'plugnmeet' ) );
                 $output->url = admin_url( 'admin.php?page=plugnmeet&task=edit&id=' . $id );
             }
         }
 
         wp_send_json( $output );
+    }
+
+    private function send_error( string $message ) {
+        $output         = new stdClass();
+        $output->status = false;
+        $output->url    = '';
+        $output->msg    = $message;
+
+        wp_send_json( $output );
+    }
+
+    private function clamp_number( $value, $min, $max ) {
+        return min( $max, max( $min, (float) $value ) );
+    }
+
+    private function int_setting( array $settings, string $key, int $fallback ) {
+        return isset( $settings[ $key ] ) && (int) $settings[ $key ] > 0 ? (int) $settings[ $key ] : $fallback;
+    }
+
+    /**
+     * Knowledge problems never block the save; they are reported with the success notice.
+     */
+    private function collect_knowledge_warnings( array $posted_file_ids, array $file_ids, $urls_value ) {
+        $warnings = [];
+
+        if ( count( array_filter( array_map( 'absint', $posted_file_ids ) ) ) !== count( $posted_file_ids ) ) {
+            $warnings[] = esc_html__( 'A selected knowledge file could not be read and was ignored.', 'plugnmeet' );
+        }
+
+        foreach ( $file_ids as $attachment_id ) {
+            $problem = PlugnmeetHelper::knowledge_file_problem( $attachment_id );
+
+            if ( 'missing' === $problem ) {
+                $warnings[] = esc_html__( 'A selected knowledge file no longer exists and will be skipped.', 'plugnmeet' );
+            } elseif ( 'type' === $problem ) {
+                $warnings[] = sprintf(
+                        esc_html__( '"%s" is not a PDF, Word, Excel, PowerPoint, image, TXT or MD file and will be skipped.', 'plugnmeet' ),
+                        esc_html( get_the_title( $attachment_id ) )
+                );
+            } elseif ( 'size' === $problem ) {
+                $warnings[] = sprintf(
+                        esc_html__( '"%s" is larger than 10 MB and will be skipped.', 'plugnmeet' ),
+                        esc_html( get_the_title( $attachment_id ) )
+                );
+            }
+        }
+
+        $urls = array_filter( array_map( 'trim', preg_split( '/[\r\n]+/', (string) $urls_value ) ) );
+        if ( count( $file_ids ) + count( $urls ) > PlugnmeetHelper::MAX_KNOWLEDGE_SOURCES ) {
+            $warnings[] = sprintf(
+                    esc_html__( 'The AI agent uses at most %d knowledge sources. Remove some files or URLs.', 'plugnmeet' ),
+                    PlugnmeetHelper::MAX_KNOWLEDGE_SOURCES
+            );
+        }
+
+        $unreadable_urls = 0;
+        foreach ( $urls as $url ) {
+            if ( ! PlugnmeetHelper::is_server_readable_url( $url ) ) {
+                ++$unreadable_urls;
+            }
+        }
+        if ( $unreadable_urls > 0 ) {
+            $warnings[] = sprintf(
+                    esc_html__( '%d knowledge URLs cannot be read by the plugNmeet server and will be skipped.', 'plugnmeet' ),
+                    $unreadable_urls
+            );
+        }
+
+        // Only relevant when files were selected: the server downloads those URLs itself.
+        $uploads = wp_get_upload_dir();
+        if ( $file_ids && ! empty( $uploads['baseurl'] ) && ! PlugnmeetHelper::is_server_readable_url( $uploads['baseurl'] ) ) {
+            $warnings[] = esc_html__( 'Your uploads folder is not reachable at a public https:// URL on port 443, so uploaded knowledge files cannot be downloaded by the plugNmeet server. Use public https knowledge URLs instead.', 'plugnmeet' );
+        }
+
+        $this->knowledge_warnings = $warnings;
+    }
+
+    private function set_room_saved_notice( string $message ) {
+        $type = 'success';
+
+        if ( ! empty( $this->knowledge_warnings ) ) {
+            $type     = 'warning';
+            $message .= '<br>' . implode( '<br>', $this->knowledge_warnings );
+        }
+
+        set_transient( 'plugnmeet_admin_notice', array(
+                'type'    => $type,
+                'message' => $message,
+        ), 5 * MINUTE_IN_SECONDS );
+    }
+
+    private function validate_ai_agent_metadata( array &$room_metadata, string $room_mode ) {
+        $insights = isset( $room_metadata['insights_features'] ) && is_array( $room_metadata['insights_features'] ) ? $room_metadata['insights_features'] : [];
+        $ai_agent = isset( $insights['ai_agent_features'] ) && is_array( $insights['ai_agent_features'] ) ? $insights['ai_agent_features'] : [];
+
+        if ( 'ai_agent' !== $room_mode && empty( $ai_agent['is_allow'] ) ) {
+            return;
+        }
+
+        $settings = (array) $this->setting_params;
+
+        // multi-line fields keep their line breaks
+        foreach ( [ 'system_prompt', 'allowed_subtopics', 'forbidden_topics', 'allowed_knowledge_urls' ] as $field ) {
+            if ( isset( $_POST['insights_features']['ai_agent_features'][ $field ] ) ) {
+                $ai_agent[ $field ] = sanitize_textarea_field( wp_unslash( $_POST['insights_features']['ai_agent_features'][ $field ] ) );
+            }
+        }
+
+        // Knowledge files stay in the room metadata; the plugin strips them again before room creation.
+        $posted_file_ids                = $_POST['insights_features']['ai_agent_features']['knowledge_file_ids'] ?? [];
+        $posted_file_ids                = is_array( $posted_file_ids ) ? $posted_file_ids : [];
+        $ai_agent['knowledge_file_ids'] = array_values( array_unique( array_filter( array_map( 'absint', $posted_file_ids ) ) ) );
+        $this->collect_knowledge_warnings( $posted_file_ids, $ai_agent['knowledge_file_ids'], $ai_agent['allowed_knowledge_urls'] ?? '' );
+
+        if ( isset( $_POST['insights_features']['ai_agent_features']['activity_rules']['required_milestones'] ) ) {
+            if ( ! isset( $ai_agent['activity_rules'] ) || ! is_array( $ai_agent['activity_rules'] ) ) {
+                $ai_agent['activity_rules'] = [];
+            }
+            $ai_agent['activity_rules']['required_milestones'] = sanitize_textarea_field( wp_unslash( $_POST['insights_features']['ai_agent_features']['activity_rules']['required_milestones'] ) );
+        }
+
+        $topic  = isset( $ai_agent['topic'] ) ? trim( $ai_agent['topic'] ) : '';
+        $prompt = isset( $ai_agent['system_prompt'] ) ? trim( $ai_agent['system_prompt'] ) : '';
+
+        if ( '' === $topic ) {
+            $this->send_error( __( 'The AI agent needs a topic. Please fill in the session topic.', 'plugnmeet' ) );
+        }
+        if ( mb_strlen( $topic ) > 200 ) {
+            $this->send_error( __( 'The AI agent session topic must be 200 characters or shorter.', 'plugnmeet' ) );
+        }
+        if ( '' === $prompt ) {
+            $this->send_error( __( 'The AI agent needs instructions. Please fill in the agent instructions.', 'plugnmeet' ) );
+        }
+
+        $ai_agent['topic']         = $topic;
+        $ai_agent['system_prompt'] = $prompt;
+
+        $auto_config     = isset( $ai_agent['auto_session_config'] ) && is_array( $ai_agent['auto_session_config'] ) ? $ai_agent['auto_session_config'] : [];
+        $participant_ids = isset( $auto_config['allowed_participant_ids'] ) ? PlugnmeetHelper::sanitizeUserIds( $auto_config['allowed_participant_ids'] ) : [];
+
+        $session_mode = isset( $ai_agent['session_mode'] ) ? (int) $ai_agent['session_mode'] : 2;
+        if ( 'ai_agent' === $room_mode && 1 === $session_mode && ( count( $participant_ids ) < 1 || count( $participant_ids ) > 32 ) ) {
+            $this->send_error( __( 'A controlled AI session needs between 1 and 32 selected users.', 'plugnmeet' ) );
+        }
+
+        $auto_config['max_concurrent_sessions'] = (int) $this->clamp_number(
+                $auto_config['max_concurrent_sessions'] ?? 10,
+                1,
+                $this->int_setting( $settings, 'ai_max_concurrent_sessions_limit', 10 )
+        );
+        $auto_config['allowed_participant_ids'] = $participant_ids;
+
+        $ai_agent['session_mode']                = $session_mode;
+        $ai_agent['auto_session_config']         = $auto_config;
+        $max_minutes_limit               = min( 120, $this->int_setting( $settings, 'ai_max_session_minutes_limit', 60 ) );
+        $default_minutes                 = min( $max_minutes_limit, $this->int_setting( $settings, 'ai_default_max_session_minutes', 30 ) );
+        $ai_agent['max_session_minutes'] = (int) $this->clamp_number(
+                $ai_agent['max_session_minutes'] ?? $default_minutes,
+                1,
+                $max_minutes_limit
+        );
+        unset( $ai_agent['max_session_seconds'], $ai_agent['max_audio_minutes'] );
+
+        $ai_agent['topic_anchor_interval_turns'] = (int) $this->clamp_number( $ai_agent['topic_anchor_interval_turns'] ?? 5, 3, 12 );
+        $ai_agent['speaking_rate']               = round( $this->clamp_number( $ai_agent['speaking_rate'] ?? 1.0, 0.5, 2.0 ), 1 );
+
+        $rules = isset( $ai_agent['activity_rules'] ) && is_array( $ai_agent['activity_rules'] ) ? $ai_agent['activity_rules'] : [];
+        foreach ( [ 'min_whiteboard_drawings', 'min_quizzes', 'min_notepad_entries', 'min_participant_exercises' ] as $rule_field ) {
+            $quota_val = isset( $rules[ $rule_field ] ) ? (int) $rules[ $rule_field ] : 0;
+            if ( $quota_val < 0 || $quota_val > 20 ) {
+                $this->send_error( __( 'The required activity count must be between 0 and 20.', 'plugnmeet' ) );
+            }
+            $rules[ $rule_field ] = $quota_val;
+        }
+
+        $raw_milestones  = isset( $rules['required_milestones'] ) ? (string) $rules['required_milestones'] : '';
+        $milestone_items = preg_split( '/[\r\n,]+/', $raw_milestones );
+        $milestone_items = array_values( array_filter( array_map( 'trim', $milestone_items ), static function ( $item ) {
+            return '' !== $item;
+        } ) );
+
+        $milestone_error = count( $milestone_items ) > 16;
+        foreach ( $milestone_items as $milestone ) {
+            if ( mb_strlen( $milestone ) > 240 ) {
+                $milestone_error = true;
+                break;
+            }
+        }
+        if ( $milestone_error ) {
+            $this->send_error( __( 'Enter at most 16 milestones of 240 characters or fewer, one per line.', 'plugnmeet' ) );
+        }
+        $ai_agent['activity_rules'] = $rules;
+
+        if ( empty( $settings['ai_avatar_enabled_global'] ) ) {
+            unset( $ai_agent['avatar'] );
+        } elseif ( isset( $ai_agent['avatar'] ) && is_array( $ai_agent['avatar'] ) ) {
+            $avatar_id = mb_substr( trim( (string) ( $ai_agent['avatar']['avatar_id'] ?? '' ) ), 0, 256 );
+            $ai_agent['avatar'] = [
+                'is_enabled' => ! empty( $ai_agent['avatar']['is_enabled'] ) ? 1 : 0,
+            ];
+            if ( '' !== $avatar_id ) {
+                $ai_agent['avatar']['avatar_id'] = $avatar_id;
+            }
+        }
+        // The AI agent card lives in the Insights tab, so keep both flags consistent.
+        if ( 'ai_agent' === $room_mode || ! empty( $ai_agent['is_allow'] ) ) {
+            $ai_agent['is_allow'] = 1;
+            $insights['is_allow'] = 1;
+        }
+
+        $insights['ai_agent_features']      = $ai_agent;
+        $room_metadata['insights_features'] = $insights;
     }
 
     public function delete_room() {

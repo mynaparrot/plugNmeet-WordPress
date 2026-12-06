@@ -11,6 +11,10 @@ if ( ! defined( 'PLUGNMEET_BASE_NAME' ) ) {
     die;
 }
 
+if ( ! class_exists( 'PlugnmeetHelper' ) ) {
+    require_once plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/helper.php';
+}
+
 class Plugnmeet_RoomPage {
 
     public function roomsPage() {
@@ -60,7 +64,7 @@ class Plugnmeet_RoomPage {
 	 * Renders registered settings sections as collapsible pnm-cards.
 	 *
 	 * Mirrors core do_settings_sections()/do_settings_fields() but wraps each
-	 * section in a card. All sections are expanded by default.
+	 * section in a card. Sections start expanded unless listed in $collapsed_sections.
 	 *
 	 * @param string $page Settings page slug.
 	 */
@@ -74,6 +78,17 @@ class Plugnmeet_RoomPage {
 			'plugnmeet_settings_options_section'       => __( 'Default technical configurations applied to every new session.', 'plugnmeet' ),
 			'plugnmeet_settings_frontend_design_section' => __( 'Styling for the room page on your site.', 'plugnmeet' ),
 			'plugnmeet_settings_client_design_section'  => __( 'Global defaults for the meeting client. Rooms can override the design and logo from their Design tab; copyright is always global.', 'plugnmeet' ),
+			'plugnmeet_settings_ai_agent_section'       => __( 'Global limits and defaults for AI agents in web conferences and 1-on-1 autonomous sessions.', 'plugnmeet' ),
+			'plugnmeet_settings_ai_avatar_section'      => __( 'Configure the realtime talking avatar for the AI agent. Avatar video minutes are billed separately from AI audio and token usage.', 'plugnmeet' ),
+			'plugnmeet_settings_ai_byok_section'        => __( 'Optional custom API credentials and model overrides for AI agent sessions.', 'plugnmeet' ),
+			'plugnmeet_settings_ai_mcp_section'         => __( 'Optional Model Context Protocol (MCP) tool servers available to AI agents and AI text chat.', 'plugnmeet' ),
+		);
+
+		// Advanced sections start collapsed to keep the page compact.
+		$collapsed_sections = array(
+			'plugnmeet_settings_ai_avatar_section',
+			'plugnmeet_settings_ai_byok_section',
+			'plugnmeet_settings_ai_mcp_section',
 		);
 
 		foreach ( (array) $GLOBALS['wp_settings_sections'][ $page ] as $section ) {
@@ -81,10 +96,11 @@ class Plugnmeet_RoomPage {
 				continue;
 			}
 			$section_id = $section['id'];
+			$collapsed  = in_array( $section_id, $collapsed_sections, true );
 
-			echo '<div class="pnm-card pnm-collapsible" data-collapsed="false">';
+			echo '<div class="pnm-card pnm-collapsible" data-collapsed="' . ( $collapsed ? 'true' : 'false' ) . '">';
 			echo '<div class="pnm-card-header">';
-			echo '<button type="button" class="pnm-card-toggle" aria-expanded="true">';
+			echo '<button type="button" class="pnm-card-toggle" aria-expanded="' . ( $collapsed ? 'false' : 'true' ) . '">';
 			echo '<span class="pnm-card-title">' . esc_html( $section['title'] ) . '</span>';
 			echo '<span class="pnm-card-subtitle">' . esc_html( isset( $subtitles[ $section_id ] ) ? $subtitles[ $section_id ] : '' ) . '</span>';
 			echo '<span class="pnm-toggle-indicator" aria-hidden="true"></span>';
@@ -161,7 +177,7 @@ class Plugnmeet_RoomPage {
         $res     = $pnc->getArtifactInfo( $artifact_id );
 
         if ( ! $res->getStatus() ) {
-            echo '<div class="notice notice-error"><p>' . $res->getMsg() . '</p></div>';
+            echo '<div class="notice notice-error"><p>' . PlugnmeetHelper::get_response_message( $res ) . '</p></div>';
 
             return;
         }
@@ -173,8 +189,14 @@ class Plugnmeet_RoomPage {
         $context = [
                 'is_analytics'            => $info->getType() === \Mynaparrot\PlugnmeetProto\RoomArtifactType::MEETING_ANALYTICS,
                 'is_meeting_summary'      => $info->getType() === \Mynaparrot\PlugnmeetProto\RoomArtifactType::MEETING_SUMMARY,
+                'is_ai_session_summary'   => $info->getType() === \Mynaparrot\PlugnmeetProto\RoomArtifactType::AI_AGENT_SESSION_SUMMARY,
                 'meeting_summary_content' => '',
+                'ai_summary'              => [],
                 'details'                 => [],
+                'has_usage_breakdown'     => false,
+                'usage_breakdown'         => [],
+                'usage_breakdown_has_audio' => false,
+                'has_usage_billing_note'  => false,
         ];
 
         $details = [
@@ -193,17 +215,30 @@ class Plugnmeet_RoomPage {
             if ( $metadata->hasTokenUsage() ) {
                 $usage                                          = $metadata->getTokenUsage();
                 $details[ __( 'Token Usage', 'plugnmeet' ) ]    = $usage->getTotalTokens();
-                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = number_format( $usage->getTotalTokensEstimatedCost(), 4 );
+                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = $usage->hasTotalTokensEstimatedCost()
+                        ? number_format( $usage->getTotalTokensEstimatedCost(), 4 )
+                        : __( 'Included', 'plugnmeet' );
+
+                $breakdown                                = $this->build_usage_breakdown( (array) $usage->getBreakdown() );
+                $context['has_usage_breakdown']           = $breakdown['has_rows'];
+                $context['usage_breakdown']               = $breakdown['rows'];
+                $context['usage_breakdown_has_audio']     = $breakdown['has_audio'];
+                $context['usage_breakdown_totals']        = $breakdown['totals'];
+                $context['has_usage_billing_note']        = ! $usage->hasTotalTokensEstimatedCost();
             }
             if ( $metadata->hasDurationUsage() ) {
                 $usage                                          = $metadata->getDurationUsage();
                 $details[ __( 'Duration Usage', 'plugnmeet' ) ] = $usage->getDurationSec() . 's';
-                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = number_format( $usage->getDurationSecEstimatedCost(), 4 );
+                $details[ __( 'Estimated Cost', 'plugnmeet' ) ] = $usage->hasDurationSecEstimatedCost()
+                        ? number_format( $usage->getDurationSecEstimatedCost(), 4 )
+                        : __( 'Included', 'plugnmeet' );
             }
             if ( $metadata->hasCharacterCountUsage() ) {
                 $usage                                                 = $metadata->getCharacterCountUsage();
                 $details[ __( 'Character Count Usage', 'plugnmeet' ) ] = $usage->getTotalCharacters();
-                $details[ __( 'Estimated Cost', 'plugnmeet' ) ]        = number_format( $usage->getTotalCharactersEstimatedCost(), 4 );
+                $details[ __( 'Estimated Cost', 'plugnmeet' ) ]        = $usage->hasTotalCharactersEstimatedCost()
+                        ? number_format( $usage->getTotalCharactersEstimatedCost(), 4 )
+                        : __( 'Included', 'plugnmeet' );
             }
         }
 
@@ -224,11 +259,85 @@ class Plugnmeet_RoomPage {
             }
         } else if ( $context['is_meeting_summary'] ) {
             $this->populate_meeting_summary_context( $artifact_id, $context );
+        } else if ( $context['is_ai_session_summary'] ) {
+            try {
+                if ( ! class_exists( "Plugnmeet_AiSummaryHelper" ) ) {
+                    require_once plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/aiSummaryHelper.php';
+                }
+                $ai_helper             = new Plugnmeet_AiSummaryHelper( $artifact_id );
+                $context['ai_summary'] = $ai_helper->get_summary_data();
+            } catch ( Exception $e ) {
+                echo '<div class="notice notice-error"><p>' . esc_html( $e->getMessage() ) . '</p></div>';
+            }
         }
 
         $artifact_info = $info;
 
         require_once plugin_dir_path( dirname( __FILE__ ) ) . 'admin/partials/plugnmeet-admin-display-artifact-details.php';
+    }
+
+    private function build_usage_breakdown( array $breakdown ): array {
+        $labels = [
+                'session'     => __( 'Session', 'plugnmeet' ),
+                'delegation'  => __( 'Delegated model', 'plugnmeet' ),
+                'summary'     => __( 'Summaries', 'plugnmeet' ),
+                'speech_eval' => __( 'Pronunciation assessment', 'plugnmeet' ),
+                'vision'      => __( 'Image reading (vision)', 'plugnmeet' ),
+        ];
+
+        $rows       = [];
+        $prompt     = 0;
+        $completion = 0;
+        $audio_ms   = 0;
+
+        foreach ( $labels as $role => $label ) {
+            $row_prompt     = (int) ( $breakdown[ $role . '_prompt_tokens' ] ?? 0 );
+            $row_completion = (int) ( $breakdown[ $role . '_completion_tokens' ] ?? 0 );
+            $row_audio      = 0;
+
+            if ( 'session' === $role ) {
+                $row_audio = (int) ( $breakdown['audio_millis'] ?? 0 );
+            } elseif ( 'speech_eval' === $role ) {
+                $row_audio = (int) ( $breakdown['speech_eval_audio_millis'] ?? 0 );
+            }
+
+            if ( $row_prompt < 1 && $row_completion < 1 && $row_audio < 1 ) {
+                continue;
+            }
+
+            $rows[] = [
+                    'role_label'        => $label,
+                    'prompt_tokens'     => $row_prompt,
+                    'completion_tokens' => $row_completion,
+                    'total_tokens'      => $row_prompt + $row_completion,
+                    'has_audio'         => $row_audio > 0,
+                    'audio_formatted'   => $row_audio > 0 ? $this->format_usage_audio( $row_audio ) : '',
+            ];
+
+            $prompt     += $row_prompt;
+            $completion += $row_completion;
+            $audio_ms   += $row_audio;
+        }
+
+        return [
+                'rows'      => $rows,
+                'has_rows'  => ! empty( $rows ),
+                'has_audio' => $audio_ms > 0,
+                'totals'    => [
+                        'prompt_tokens'     => $prompt,
+                        'completion_tokens' => $completion,
+                        'total_tokens'      => $prompt + $completion,
+                        'audio_formatted'   => $audio_ms > 0 ? $this->format_usage_audio( $audio_ms ) : '',
+                ],
+        ];
+    }
+
+    private function format_usage_audio( int $millis ): string {
+        $seconds = max( 1, intdiv( $millis, 1000 ) );
+        $minutes = intdiv( $seconds, 60 );
+        $rest    = $seconds % 60;
+
+        return $minutes > 0 ? sprintf( '%dm %ds', $minutes, $rest ) : sprintf( '%ds', $rest );
     }
 
     private function populate_meeting_summary_context( $artifact_id, &$context ) {
@@ -241,7 +350,7 @@ class Plugnmeet_RoomPage {
         $res     = $pnc->getArtifactDownloadToken( $artifact_id );
 
         if ( $res->getStatus() ) {
-            $server_url = rtrim( $options->plugnmeet_server_url, '/' );
+            $server_url = rtrim( trim( (string) $options->plugnmeet_server_url ), '/' );
             $host       = $server_url . "/download/artifact/" . $res->getToken();
             $response   = wp_remote_get( $host, array( 'timeout' => 60 ) );
 
@@ -259,11 +368,24 @@ class Plugnmeet_RoomPage {
                 $context['meeting_summary_content'] = $cleancontent;
             }
         } else {
-            echo '<div class="notice notice-error"><p>' . esc_html( $res->getMsg() ) . '</p></div>';
+            echo '<div class="notice notice-error"><p>' . esc_html( PlugnmeetHelper::get_response_message( $res ) ) . '</p></div>';
         }
     }
 
     private function format_type_name( $type ) {
+        if ( \Mynaparrot\PlugnmeetProto\RoomArtifactType::AI_AGENT_SESSION_SUMMARY === $type ) {
+            return __( 'AI Session Summary', 'plugnmeet' );
+        }
+        if ( \Mynaparrot\PlugnmeetProto\RoomArtifactType::AI_AGENT_USAGE === $type ) {
+            return __( 'AI Agent Usage', 'plugnmeet' );
+        }
+        if ( \Mynaparrot\PlugnmeetProto\RoomArtifactType::AI_AGENT_AVATAR_USAGE === $type ) {
+            return __( 'AI Agent Avatar Usage', 'plugnmeet' );
+        }
+        if ( \Mynaparrot\PlugnmeetProto\RoomArtifactType::AI_AGENT_TRANSCRIPT === $type ) {
+            return __( 'AI Session Transcript', 'plugnmeet' );
+        }
+
         $name = \Mynaparrot\PlugnmeetProto\RoomArtifactType::name( $type );
 
         return ucwords( strtolower( str_replace( '_', ' ', $name ) ) );
@@ -301,20 +423,11 @@ class Plugnmeet_RoomPage {
             $fields_values['attendee_pass'] = PlugnmeetHelper::secureRandomKey( 10 );
         }
 
-        if ( isset( $data->room_metadata ) ) {
-            $room_metadata = json_decode( $data->room_metadata, true );
-            foreach ( PlugnmeetHelper::$roomMetadataItems as $item ) {
-                if ( isset( $room_metadata[ $item ] ) ) {
-                    $fields_values[ $item ] = $room_metadata[ $item ];
-                } else {
-                    $fields_values[ $item ] = [];
-                }
-            }
-        } else {
-            foreach ( PlugnmeetHelper::$roomMetadataItems as $item ) {
-                $fields_values[ $item ] = [];
-            }
+        $room_metadata = isset( $data->room_metadata ) ? (array) json_decode( $data->room_metadata, true ) : [];
+        foreach ( PlugnmeetHelper::$roomMetadataItems as $item ) {
+            $fields_values[ $item ] = isset( $room_metadata[ $item ] ) ? $room_metadata[ $item ] : [];
         }
+        $fields_values['room_mode'] = PlugnmeetHelper::getRoomMode( $room_metadata );
 
         return $fields_values;
     }

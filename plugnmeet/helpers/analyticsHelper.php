@@ -13,6 +13,10 @@ if ( ! defined( 'PLUGNMEET_BASE_NAME' ) ) {
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
+if ( ! class_exists( 'PlugnmeetHelper' ) ) {
+	require_once plugin_dir_path( dirname( __FILE__ ) ) . 'helpers/helper.php';
+}
+
 class Plugnmeet_AnalyticsHelper {
 	private $analyticsformatter;
 	private $roomdata = [];
@@ -44,7 +48,7 @@ class Plugnmeet_AnalyticsHelper {
 					}
 				}
 			} else {
-				throw new Exception( $res->getMsg() );
+				throw new Exception( PlugnmeetHelper::get_response_message( $res ) );
 			}
 		}
 
@@ -59,7 +63,7 @@ class Plugnmeet_AnalyticsHelper {
 	}
 
 	private function fetch_data( $token ) {
-		$server_url = rtrim( $this->setting_params->plugnmeet_server_url, '/' );
+		$server_url = rtrim( trim( (string) $this->setting_params->plugnmeet_server_url ), '/' );
 		$host       = $server_url . "/download/artifact/" . $token;
 
 		$response = wp_remote_get( $host, array( 'timeout' => 60 ) );

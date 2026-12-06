@@ -31,6 +31,10 @@ $paged         = isset( $_GET['paged'] ) ? sanitize_text_field( $_GET['paged'] )
                 <a href="#" class="button plugnmeet-button-success download-analytics-excel"
                    data-artifact-id="<?php echo esc_attr( $artifact_info->getArtifactId() ); ?>"><?php echo __( 'Download Excel', 'plugnmeet' ); ?></a>
             <?php endif; ?>
+            <?php if ( ! empty( $context['is_ai_session_summary'] ) && ! empty( $context['ai_summary'] ) ) : ?>
+                <a href="#" class="button plugnmeet-button-success download-ai-summary-excel"
+                   data-artifact-id="<?php echo esc_attr( $artifact_info->getArtifactId() ); ?>"><?php echo __( 'Download Excel', 'plugnmeet' ); ?></a>
+            <?php endif; ?>
             <?php if ( $is_file_based ) : ?>
                 <a href="#" class="button plugnmeet-button-danger delete-artifact"
                    data-artifact-id="<?php echo esc_attr( $artifact_info->getArtifactId() ); ?>"><?php echo __( 'Delete', 'plugnmeet' ); ?></a>
@@ -49,6 +53,50 @@ $paged         = isset( $_GET['paged'] ) ? sanitize_text_field( $_GET['paged'] )
         <?php endforeach; ?>
         </tbody>
     </table>
+
+    <?php if ( ! empty( $context['has_usage_breakdown'] ) ) : ?>
+        <h2><?php echo __( 'Usage breakdown', 'plugnmeet' ); ?></h2>
+        <table class="wp-list-table widefat striped">
+            <thead>
+            <tr>
+                <th><?php echo __( 'Role', 'plugnmeet' ); ?></th>
+                <th class="pnm-ai-report-center"><?php echo __( 'Prompt tokens', 'plugnmeet' ); ?></th>
+                <th class="pnm-ai-report-center"><?php echo __( 'Completion tokens', 'plugnmeet' ); ?></th>
+                <th class="pnm-ai-report-center"><?php echo __( 'Total tokens', 'plugnmeet' ); ?></th>
+                <?php if ( ! empty( $context['usage_breakdown_has_audio'] ) ) : ?>
+                    <th class="pnm-ai-report-center"><?php echo __( 'Billed audio', 'plugnmeet' ); ?></th>
+                <?php endif; ?>
+            </tr>
+            </thead>
+            <tbody>
+            <?php foreach ( $context['usage_breakdown'] as $usage_row ) : ?>
+                <tr>
+                    <td><?php echo esc_html( $usage_row['role_label'] ); ?></td>
+                    <td class="pnm-ai-report-center"><?php echo number_format_i18n( $usage_row['prompt_tokens'] ); ?></td>
+                    <td class="pnm-ai-report-center"><?php echo number_format_i18n( $usage_row['completion_tokens'] ); ?></td>
+                    <td class="pnm-ai-report-center"><?php echo number_format_i18n( $usage_row['total_tokens'] ); ?></td>
+                    <?php if ( ! empty( $context['usage_breakdown_has_audio'] ) ) : ?>
+                        <td class="pnm-ai-report-center"><?php echo esc_html( $usage_row['audio_formatted'] ?: '—' ); ?></td>
+                    <?php endif; ?>
+                </tr>
+            <?php endforeach; ?>
+            </tbody>
+            <tfoot>
+            <tr>
+                <td><?php echo __( 'Total', 'plugnmeet' ); ?></td>
+                <td class="pnm-ai-report-center"><?php echo number_format_i18n( $context['usage_breakdown_totals']['prompt_tokens'] ); ?></td>
+                <td class="pnm-ai-report-center"><?php echo number_format_i18n( $context['usage_breakdown_totals']['completion_tokens'] ); ?></td>
+                <td class="pnm-ai-report-center"><?php echo number_format_i18n( $context['usage_breakdown_totals']['total_tokens'] ); ?></td>
+                <?php if ( ! empty( $context['usage_breakdown_has_audio'] ) ) : ?>
+                    <td class="pnm-ai-report-center"><?php echo esc_html( $context['usage_breakdown_totals']['audio_formatted'] ); ?></td>
+                <?php endif; ?>
+            </tr>
+            </tfoot>
+        </table>
+        <?php if ( ! empty( $context['has_usage_billing_note'] ) ) : ?>
+            <p class="description"><?php echo __( 'Usage marked as included ran on your own provider key and is billed by that provider, not by plugNmeet.', 'plugnmeet' ); ?></p>
+        <?php endif; ?>
+    <?php endif; ?>
 
     <?php if ( $context['is_analytics'] ) : ?>
         <h2 class="room-analytics-header"><?php echo __( 'Room Analytics', 'plugnmeet' ); ?></h2>
@@ -93,5 +141,9 @@ $paged         = isset( $_GET['paged'] ) ? sanitize_text_field( $_GET['paged'] )
         <div>
             <?php echo wp_kses_post( $context['meeting_summary_content'] ); ?>
         </div>
+    <?php endif; ?>
+
+    <?php if ( ! empty( $context['is_ai_session_summary'] ) && ! empty( $context['ai_summary'] ) ) : ?>
+        <?php require __DIR__ . '/plugnmeet-admin-display-artifact-ai-summary.php'; ?>
     <?php endif; ?>
 </div>

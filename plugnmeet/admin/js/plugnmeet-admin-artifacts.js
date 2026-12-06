@@ -20,6 +20,9 @@ jQuery(document).ready(function ($) {
     function initLoadArtifacts() {
         roomId = $('#plugnmeet-selected-roomId').val();
         if (!roomId) {
+            showMessage(plugnmeet_artifacts_data.i18n.select_room);
+            $('#artifactListsFooter').hide();
+            $('#plugnmeet-artifacts-info').hide();
             return;
         }
         const from = (currentPage - 1) * limitPerPage;
@@ -55,7 +58,7 @@ jQuery(document).ready(function ($) {
                 totalArtifacts = result.totalArtifacts;
 
                 if (!artifacts || artifacts.length === 0) {
-                    showMessage('no artifacts found');
+                    showMessage(plugnmeet_artifacts_data.i18n.no_artifacts);
                     $('#plugnmeet-artifacts-info').hide();
                     return;
                 }
@@ -209,6 +212,33 @@ jQuery(document).ready(function ($) {
         const data = {
             nonce: plugnmeet_artifacts_data.nonce.download_analytics,
             action: 'plugnmeet_download_analytics',
+            artifact_id: artifact_id,
+        };
+
+        $.ajax({
+            url: ajaxurl,
+            method: 'POST',
+            data,
+            success: (data) => {
+                if (data.status) {
+                    window.location.href = data.url;
+                } else {
+                    alert(data.msg);
+                }
+            },
+            error: (jqXHR, textStatus, errorThrown) => {
+                alert(errorThrown);
+            },
+        });
+    });
+
+    $(document).on('click', '.download-ai-summary-excel', function (e) {
+        e.preventDefault();
+
+        const artifact_id = $(this).data('artifact-id');
+        const data = {
+            nonce: plugnmeet_artifacts_data.nonce.download_ai_summary,
+            action: 'plugnmeet_download_ai_summary',
             artifact_id: artifact_id,
         };
 
