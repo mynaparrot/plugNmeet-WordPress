@@ -278,21 +278,113 @@ $ai_groups = array(
         </div>
     <?php endif; ?>
 
-    <?php if ( ! empty( $ai['has_continuation'] ) ) : ?>
-        <h3 class="pnm-ai-report-heading"><?php echo __( 'Next session plan', 'plugnmeet' ); ?></h3>
-        <?php if ( '' !== $ai['next_session_focus'] ) : ?>
-            <p class="pnm-ai-report-text"><strong><?php echo __( 'Focus', 'plugnmeet' ); ?>:</strong> <?php echo esc_html( $ai['next_session_focus'] ); ?></p>
+    <?php if ( ! empty( $ai['has_what_was_covered'] ) ) : ?>
+        <h3 class="pnm-ai-report-heading"><?php echo __( 'What was covered', 'plugnmeet' ); ?></h3>
+        <div class="pnm-ai-report-badges">
+            <?php foreach ( $ai['what_was_covered'] as $ai_covered ) : ?>
+                <span class="pnm-badge pnm-badge-info"><?php echo esc_html( $ai_covered ); ?></span>
+            <?php endforeach; ?>
+        </div>
+    <?php endif; ?>
+
+    <?php if ( ! empty( $ai['has_completed_activities'] ) ) : ?>
+        <h3 class="pnm-ai-report-heading"><?php echo __( 'Completed activities', 'plugnmeet' ); ?></h3>
+        <table class="wp-list-table widefat striped pnm-ai-report-table">
+            <thead>
+            <tr>
+                <th><?php echo __( 'Title', 'plugnmeet' ); ?></th>
+                <th><?php echo __( 'Surface', 'plugnmeet' ); ?></th>
+                <th><?php echo __( 'AI did', 'plugnmeet' ); ?></th>
+                <th><?php echo __( 'Student did', 'plugnmeet' ); ?></th>
+                <th><?php echo __( 'Outcome', 'plugnmeet' ); ?></th>
+            </tr>
+            </thead>
+            <tbody>
+            <?php foreach ( $ai['completed_activities'] as $ai_activity ) : ?>
+                <tr>
+                    <td><?php echo esc_html( $ai_activity['title'] ); ?></td>
+                    <td><?php echo esc_html( $ai_activity['surface'] ); ?></td>
+                    <td><?php echo nl2br( esc_html( $ai_activity['what_agent_did'] ) ); ?></td>
+                    <td><?php echo nl2br( esc_html( $ai_activity['what_participant_did'] ) ); ?></td>
+                    <td><?php echo nl2br( esc_html( $ai_activity['outcome'] ) ); ?></td>
+                </tr>
+            <?php endforeach; ?>
+            </tbody>
+        </table>
+    <?php endif; ?>
+
+    <?php if ( ! empty( $ai['has_stopping_point'] ) ) : ?>
+        <h3 class="pnm-ai-report-heading"><?php echo __( 'Where the session stopped', 'plugnmeet' ); ?></h3>
+        <?php if ( '' !== $ai['last_completed_activity'] ) : ?>
+            <p class="pnm-ai-report-text"><strong><?php echo __( 'Last completed activity', 'plugnmeet' ); ?>:</strong> <?php echo esc_html( $ai['last_completed_activity'] ); ?></p>
         <?php endif; ?>
-        <?php if ( '' !== $ai['recommended_warm_up'] ) : ?>
-            <p class="pnm-ai-report-text"><strong><?php echo __( 'Warm up', 'plugnmeet' ); ?>:</strong> <?php echo esc_html( $ai['recommended_warm_up'] ); ?></p>
+        <?php if ( '' !== $ai['active_activity_at_stop'] ) : ?>
+            <p class="pnm-ai-report-text"><strong><?php echo __( 'Active activity at stop', 'plugnmeet' ); ?>:</strong> <?php echo esc_html( $ai['active_activity_at_stop'] ); ?></p>
         <?php endif; ?>
-        <?php if ( ! empty( $ai['unfinished_subtopics'] ) ) : ?>
+        <?php if ( '' !== $ai['exact_stopping_point'] ) : ?>
+            <p class="pnm-ai-report-text"><strong><?php echo __( 'Exact stopping point', 'plugnmeet' ); ?>:</strong> <?php echo nl2br( esc_html( $ai['exact_stopping_point'] ) ); ?></p>
+        <?php endif; ?>
+    <?php endif; ?>
+
+    <?php if ( ! empty( $ai['has_open_loops'] ) ) : ?>
+        <h3 class="pnm-ai-report-heading"><?php echo __( 'Open questions and loops', 'plugnmeet' ); ?></h3>
+        <?php if ( ! empty( $ai['has_open_questions_or_loops'] ) ) : ?>
+            <div class="pnm-ai-report-badges">
+                <?php foreach ( $ai['open_questions_or_loops'] as $ai_loop ) : ?>
+                    <span class="pnm-badge pnm-badge-neutral"><?php echo esc_html( $ai_loop ); ?></span>
+                <?php endforeach; ?>
+            </div>
+        <?php endif; ?>
+        <?php if ( ! empty( $ai['has_unfinished_subtopics'] ) ) : ?>
             <div class="pnm-ai-report-badges">
                 <span class="pnm-ai-report-badges-label"><?php echo __( 'Unfinished subtopics', 'plugnmeet' ); ?></span>
                 <?php foreach ( $ai['unfinished_subtopics'] as $ai_subtopic ) : ?>
                     <span class="pnm-badge pnm-badge-warning"><?php echo esc_html( $ai_subtopic ); ?></span>
                 <?php endforeach; ?>
             </div>
+        <?php endif; ?>
+    <?php endif; ?>
+
+    <?php if ( ! empty( $ai['has_next_session'] ) ) : ?>
+        <h3 class="pnm-ai-report-heading"><?php echo __( 'Next session plan', 'plugnmeet' ); ?></h3>
+        <?php if ( '' !== $ai['next_session_focus'] ) : ?>
+            <p class="pnm-ai-report-text"><strong><?php echo __( 'Focus', 'plugnmeet' ); ?>:</strong> <?php echo nl2br( esc_html( $ai['next_session_focus'] ) ); ?></p>
+        <?php endif; ?>
+        <?php if ( '' !== $ai['recommended_warm_up'] ) : ?>
+            <p class="pnm-ai-report-text"><strong><?php echo __( 'Warm up', 'plugnmeet' ); ?>:</strong> <?php echo nl2br( esc_html( $ai['recommended_warm_up'] ) ); ?></p>
+        <?php endif; ?>
+        <?php if ( '' !== $ai['next_concrete_action'] ) : ?>
+            <p class="pnm-ai-report-text"><strong><?php echo __( 'Next concrete action', 'plugnmeet' ); ?>:</strong> <?php echo nl2br( esc_html( $ai['next_concrete_action'] ) ); ?></p>
+        <?php endif; ?>
+        <?php if ( ! empty( $ai['has_next_step_success_criteria'] ) ) : ?>
+            <div class="pnm-ai-report-badges">
+                <span class="pnm-ai-report-badges-label"><?php echo __( 'Success criteria', 'plugnmeet' ); ?></span>
+                <?php foreach ( $ai['next_step_success_criteria'] as $ai_criteria ) : ?>
+                    <span class="pnm-badge pnm-badge-success"><?php echo esc_html( $ai_criteria ); ?></span>
+                <?php endforeach; ?>
+            </div>
+        <?php endif; ?>
+        <?php if ( ! empty( $ai['has_next_session_plan'] ) ) : ?>
+            <table class="wp-list-table widefat striped pnm-ai-report-table">
+                <thead>
+                <tr>
+                    <th class="pnm-ai-report-center"><?php echo __( 'Order', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Objective', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Activity', 'plugnmeet' ); ?></th>
+                    <th><?php echo __( 'Success criteria', 'plugnmeet' ); ?></th>
+                </tr>
+                </thead>
+                <tbody>
+                <?php foreach ( $ai['next_session_plan'] as $ai_step ) : ?>
+                    <tr>
+                        <td class="pnm-ai-report-center"><?php echo (int) $ai_step['order']; ?></td>
+                        <td><?php echo esc_html( $ai_step['objective'] ); ?></td>
+                        <td><?php echo nl2br( esc_html( $ai_step['activity'] ) ); ?></td>
+                        <td><?php echo nl2br( esc_html( $ai_step['success_criteria'] ) ); ?></td>
+                    </tr>
+                <?php endforeach; ?>
+                </tbody>
+            </table>
         <?php endif; ?>
     <?php endif; ?>
 

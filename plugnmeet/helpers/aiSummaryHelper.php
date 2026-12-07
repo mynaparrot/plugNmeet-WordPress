@@ -208,7 +208,7 @@ class Plugnmeet_AiSummaryHelper {
 		}
 		$grand_total = $estimated_cost + (float) $avatar_cost;
 
-		$unfinished_subtopics = array_values( (array) ( $continuation['unfinished_subtopics'] ?? [] ) );
+		$continuation_data    = $this->normalize_continuation( $continuation );
 		$whiteboard_used      = ! empty( $workspace['whiteboard_used'] );
 		$notepad_used         = ! empty( $workspace['notepad_used'] );
 
@@ -259,13 +259,30 @@ class Plugnmeet_AiSummaryHelper {
 				'notepad_used'                     => $notepad_used,
 				'tools_used'                       => $tools_used,
 
-				'has_continuation'                 => '' !== (string) ( $continuation['next_session_focus'] ?? '' )
-						|| '' !== (string) ( $continuation['recommended_warm_up'] ?? '' )
-						|| ! empty( $unfinished_subtopics ),
-				'next_session_focus'               => (string) ( $continuation['next_session_focus'] ?? '' ),
-				'recommended_warm_up'              => (string) ( $continuation['recommended_warm_up'] ?? '' ),
-				'unfinished_subtopics'             => $unfinished_subtopics,
-				'previous_session_context_prompt'  => (string) ( $continuation['previous_session_context_prompt'] ?? '' ),
+				'has_what_was_covered'             => $continuation_data['has_what_was_covered'],
+				'what_was_covered'                 => $continuation_data['what_was_covered'],
+				'has_completed_activities'         => $continuation_data['has_completed_activities'],
+				'completed_activities'             => $continuation_data['completed_activities'],
+				'has_stopping_point'               => $continuation_data['has_stopping_point'],
+				'last_completed_activity'          => $continuation_data['last_completed_activity'],
+				'active_activity_at_stop'          => $continuation_data['active_activity_at_stop'],
+				'exact_stopping_point'             => $continuation_data['exact_stopping_point'],
+				'has_open_loops'                   => $continuation_data['has_open_loops'],
+				'has_open_questions_or_loops'      => $continuation_data['has_open_questions_or_loops'],
+				'open_questions_or_loops'          => $continuation_data['open_questions_or_loops'],
+				'has_unfinished_subtopics'         => $continuation_data['has_unfinished_subtopics'],
+				'unfinished_subtopics'             => $continuation_data['unfinished_subtopics'],
+				'has_next_session'                 => $continuation_data['has_next_session'],
+				'next_session_focus'               => $continuation_data['next_session_focus'],
+				'recommended_warm_up'              => $continuation_data['recommended_warm_up'],
+				'has_next_concrete_action'         => $continuation_data['has_next_concrete_action'],
+				'next_concrete_action'             => $continuation_data['next_concrete_action'],
+				'has_next_step_success_criteria'   => $continuation_data['has_next_step_success_criteria'],
+				'next_step_success_criteria'       => $continuation_data['next_step_success_criteria'],
+				'has_next_session_plan'            => $continuation_data['has_next_session_plan'],
+				'next_session_plan'                => $continuation_data['next_session_plan'],
+				'previous_session_context_prompt'  => $continuation_data['previous_session_context_prompt'],
+				'has_continuation'                 => $continuation_data['has_continuation'],
 
 				'has_usage'                        => ! empty( $usage_rows ),
 				'usage_rows'                       => $usage_rows,
@@ -304,6 +321,8 @@ class Plugnmeet_AiSummaryHelper {
 		$this->format_quiz_xlsx( $spreadsheet, $header_style, $data );
 		$this->format_speech_evaluation_xlsx( $spreadsheet, $header_style, $data );
 		$this->format_progress_log_xlsx( $spreadsheet, $header_style, $data );
+		$this->format_completed_activities_xlsx( $spreadsheet, $header_style, $data );
+		$this->format_next_session_plan_xlsx( $spreadsheet, $header_style, $data );
 
 		$writer     = new Xlsx( $spreadsheet );
 		$upload_dir = wp_upload_dir();
@@ -343,6 +362,13 @@ class Plugnmeet_AiSummaryHelper {
 				__( 'Next session focus', 'plugnmeet' )    => $data['next_session_focus'],
 				__( 'Warm up', 'plugnmeet' )               => $data['recommended_warm_up'],
 				__( 'Unfinished subtopics', 'plugnmeet' )  => implode( ', ', $data['unfinished_subtopics'] ),
+				__( 'What was covered', 'plugnmeet' ) => implode( ', ', $data['what_was_covered'] ),
+				__( 'Last completed activity', 'plugnmeet' ) => $data['last_completed_activity'],
+				__( 'Active activity at stop', 'plugnmeet' ) => $data['active_activity_at_stop'],
+				__( 'Exact stopping point', 'plugnmeet' ) => $data['exact_stopping_point'],
+				__( 'Open questions and loops', 'plugnmeet' ) => implode( ', ', $data['open_questions_or_loops'] ),
+				__( 'Next concrete action', 'plugnmeet' ) => $data['next_concrete_action'],
+				__( 'Success criteria', 'plugnmeet' ) => implode( ', ', $data['next_step_success_criteria'] ),
 				__( 'Total tokens', 'plugnmeet' )          => $data['total_tokens'],
 				__( 'Total cost', 'plugnmeet' )            => $data['estimated_cost'],
 		];
@@ -626,6 +652,174 @@ class Plugnmeet_AiSummaryHelper {
 			$sheet->getCell( 'C' . $row_index )->setValue( $entry['notes'] );
 			$row_index ++;
 		}
+	}
+
+	private function format_completed_activities_xlsx( $spreadsheet, $header_style, $data ) {
+		if ( empty( $data['completed_activities'] ) ) {
+			return;
+		}
+
+		$sheet = $spreadsheet->createSheet();
+		$sheet->setTitle( __( 'Completed activities', 'plugnmeet' ) );
+		$sheet->getColumnDimension( 'A' )->setWidth( 30 );
+		$sheet->getColumnDimension( 'B' )->setWidth( 15 );
+		foreach ( array( 'C', 'D', 'E' ) as $col ) {
+			$sheet->getColumnDimension( $col )->setWidth( 45 );
+		}
+
+		$headers = array(
+				__( 'Title', 'plugnmeet' ),
+				__( 'Surface', 'plugnmeet' ),
+				__( 'AI did', 'plugnmeet' ),
+				__( 'Student did', 'plugnmeet' ),
+				__( 'Outcome', 'plugnmeet' ),
+		);
+		foreach ( $headers as $i => $title ) {
+			$sheet->getCell( chr( 65 + $i ) . '1' )->setValue( $title );
+		}
+		$sheet->getStyle( 'A1:E1' )->applyFromArray( $header_style );
+
+		$row_index = 2;
+		foreach ( $data['completed_activities'] as $activity ) {
+			$sheet->getCell( 'A' . $row_index )->setValue( $activity['title'] );
+			$sheet->getCell( 'B' . $row_index )->setValue( $activity['surface'] );
+			$sheet->getCell( 'C' . $row_index )->setValue( $activity['what_agent_did'] );
+			$sheet->getCell( 'D' . $row_index )->setValue( $activity['what_participant_did'] );
+			$sheet->getCell( 'E' . $row_index )->setValue( $activity['outcome'] );
+			$row_index ++;
+		}
+	}
+
+	private function format_next_session_plan_xlsx( $spreadsheet, $header_style, $data ) {
+		if ( empty( $data['next_session_plan'] ) ) {
+			return;
+		}
+
+		$sheet = $spreadsheet->createSheet();
+		$sheet->setTitle( __( 'Next session plan', 'plugnmeet' ) );
+		$sheet->getColumnDimension( 'A' )->setWidth( 8 );
+		foreach ( array( 'B', 'C', 'D' ) as $col ) {
+			$sheet->getColumnDimension( $col )->setWidth( 45 );
+		}
+
+		$headers = array(
+				__( 'Order', 'plugnmeet' ),
+				__( 'Objective', 'plugnmeet' ),
+				__( 'Activity', 'plugnmeet' ),
+				__( 'Success criteria', 'plugnmeet' ),
+		);
+		foreach ( $headers as $i => $title ) {
+			$sheet->getCell( chr( 65 + $i ) . '1' )->setValue( $title );
+		}
+		$sheet->getStyle( 'A1:D1' )->applyFromArray( $header_style );
+
+		$row_index = 2;
+		foreach ( $data['next_session_plan'] as $step ) {
+			$sheet->getCell( 'A' . $row_index )->setValue( (int) $step['order'] );
+			$sheet->getCell( 'B' . $row_index )->setValue( $step['objective'] );
+			$sheet->getCell( 'C' . $row_index )->setValue( $step['activity'] );
+			$sheet->getCell( 'D' . $row_index )->setValue( $step['success_criteria'] );
+			$row_index ++;
+		}
+	}
+
+	private function normalize_continuation( array $continuation ) {
+		$activities = array();
+		foreach ( (array) ( $continuation['completed_activities'] ?? array() ) as $activity ) {
+			if ( ! is_array( $activity ) ) {
+				continue;
+			}
+			$row = array(
+					'title'                => $this->continuation_text( $activity['title'] ?? '' ),
+					'surface'              => $this->continuation_text( $activity['surface'] ?? '' ),
+					'what_agent_did'       => $this->continuation_text( $activity['what_agent_did'] ?? '' ),
+					'what_participant_did' => $this->continuation_text( $activity['what_participant_did'] ?? '' ),
+					'outcome'              => $this->continuation_text( $activity['outcome'] ?? '' ),
+			);
+			if ( '' === implode( '', $row ) ) {
+				continue;
+			}
+			$activities[] = $row;
+		}
+
+		$plan = array();
+		foreach ( (array) ( $continuation['next_session_plan'] ?? array() ) as $step ) {
+			if ( ! is_array( $step ) ) {
+				continue;
+			}
+			$row = array(
+					'order'            => (int) ( $step['order'] ?? 0 ),
+					'objective'        => $this->continuation_text( $step['objective'] ?? '' ),
+					'activity'         => $this->continuation_text( $step['activity'] ?? '' ),
+					'success_criteria' => $this->continuation_text( $step['success_criteria'] ?? '' ),
+			);
+			if ( 0 === $row['order'] && '' === $row['objective'] . $row['activity'] . $row['success_criteria'] ) {
+				continue;
+			}
+			$plan[] = $row;
+		}
+
+		$data = array(
+				'what_was_covered'               => $this->continuation_list( $continuation['what_was_covered'] ?? array() ),
+				'completed_activities'           => $activities,
+				'last_completed_activity'        => $this->continuation_text( $continuation['last_completed_activity'] ?? '' ),
+				'active_activity_at_stop'        => $this->continuation_text( $continuation['active_activity_at_stop'] ?? '' ),
+				'exact_stopping_point'           => $this->continuation_text( $continuation['exact_stopping_point'] ?? '' ),
+				'open_questions_or_loops'        => $this->continuation_list( $continuation['open_questions_or_loops'] ?? array() ),
+				'unfinished_subtopics'           => $this->continuation_list( $continuation['unfinished_subtopics'] ?? array() ),
+				'next_session_focus'             => $this->continuation_text( $continuation['next_session_focus'] ?? '' ),
+				'recommended_warm_up'            => $this->continuation_text( $continuation['recommended_warm_up'] ?? '' ),
+				'next_concrete_action'           => $this->continuation_text( $continuation['next_concrete_action'] ?? '' ),
+				'next_step_success_criteria'     => $this->continuation_list( $continuation['next_step_success_criteria'] ?? array() ),
+				'next_session_plan'              => $plan,
+				'previous_session_context_prompt' => $this->continuation_text( $continuation['previous_session_context_prompt'] ?? '' ),
+		);
+
+		foreach ( array(
+				'what_was_covered',
+				'completed_activities',
+				'open_questions_or_loops',
+				'unfinished_subtopics',
+				'next_step_success_criteria',
+				'next_session_plan',
+		) as $key ) {
+			$data[ 'has_' . $key ] = ! empty( $data[ $key ] );
+		}
+
+		$data['has_stopping_point']       = '' !== $data['last_completed_activity']
+				|| '' !== $data['active_activity_at_stop']
+				|| '' !== $data['exact_stopping_point'];
+		$data['has_next_concrete_action'] = '' !== $data['next_concrete_action'];
+		$data['has_open_loops']           = $data['has_open_questions_or_loops'] || $data['has_unfinished_subtopics'];
+		$data['has_next_session']         = '' !== $data['next_session_focus']
+				|| '' !== $data['recommended_warm_up']
+				|| $data['has_next_concrete_action']
+				|| $data['has_next_step_success_criteria']
+				|| $data['has_next_session_plan'];
+		$data['has_continuation']         = $data['has_what_was_covered']
+				|| $data['has_completed_activities']
+				|| $data['has_stopping_point']
+				|| $data['has_open_loops']
+				|| $data['has_next_session']
+				|| '' !== $data['previous_session_context_prompt'];
+
+		return $data;
+	}
+
+	private function continuation_text( $value ) {
+		return is_scalar( $value ) ? trim( (string) $value ) : '';
+	}
+
+	private function continuation_list( $value ) {
+		$items = array();
+		foreach ( (array) $value as $item ) {
+			$item = $this->continuation_text( $item );
+			if ( '' !== $item ) {
+				$items[] = $item;
+			}
+		}
+
+		return $items;
 	}
 
 	private function usage_role_label( string $role ): string {

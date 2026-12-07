@@ -101,6 +101,16 @@ msgstr ""
 msgid "Activate waiting room"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:367
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:322
+msgid "Active activity at stop"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:708
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:373
+msgid "Activity"
+msgstr ""
+
 #: helpers/helper.php:284
 msgid "Add files"
 msgstr ""
@@ -164,6 +174,11 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:657
 msgid "AI Avatar (BYOK)"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:673
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:297
+msgid "AI did"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:38
@@ -736,6 +751,11 @@ msgid ""
 "all tools."
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:663
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:291
+msgid "Completed activities"
+msgstr ""
+
 #: helpers/aiSummaryHelper.php:404
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:313
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:64
@@ -1127,6 +1147,11 @@ msgstr ""
 msgid "Evaluations: %1$d · Average pronunciation score: %2$d"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:368
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:325
+msgid "Exact stopping point"
+msgstr ""
+
 #: helpers/analyticsHelper.php:408
 msgid "Excellent"
 msgstr ""
@@ -1475,6 +1500,11 @@ msgstr ""
 msgid "Languages"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:366
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:319
+msgid "Last completed activity"
+msgstr ""
+
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
 msgstr ""
@@ -1814,6 +1844,11 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:370
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:357
+msgid "Next concrete action"
+msgstr ""
+
 #: helpers/aiSummaryHelper.php:339
 msgid "Next session focus"
 msgstr ""
@@ -1898,6 +1933,11 @@ msgstr ""
 msgid "Occurrences"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:707
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:372
+msgid "Objective"
+msgstr ""
+
 #: helpers/aiSummaryHelper.php:329
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:20
 msgid "Off-topic redirects"
@@ -1909,6 +1949,11 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:24
 msgid "Only allow moderators to use their webcams."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:369
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:330
+msgid "Open questions and loops"
 msgstr ""
 
 #: helpers/helper.php:1252
@@ -1966,6 +2011,11 @@ msgstr ""
 msgid "Options"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:706
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:371
+msgid "Order"
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:120
 msgid ""
 "Ordered list of mandatory milestones or activities the AI agent must "
@@ -1975,6 +2025,11 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-edit-room.php:60
 msgid "Other features"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:675
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:299
+msgid "Outcome"
 msgstr ""
 
 #: helpers/aiSummaryHelper.php:330
@@ -2596,6 +2651,11 @@ msgstr ""
 msgid "Student"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:674
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:298
+msgid "Student did"
+msgstr ""
+
 #: admin/class-plugnmeet-room-page.php:75
 msgid "Styling for the room page on your site."
 msgstr ""
@@ -2608,6 +2668,12 @@ msgstr ""
 msgid ""
 "Subtopics the AI agent may discuss, one per line. Leave empty to allow any "
 "subtopic of the session topic."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:371 helpers/aiSummaryHelper.php:709
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:361
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:374
+msgid "Success criteria"
 msgstr ""
 
 #: admin/class-plugnmeet-admin.php:483
@@ -2628,6 +2694,11 @@ msgstr ""
 
 #: helpers/helper.php:1159
 msgid "Summary instructions"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:672
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:296
+msgid "Surface"
 msgstr ""
 
 #: helpers/analyticsHelper.php:388
@@ -2933,6 +3004,11 @@ msgstr ""
 #: helpers/aiSummaryHelper.php:581
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:176
 msgid "Tip"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:671
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:295
+msgid "Title"
 msgstr ""
 
 #: admin/class-plugnmeet-admin.php:291 admin/class-plugnmeet-admin.php:393
@@ -3241,6 +3317,11 @@ msgid ""
 "session is for."
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:365
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:282
+msgid "What was covered"
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:107
 msgid ""
 "When enabled, the AI agent only answers within the allowed subtopics and "
@@ -3270,6 +3351,10 @@ msgid ""
 "the system uses the WordPress user ID for logged-in users and auto-generates "
 "an ID based on the session ID for users who are not logged in. It is "
 "recommended to keep this off so duplicate joins are prevented."
+msgstr ""
+
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:317
+msgid "Where the session stopped"
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:233
