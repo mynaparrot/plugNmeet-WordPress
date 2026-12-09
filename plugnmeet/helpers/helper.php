@@ -1502,7 +1502,61 @@ class PlugnmeetHelper {
 			),
 		), $avatar, $knowledge );
 
-		$fields = array_merge( $fields, array(
+		$workspace = array(
+			'workspace_section'      => array(
+				'type'        => 'section',
+				'row_class'   => 'pnm-ai-agent-detail',
+				'label'       => __( 'Agent workspace tools', 'plugnmeet' ),
+				'description' => __( 'The whiteboard and notepad give the agent extra tools. Each enabled tool is sent to the model on every turn, so turning off the ones you do not need keeps sessions faster and cheaper.', 'plugnmeet' ),
+			),
+			'allow_whiteboard_write' => array(
+				'label'     => __( 'Enable whiteboard tools', 'plugnmeet' ),
+				'options'   => self::yesNoOptions(),
+				'selected'  => 1,
+				'type'      => 'select',
+				'row_class' => 'pnm-ai-agent-detail',
+			),
+			'allow_vision_capture'   => array(
+				'label'     => __( 'Allow whiteboard vision', 'plugnmeet' ),
+				'options'   => self::yesNoOptions(),
+				'selected'  => 1,
+				'type'      => 'select',
+				'row_class' => 'pnm-ai-agent-detail pnm-ai-vision-capture',
+			),
+			'allow_polls'            => array(
+				'label'     => __( 'Allow polls', 'plugnmeet' ),
+				'options'   => self::yesNoOptions(),
+				'selected'  => 1,
+				'type'      => 'select',
+				'row_class' => 'pnm-ai-agent-detail',
+			),
+			'allow_notepad_write'    => array(
+				'label'     => __( 'Enable notepad tools', 'plugnmeet' ),
+				'options'   => self::yesNoOptions(),
+				'selected'  => 1,
+				'type'      => 'select',
+				'row_class' => 'pnm-ai-agent-detail',
+			),
+			'allow_chat_message'     => array(
+				'label'     => __( 'Allow chat messages', 'plugnmeet' ),
+				'options'   => self::yesNoOptions(),
+				'selected'  => 1,
+				'type'      => 'select',
+				'row_class' => 'pnm-ai-agent-detail',
+			),
+		);
+
+		if ( self::hasEnabledMcpServer( $settings ) ) {
+			$workspace['enable_mcp_servers'] = array(
+				'label'     => __( 'Enable MCP servers', 'plugnmeet' ),
+				'options'   => self::yesNoOptions(),
+				'selected'  => 1,
+				'type'      => 'select',
+				'row_class' => 'pnm-ai-agent-detail',
+			);
+		}
+
+		$fields = array_merge( $fields, $workspace, array(
 			'language_section'           => array(
 				'type'      => 'section',
 				'row_class' => 'pnm-ai-agent-detail',
@@ -1546,60 +1600,7 @@ class PlugnmeetHelper {
 			),
 		) );
 
-		$workspace = array(
-			'workspace_section'      => array(
-				'type'      => 'section',
-				'row_class' => 'pnm-ai-agent-detail',
-				'label'     => __( 'Workspace tools', 'plugnmeet' ),
-			),
-			'allow_whiteboard_write' => array(
-				'label'     => __( 'Allow whiteboard writing', 'plugnmeet' ),
-				'options'   => self::yesNoOptions(),
-				'selected'  => 1,
-				'type'      => 'select',
-				'row_class' => 'pnm-ai-agent-detail',
-			),
-			'allow_vision_capture'   => array(
-				'label'     => __( 'Allow whiteboard vision', 'plugnmeet' ),
-				'options'   => self::yesNoOptions(),
-				'selected'  => 1,
-				'type'      => 'select',
-				'row_class' => 'pnm-ai-agent-detail',
-			),
-			'allow_polls'            => array(
-				'label'     => __( 'Allow polls', 'plugnmeet' ),
-				'options'   => self::yesNoOptions(),
-				'selected'  => 1,
-				'type'      => 'select',
-				'row_class' => 'pnm-ai-agent-detail',
-			),
-			'allow_notepad_write'    => array(
-				'label'     => __( 'Allow notepad writing', 'plugnmeet' ),
-				'options'   => self::yesNoOptions(),
-				'selected'  => 1,
-				'type'      => 'select',
-				'row_class' => 'pnm-ai-agent-detail',
-			),
-			'allow_chat_message'     => array(
-				'label'     => __( 'Allow chat messages', 'plugnmeet' ),
-				'options'   => self::yesNoOptions(),
-				'selected'  => 1,
-				'type'      => 'select',
-				'row_class' => 'pnm-ai-agent-detail',
-			),
-		);
-
-		if ( self::hasEnabledMcpServer( $settings ) ) {
-			$workspace['enable_mcp_servers'] = array(
-				'label'     => __( 'Enable MCP servers', 'plugnmeet' ),
-				'options'   => self::yesNoOptions(),
-				'selected'  => 1,
-				'type'      => 'select',
-				'row_class' => 'pnm-ai-agent-detail',
-			);
-		}
-
-		$fields = array_merge( $fields, $workspace, array(
+		$fields = array_merge( $fields, array(
 			'guardrails_section'          => array(
 				'type'      => 'section',
 				'row_class' => 'pnm-ai-agent-detail',

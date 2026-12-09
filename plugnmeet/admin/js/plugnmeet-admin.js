@@ -205,6 +205,7 @@
         $card.find('tr.pnm-ai-agent-participants').toggle(controlled);
         $card.find('tr.pnm-ai-agent-detail').toggle(agentOn);
         $card.find('tr.pnm-ai-avatar-id').toggle(agentOn && aiAgentField('avatar][is_enabled').val() === '1');
+        $card.find('tr.pnm-ai-vision-capture').toggle(agentOn && aiAgentField('allow_whiteboard_write').val() === '1');
         updateAiActivityRuleQuotas();
     }
 
@@ -377,7 +378,7 @@
     })
 
     $(document).on("change", '[name="room_mode"]', updateRoomModeUi)
-    $(document).on("change", '[name="' + AI_AGENT_PREFIX + '[is_allow]"], [name="' + AI_AGENT_PREFIX + '[session_mode]"], [name="' + AI_AGENT_PREFIX + '[avatar][is_enabled]"]', updateInsightsCards)
+    $(document).on("change", '[name="' + AI_AGENT_PREFIX + '[is_allow]"], [name="' + AI_AGENT_PREFIX + '[session_mode]"], [name="' + AI_AGENT_PREFIX + '[avatar][is_enabled]"], [name="' + AI_AGENT_PREFIX + '[allow_whiteboard_write]"]', updateInsightsCards)
 
     $(document).on("change", '[name="' + AI_AGENT_PREFIX + '[preset_template]"]', function () {
         const presets = ajax_admin.ai_presets || {};

@@ -143,6 +143,10 @@ msgstr ""
 msgid "Agent instructions"
 msgstr ""
 
+#: helpers/helper.php:1509
+msgid "Agent workspace tools"
+msgstr ""
+
 #: admin/class-plugnmeet-admin.php:200
 msgid "AI Agent"
 msgstr ""
@@ -275,10 +279,6 @@ msgstr ""
 msgid "Allow meeting summarization"
 msgstr ""
 
-#: helpers/helper.php:1421
-msgid "Allow notepad writing"
-msgstr ""
-
 #: helpers/plugnmeet-help-texts.php:29
 msgid "Allow participants to raise their hand."
 msgstr ""
@@ -403,10 +403,6 @@ msgstr ""
 
 #: helpers/helper.php:1407
 msgid "Allow whiteboard vision"
-msgstr ""
-
-#: helpers/helper.php:1400
-msgid "Allow whiteboard writing"
 msgstr ""
 
 #: helpers/helper.php:1571
@@ -1022,6 +1018,10 @@ msgstr ""
 msgid "Enable MCP servers"
 msgstr ""
 
+#: helpers/helper.php:1534
+msgid "Enable notepad tools"
+msgstr ""
+
 #: helpers/helper.php:917
 msgid "Enable self insert key"
 msgstr ""
@@ -1032,6 +1032,10 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:57
 msgid "Enable the waiting room for this session."
+msgstr ""
+
+#: helpers/helper.php:1513
+msgid "Enable whiteboard tools"
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:48
@@ -1509,22 +1513,31 @@ msgstr ""
 msgid "Left At"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:123
-msgid "Lets the AI agent create polls during the session."
+#: helpers/plugnmeet-help-texts.php:122
+msgid ""
+"Lets the agent draw, clear and read the whiteboard (including snapshots). Turn "
+"it off to remove the whole whiteboard toolset; the minimum-drawings rule is "
+"then ignored."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:121
-msgid "Lets the AI agent draw and write on the shared whiteboard."
+#: helpers/plugnmeet-help-texts.php:125
+msgid ""
+"Lets the agent write and read the shared notepad. Turn it off to remove the "
+"whole notepad toolset; the minimum-notepad-entries rule is then ignored."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:123
+msgid "Lets the AI agent create polls during the session."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:125
 msgid "Lets the AI agent post messages in the chat."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:122
+#: helpers/plugnmeet-help-texts.php:123
 msgid ""
 "Lets the AI agent see the whiteboard so it can read and comment on what "
-"participants draw."
+"participants draw. Hidden when the whiteboard tools are off."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:104
@@ -1532,10 +1545,6 @@ msgid ""
 "Lets the AI agent use the MCP tool servers that are enabled in the plugin "
 "settings. Disable this to keep the agent limited to the built-in workspace "
 "tools."
-msgstr ""
-
-#: helpers/plugnmeet-help-texts.php:124
-msgid "Lets the AI agent write in the shared notepad."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:153 helpers/plugnmeet-help-texts.php:189
@@ -2963,6 +2972,13 @@ msgid ""
 "or page to embed this room."
 msgstr ""
 
+#: helpers/helper.php:1510
+msgid ""
+"The whiteboard and notepad give the agent extra tools. Each enabled tool is "
+"sent to the model on every turn, so turning off the ones you do not need keeps "
+"sessions faster and cheaper."
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:99
 msgid ""
 "The WordPress users who may start the AI session in a controlled session. "
@@ -3382,10 +3398,6 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:263
 msgid "Workspace activity"
-msgstr ""
-
-#: helpers/helper.php:1397
-msgid "Workspace tools"
 msgstr ""
 
 #: helpers/analyticsHelper.php:106 helpers/analyticsHelper.php:122
