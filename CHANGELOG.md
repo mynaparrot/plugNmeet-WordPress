@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.3.0](https://github.com/mynaparrot/plugNmeet-WordPress/compare/v2.2.9...v2.3.0) (2026-12-09)
+
+
+### Features
+
+* 1-on-1 AI agent ([fa526d1](https://github.com/mynaparrot/plugNmeet-WordPress/commit/fa526d10d335cc7246f1383a8d7ae783e40d07f0))
+
+
+### Bug Fixes
+
+* added separate `Agent workspace tools` section ([21ffbd1](https://github.com/mynaparrot/plugNmeet-WordPress/commit/21ffbd14c8a84c64a24c72f36257f8dc7c03352e))
+* **AI:** save and submit previous_session_context with details ([dab3553](https://github.com/mynaparrot/plugNmeet-WordPress/commit/dab35531c58783bf9f83878580476f656ab17ae6))
+
 ## [2.2.9](https://github.com/mynaparrot/plugNmeet-WordPress/compare/v2.2.8...v2.2.9) (2026-11-05)
 
 
