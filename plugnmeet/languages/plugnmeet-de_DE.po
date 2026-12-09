@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: plugnmeet-wordpress\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 19:14+0000\n"
-"PO-Revision-Date: 2026-12-06 09:10\n"
+"PO-Revision-Date: 2026-12-09 09:17\n"
 "Last-Translator: \n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -100,6 +100,16 @@ msgstr "Aktion"
 msgid "Activate waiting room"
 msgstr "Wartezimmer aktivieren"
 
+#: helpers/aiSummaryHelper.php:367
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:322
+msgid "Active activity at stop"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:708
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:373
+msgid "Activity"
+msgstr ""
+
 #: helpers/helper.php:284
 msgid "Add files"
 msgstr ""
@@ -127,6 +137,10 @@ msgstr ""
 
 #: helpers/helper.php:1333
 msgid "Agent instructions"
+msgstr ""
+
+#: helpers/helper.php:1509
+msgid "Agent workspace tools"
 msgstr ""
 
 #: admin/class-plugnmeet-admin.php:200
@@ -160,6 +174,11 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:657
 msgid "AI Avatar (BYOK)"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:673
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:297
+msgid "AI did"
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:38
@@ -253,10 +272,6 @@ msgstr "Lokale Aufzeichnung zulassen"
 #: helpers/helper.php:1144
 msgid "Allow meeting summarization"
 msgstr "Erlauben Sie Zusammenfassung von Sitzungen"
-
-#: helpers/helper.php:1421
-msgid "Allow notepad writing"
-msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:29
 msgid "Allow participants to raise their hand."
@@ -376,10 +391,6 @@ msgstr "Whiteboard zulassen"
 
 #: helpers/helper.php:1407
 msgid "Allow whiteboard vision"
-msgstr ""
-
-#: helpers/helper.php:1400
-msgid "Allow whiteboard writing"
 msgstr ""
 
 #: helpers/helper.php:1571
@@ -667,6 +678,11 @@ msgstr "Farben, Logo und Hintergrund."
 msgid "Comma separated tool names exposed from MCP server %d. Leave empty to expose all tools."
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:663
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:291
+msgid "Completed activities"
+msgstr ""
+
 #: helpers/aiSummaryHelper.php:404
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:313
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:64
@@ -923,6 +939,10 @@ msgstr "Aktivieren Sie Insights-Funktionen"
 msgid "Enable MCP servers"
 msgstr ""
 
+#: helpers/helper.php:1534
+msgid "Enable notepad tools"
+msgstr ""
+
 #: helpers/helper.php:917
 msgid "Enable self insert key"
 msgstr "Aktivieren Sie den Selbsteinfüge-Schlüssel"
@@ -934,6 +954,10 @@ msgstr "Simulcast aktivieren"
 #: helpers/plugnmeet-help-texts.php:57
 msgid "Enable the waiting room for this session."
 msgstr "Aktiviere den Warteraum für diese Sitzung."
+
+#: helpers/helper.php:1513
+msgid "Enable whiteboard tools"
+msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:48
 msgid "Enables a collaborative text editor where participants and moderators can take real-time notes together. This is perfect for brainstorming, co-writing, or building a shared summary."
@@ -1023,6 +1047,11 @@ msgstr ""
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:152
 #, php-format
 msgid "Evaluations: %1$d · Average pronunciation score: %2$d"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:368
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:325
+msgid "Exact stopping point"
 msgstr ""
 
 #: helpers/analyticsHelper.php:408
@@ -1332,32 +1361,37 @@ msgstr ""
 msgid "Languages"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:366
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:319
+msgid "Last completed activity"
+msgstr ""
+
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
 msgstr "Links bei"
 
-#: helpers/plugnmeet-help-texts.php:123
-msgid "Lets the AI agent create polls during the session."
+#: helpers/plugnmeet-help-texts.php:122
+msgid "Lets the agent draw, clear and read the whiteboard (including snapshots). Turn it off to remove the whole whiteboard toolset; the minimum-drawings rule is then ignored."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:121
-msgid "Lets the AI agent draw and write on the shared whiteboard."
+#: helpers/plugnmeet-help-texts.php:125
+msgid "Lets the agent write and read the shared notepad. Turn it off to remove the whole notepad toolset; the minimum-notepad-entries rule is then ignored."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:123
+msgid "Lets the AI agent create polls during the session."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:125
 msgid "Lets the AI agent post messages in the chat."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:122
-msgid "Lets the AI agent see the whiteboard so it can read and comment on what participants draw."
+#: helpers/plugnmeet-help-texts.php:123
+msgid "Lets the AI agent see the whiteboard so it can read and comment on what participants draw. Hidden when the whiteboard tools are off."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:104
 msgid "Lets the AI agent use the MCP tool servers that are enabled in the plugin settings. Disable this to keep the agent limited to the built-in workspace tools."
-msgstr ""
-
-#: helpers/plugnmeet-help-texts.php:124
-msgid "Lets the AI agent write in the shared notepad."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:153 helpers/plugnmeet-help-texts.php:189
@@ -1632,6 +1666,11 @@ msgstr ""
 msgid "Next"
 msgstr "Nächster"
 
+#: helpers/aiSummaryHelper.php:370
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:357
+msgid "Next concrete action"
+msgstr ""
+
 #: helpers/aiSummaryHelper.php:339
 msgid "Next session focus"
 msgstr ""
@@ -1716,6 +1755,11 @@ msgstr "Anzahl der Zimmer"
 msgid "Occurrences"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:707
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:372
+msgid "Objective"
+msgstr ""
+
 #: helpers/aiSummaryHelper.php:329
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:20
 msgid "Off-topic redirects"
@@ -1728,6 +1772,11 @@ msgstr ""
 #: helpers/plugnmeet-help-texts.php:24
 msgid "Only allow moderators to use their webcams."
 msgstr "Moderatoren dürfen nur ihre Webcams benutzen."
+
+#: helpers/aiSummaryHelper.php:369
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:330
+msgid "Open questions and loops"
+msgstr ""
 
 #: helpers/helper.php:1252
 msgid "Open session for each user"
@@ -1769,6 +1818,11 @@ msgstr ""
 msgid "Options"
 msgstr "Optionen"
 
+#: helpers/aiSummaryHelper.php:706
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:371
+msgid "Order"
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:120
 msgid "Ordered list of mandatory milestones or activities the AI agent must complete during the session, one per line (up to 16 milestones of 240 characters each)."
 msgstr ""
@@ -1776,6 +1830,11 @@ msgstr ""
 #: admin/partials/plugnmeet-admin-edit-room.php:60
 msgid "Other features"
 msgstr "Weitere Funktionen"
+
+#: helpers/aiSummaryHelper.php:675
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:299
+msgid "Outcome"
+msgstr ""
 
 #: helpers/aiSummaryHelper.php:330
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:53
@@ -2373,6 +2432,11 @@ msgstr ""
 msgid "Student"
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:674
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:298
+msgid "Student did"
+msgstr ""
+
 #: admin/class-plugnmeet-room-page.php:75
 msgid "Styling for the room page on your site."
 msgstr "Styling-Seite für den Raum auf deiner Website."
@@ -2383,6 +2447,12 @@ msgstr "Senden"
 
 #: helpers/plugnmeet-help-texts.php:105
 msgid "Subtopics the AI agent may discuss, one per line. Leave empty to allow any subtopic of the session topic."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:371 helpers/aiSummaryHelper.php:709
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:361
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:374
+msgid "Success criteria"
 msgstr ""
 
 #: admin/class-plugnmeet-admin.php:483
@@ -2403,6 +2473,11 @@ msgstr ""
 
 #: helpers/helper.php:1159
 msgid "Summary instructions"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:672
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:296
+msgid "Surface"
 msgstr ""
 
 #: helpers/analyticsHelper.php:388
@@ -2601,6 +2676,10 @@ msgstr "Der einzigartige API-Schlüssel, der von Ihrem PlugNmeet-Server bereitge
 msgid "The unique ID of this room and everything tied to it. The SDK uses this ID to create the room, and recordings, artifacts and other room data will always be linked to it. It is generated automatically and cannot be changed. The second field shows the WordPress shortcode you can paste into any post or page to embed this room."
 msgstr "Die eindeutige ID dieses Raumes und alles, was damit verbunden ist. Das SDK verwendet diese ID, um den Raum zu erstellen, und Aufnahmen, Artefakte und andere Raumdaten werden immer damit verknüpft. Sie werden automatisch generiert und können nicht geändert werden. Das zweite Feld zeigt den WordPress-Shortcode, den man in jeden Beitrag oder jede Seite einfügen kann, um diesen Raum einzubetten."
 
+#: helpers/helper.php:1510
+msgid "The whiteboard and notepad give the agent extra tools. Each enabled tool is sent to the model on every turn, so turning off the ones you do not need keeps sessions faster and cheaper."
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:99
 msgid "The WordPress users who may start the AI session in a controlled session. Use \"Select users\" to search by name, email or role. Up to 32 users can be selected."
 msgstr ""
@@ -2632,6 +2711,11 @@ msgstr "Dieser Raum ist derzeit nicht aktiv. Bitte kontaktieren Sie den Administ
 #: helpers/aiSummaryHelper.php:581
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:176
 msgid "Tip"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:671
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:295
+msgid "Title"
 msgstr ""
 
 #: admin/class-plugnmeet-admin.php:291 admin/class-plugnmeet-admin.php:393
@@ -2910,6 +2994,11 @@ msgstr "Was die Teilnehmer tun können, wenn sie beitreten."
 msgid "What this AI session is about, in 200 characters or less. The agent uses it to keep the conversation on topic and to remind participants what the session is for."
 msgstr ""
 
+#: helpers/aiSummaryHelper.php:365
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:282
+msgid "What was covered"
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:107
 msgid "When enabled, the AI agent only answers within the allowed subtopics and declines requests that fall outside them. When disabled, it can follow the participant but reminds them of the session topic."
 msgstr ""
@@ -2925,6 +3014,10 @@ msgstr "Wenn aktiviert, startet die Sitzung nicht und niemand kann beitreten, bi
 #: helpers/plugnmeet-help-texts.php:31
 msgid "When enabled, the system creates a new ID for each join so the same user can join from multiple devices, for example from a tablet to draw on the whiteboard while using a PC for the camera and microphone. When disabled, the system uses the WordPress user ID for logged-in users and auto-generates an ID based on the session ID for users who are not logged in. It is recommended to keep this off so duplicate joins are prevented."
 msgstr "Wenn aktiviert, erstellt das System für jeden Join eine neue ID, sodass derselbe Benutzer von mehreren Geräten aus beitreten kann, zum Beispiel von einem Tablet aus, um auf dem Whiteboard zu zeichnen, während ein PC für Kamera und Mikrofon genutzt wird. Wenn deaktiviert, verwendet das System die WordPress-Benutzer-ID für angemeldete Nutzer und generiert automatisch eine ID basierend auf der Session-ID für nicht angemeldete Nutzer. Es wird empfohlen, diese auszuschalten, damit doppelte Joins verhindert werden."
+
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:317
+msgid "Where the session stopped"
+msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:233
 msgid "Where the tools of MCP server %d are available: AI agent only, AI text chat only, or shared between both."
@@ -2949,10 +3042,6 @@ msgstr "Anzahl der Whiteboard-Dateien"
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:263
 msgid "Workspace activity"
-msgstr ""
-
-#: helpers/helper.php:1397
-msgid "Workspace tools"
 msgstr ""
 
 #: helpers/analyticsHelper.php:106 helpers/analyticsHelper.php:122
