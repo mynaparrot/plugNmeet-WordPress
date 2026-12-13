@@ -3,7 +3,7 @@ Contributors: bobteng
 Donate link: https://www.plugnmeet.org/
 Tags: video conference, ai agent, webinar, virtual classroom, live streaming
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 # x-release-please-start-version
 Stable tag: 2.2.9
 # x-release-please-end
