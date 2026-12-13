@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: plugnmeet-wordpress\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 19:14+0000\n"
-"PO-Revision-Date: 2026-12-09 09:17\n"
+"PO-Revision-Date: 2026-12-13 09:30\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
 "Language: es_ES\n"
@@ -3525,5 +3525,11 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifacts.php
 msgid "Please select a room to view artifacts."
+msgstr ""
+
+#. translators: %s: the raw error message returned by the plugNmeet server.
+#: helpers/helper.php
+#, php-format
+msgid "Server message: %s"
 msgstr ""
 
