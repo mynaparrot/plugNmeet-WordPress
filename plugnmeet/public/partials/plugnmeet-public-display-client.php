@@ -119,6 +119,12 @@ add_filter( 'script_loader_tag', 'pnm_script_loader_tag_filter', 10, 2 );
     <?php wp_print_inline_script_tag( $jsOptions ); ?>
 </head>
 <body>
+<?php if ( ! empty( $client_error ) ) : ?>
+    <div class="notice notice-error" role="alert"
+         style="max-width: 40em; margin: 3em auto; padding: 1em 1.5em; border-left: 4px solid #d63638; background: #fcf0f1; color: #1d2327; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;">
+        <?php echo esc_html( $client_error ); ?>
+    </div>
+<?php endif; ?>
 <div id="plugNmeet-app"></div>
 </body>
 </html>

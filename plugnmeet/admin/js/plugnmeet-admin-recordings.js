@@ -191,15 +191,8 @@ jQuery(document).ready(function ($) {
     }
 
     function showMessage(msg) {
-        const data =
-            '<tr>' +
-            '<td ' +
-            'colspan="6" ' +
-            'class="center">' +
-            msg +
-            '</td>' +
-            '</tr>';
-        $('#recordingListsBody').html(data);
+        const cell = $('<td>').attr('colspan', 6).addClass('center').text(msg);
+        $('#recordingListsBody').empty().append($('<tr>').append(cell));
     }
 
     function showPagination() {

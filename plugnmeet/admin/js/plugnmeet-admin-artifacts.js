@@ -99,15 +99,8 @@ jQuery(document).ready(function ($) {
     }
 
     function showMessage(msg) {
-        const data =
-            '<tr>' +
-            '<td ' +
-            'colspan="4" ' +
-            'class="center">' +
-            msg +
-            '</td>' +
-            '</tr>';
-        $('#artifactListsBody').html(data);
+        const cell = $('<td>').attr('colspan', 4).addClass('center').text(msg);
+        $('#artifactListsBody').empty().append($('<tr>').append(cell));
     }
 
     function showPagination() {

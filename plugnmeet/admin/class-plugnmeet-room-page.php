@@ -177,7 +177,7 @@ class Plugnmeet_RoomPage {
         $res     = $pnc->getArtifactInfo( $artifact_id );
 
         if ( ! $res->getStatus() ) {
-            echo '<div class="notice notice-error"><p>' . PlugnmeetHelper::get_response_message( $res ) . '</p></div>';
+            echo '<div class="notice notice-error"><p>' . esc_html( PlugnmeetHelper::get_response_message( $res ) ) . '</p></div>';
 
             return;
         }

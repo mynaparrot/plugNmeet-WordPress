@@ -195,7 +195,11 @@ class PlugNMeetPublicRecordings {
     }
 
     showMessage(msg) {
-        this.rootContainer.querySelector('#recordingListsBody').innerHTML = `<tr><td colspan="4">${msg}</td></tr>`;
+        const body = this.rootContainer.querySelector('#recordingListsBody');
+        body.innerHTML = '';
+        const cell = body.insertRow().insertCell();
+        cell.colSpan = 4;
+        cell.textContent = msg;
     }
 
     async sendRequest(formData) {

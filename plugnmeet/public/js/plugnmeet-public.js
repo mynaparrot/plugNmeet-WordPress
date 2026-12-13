@@ -13,7 +13,10 @@ class PlugNMeetPublicLogin {
         statusEl.style.display = 'block';
         statusEl.classList.remove('notice-info', 'notice-success', 'notice-danger');
         statusEl.classList.add(`notice-${type}`);
-        statusEl.innerHTML = `<p>${message}</p>`;
+        const paragraph = document.createElement('p');
+        paragraph.textContent = message;
+        statusEl.innerHTML = '';
+        statusEl.appendChild(paragraph);
     }
 
     async handleLogin(e) {

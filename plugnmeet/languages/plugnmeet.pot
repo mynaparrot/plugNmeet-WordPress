@@ -3890,3 +3890,9 @@ msgstr ""
 #: admin/partials/plugnmeet-admin-display-artifacts.php
 msgid "Please select a room to view artifacts."
 msgstr ""
+
+#. translators: %s: the raw error message returned by the plugNmeet server.
+#: helpers/helper.php
+#, php-format
+msgid "Server message: %s"
+msgstr ""

@@ -198,7 +198,7 @@ class Plugnmeet_Public {
 		$class         = new Plugnmeet_RoomPage();
 		$roomInfo      = $class->getRoomById( $id );
 		$room_metadata = json_decode( $roomInfo->room_metadata, true );
-		[ $jsFiles, $cssFiles, $assetsPath, $serverUrl ] = $this->getClientFiles();
+		[ $jsFiles, $cssFiles, $assetsPath, $serverUrl, $client_error ] = $this->getClientFiles();
 
 		$custom_design_params = isset( $room_metadata['custom_design'] ) ? $room_metadata['custom_design'] : [];
 		$jsOptions            = $this->getJsOptions( $custom_design_params, $assetsPath, $serverUrl );
@@ -210,22 +210,33 @@ class Plugnmeet_Public {
 
 	private function getClientFiles() {
 		$setting_params = $this->setting_params;
+		$client_error   = '';
 		// 1. Define the assets your app needs.
 		if ( ! isset( $setting_params->client_load ) || $setting_params->client_load === "remote" ) {
 			if ( ! class_exists( "plugNmeetConnect" ) ) {
 				require PLUGNMEET_ROOT_PATH . '/helpers/plugNmeetConnect.php';
 			}
-			$connect  = new plugNmeetConnect( $setting_params );
-			$files    = $connect->getClientFiles();
-			$jsFiles  = $files->getJSFiles() ?? [];
-			$cssFiles = $files->getCSSFiles() ?? [];
+			$connect = new plugNmeetConnect( $setting_params );
+			$files   = $connect->getClientFiles();
 
-			// Prefer the values returned by the API; fall back to the configured server URL.
-			$apiServerUrl = trim( (string) $files->getServerUrl() );
-			$serverUrl    = '' !== $apiServerUrl ? $apiServerUrl : rtrim( trim( (string) $setting_params->plugnmeet_server_url ), "/" );
+			if ( $files->getStatus() ) {
+				$jsFiles  = $files->getJSFiles() ?? [];
+				$cssFiles = $files->getCSSFiles() ?? [];
 
-			$apiAssetsPath = trim( (string) $files->getStaticAssetsPath() );
-			$assetsPath    = '' !== $apiAssetsPath ? $apiAssetsPath : rtrim( $serverUrl, "/" ) . "/assets";
+				// Prefer the values returned by the API; fall back to the configured server URL.
+				$apiServerUrl = trim( (string) $files->getServerUrl() );
+				$serverUrl    = '' !== $apiServerUrl ? $apiServerUrl : rtrim( trim( (string) $setting_params->plugnmeet_server_url ), "/" );
+
+				$apiAssetsPath = trim( (string) $files->getStaticAssetsPath() );
+				$assetsPath    = '' !== $apiAssetsPath ? $apiAssetsPath : rtrim( $serverUrl, "/" ) . "/assets";
+			} else {
+				// The server rejected the request: surface its reason instead of a blank client page.
+				$client_error = PlugnmeetHelper::get_response_message( $files );
+				$jsFiles      = [];
+				$cssFiles     = [];
+				$serverUrl    = rtrim( trim( (string) $setting_params->plugnmeet_server_url ), "/" );
+				$assetsPath   = '' !== $serverUrl ? rtrim( $serverUrl, "/" ) . "/assets" : '';
+			}
 		} else {
 			$clientPath = PLUGNMEET_ROOT_PATH . "/public/client/dist/assets";
 			$js_dir     = $clientPath . "/js";
@@ -240,7 +251,7 @@ class Plugnmeet_Public {
 			$serverUrl  = rtrim( trim( (string) $setting_params->plugnmeet_server_url ), "/" );
 		}
 
-		return [ $jsFiles, $cssFiles, $assetsPath, $serverUrl ];
+		return [ $jsFiles, $cssFiles, $assetsPath, $serverUrl, $client_error ];
 	}
 
 	private function getJsOptions( $custom_design_params, $assetsPath, $serverUrl ) {

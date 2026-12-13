@@ -152,8 +152,9 @@ class PlugnmeetHelper {
 
 
 	/**
-	 * Returns the localized message of a PlugNmeet API response.
-	 * Prefers the server msg_key when a translation exists.
+	 * Returns the localized message of a PlugNmeet API response: the translated
+	 * msg_key when known, followed by the labelled server msg; responses without a
+	 * known msg_key return the raw server msg alone.
 	 *
 	 * @param object $res
 	 * @return string
@@ -163,14 +164,21 @@ class PlugnmeetHelper {
 			return '';
 		}
 
-		if ( ! $res->getStatus() && method_exists( $res, 'getMsgKey' ) ) {
-			$translated = self::translate_msg_key( $res->getMsgKey() );
-			if ( $translated !== '' ) {
-				return $translated;
-			}
+		if ( $res->getStatus() ) {
+			return $res->getMsg();
 		}
 
-		return $res->getMsg();
+		$raw        = $res->getMsg();
+		$translated = method_exists( $res, 'getMsgKey' ) ? self::translate_msg_key( $res->getMsgKey() ) : '';
+
+		if ( $translated === '' ) {
+			return $raw;
+		}
+
+		/* translators: %s: the raw error message returned by the plugNmeet server. */
+		$server_message = sprintf( __( 'Server message: %s', 'plugnmeet' ), $raw );
+
+		return $translated . ' ' . $server_message;
 	}
 
 	/**
