@@ -1373,11 +1373,6 @@ class PlugnmeetHelper {
 			$data = $insights_features['ai_agent_features'];
 		}
 
-		// Rooms saved before the switch to minutes only stored seconds.
-		if ( ! isset( $data['max_session_minutes'] ) && ! empty( $data['max_session_seconds'] ) ) {
-			$data['max_session_minutes'] = max( 1, (int) round( ( (int) $data['max_session_seconds'] ) / 60 ) );
-		}
-
 		$max_minutes_limit = isset( $settings['ai_max_session_minutes_limit'] ) ? min( 120, max( 1, (int) $settings['ai_max_session_minutes_limit'] ) ) : 60;
 		$default_minutes   = isset( $settings['ai_default_max_session_minutes'] ) ? max( 1, min( $max_minutes_limit, (int) $settings['ai_default_max_session_minutes'] ) ) : min( 30, $max_minutes_limit );
 
@@ -1570,22 +1565,8 @@ class PlugnmeetHelper {
 				'row_class' => 'pnm-ai-agent-detail',
 				'label'     => __( 'Language & voice', 'plugnmeet' ),
 			),
-			'spoken_lang'                => array(
-				'label'       => __( 'Spoken language', 'plugnmeet' ),
-				'default'     => '',
-				'placeholder' => 'en-US',
-				'type'        => 'text',
-				'row_class'   => 'pnm-ai-agent-detail',
-			),
-			'target_lang'                => array(
-				'label'       => __( 'Reply language', 'plugnmeet' ),
-				'default'     => '',
-				'placeholder' => 'es-ES',
-				'type'        => 'text',
-				'row_class'   => 'pnm-ai-agent-detail',
-			),
-			'instruction_lang'           => array(
-				'label'       => __( 'Instructions language', 'plugnmeet' ),
+			'agent_lang'                 => array(
+				'label'       => __( 'Agent language', 'plugnmeet' ),
 				'default'     => '',
 				'placeholder' => 'en-US',
 				'type'        => 'text',
@@ -1863,14 +1844,7 @@ class PlugnmeetHelper {
 		// One duration in minutes drives the session, the AI audio budget and the avatar budget.
 		$minutes_limit   = min( 120, max( 1, (int) ( $settings['ai_max_session_minutes_limit'] ?? 60 ) ) );
 		$default_minutes = max( 1, min( $minutes_limit, (int) ( $settings['ai_default_max_session_minutes'] ?? 30 ) ) );
-		if ( isset( $ai['max_session_minutes'] ) ) {
-			$session_minutes = (int) $ai['max_session_minutes'];
-		} elseif ( isset( $ai['max_session_seconds'] ) ) {
-			$session_minutes = (int) round( ( (int) $ai['max_session_seconds'] ) / 60 );
-		} else {
-			$session_minutes = $default_minutes;
-		}
-		$session_minutes = max( 1, min( $minutes_limit, $session_minutes ) );
+		$session_minutes = max( 1, min( $minutes_limit, (int) ( $ai['max_session_minutes'] ?? $default_minutes ) ) );
 		unset( $ai['max_session_minutes'] );
 		$ai['max_session_seconds'] = $session_minutes * 60;
 		$ai['max_audio_minutes']   = $session_minutes;

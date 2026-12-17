@@ -688,8 +688,6 @@ class Plugnmeet_Admin {
                 1,
                 $max_minutes_limit
         );
-        unset( $ai_agent['max_session_seconds'], $ai_agent['max_audio_minutes'] );
-
         $ai_agent['topic_anchor_interval_turns'] = (int) $this->clamp_number( $ai_agent['topic_anchor_interval_turns'] ?? 5, 3, 12 );
         $ai_agent['speaking_rate']               = round( $this->clamp_number( $ai_agent['speaking_rate'] ?? 1.0, 0.5, 2.0 ), 1 );
 
