@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.3.0](https://github.com/mynaparrot/plugNmeet-WordPress/compare/v2.2.9...v2.3.0) (2026-12-17)
+
+
+### Features
+
+* 1-on-1 AI agent ([fa526d1](https://github.com/mynaparrot/plugNmeet-WordPress/commit/fa526d10d335cc7246f1383a8d7ae783e40d07f0))
+
+
+### Bug Fixes
+
+* added separate `Agent workspace tools` section ([21ffbd1](https://github.com/mynaparrot/plugNmeet-WordPress/commit/21ffbd14c8a84c64a24c72f36257f8dc7c03352e))
+* **AI:** save and submit previous_session_context with details ([dab3553](https://github.com/mynaparrot/plugNmeet-WordPress/commit/dab35531c58783bf9f83878580476f656ab17ae6))
+* display server error message as well ([a4fd8fd](https://github.com/mynaparrot/plugNmeet-WordPress/commit/a4fd8fd07031d281e9d7c62789f515c62f87ff63))
+* new Crowdin updates ([#93](https://github.com/mynaparrot/plugNmeet-WordPress/issues/93)) ([96d4f02](https://github.com/mynaparrot/plugNmeet-WordPress/commit/96d4f02718ae7956e9ed7e56414a24c1a0d01edc))
+* removed confusing string ([e404ca4](https://github.com/mynaparrot/plugNmeet-WordPress/commit/e404ca42db57c327dfa86262fdbd2105fdf3dbc4))
+* removed unnecessary fields ([ee091eb](https://github.com/mynaparrot/plugNmeet-WordPress/commit/ee091ebd9b7b6e4d89fbb55df16b29efcaa02df1))
+
 ## [2.2.9](https://github.com/mynaparrot/plugNmeet-WordPress/compare/v2.2.8...v2.2.9) (2026-11-05)
 
 
