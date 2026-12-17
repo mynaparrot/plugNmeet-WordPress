@@ -116,7 +116,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-rooms.php:23
 msgid "Add New"
-msgstr "Nieuwe toevoegen"
+msgstr "Nieuwe ruimte toevoegen"
 
 #: helpers/helper.php:388
 msgid "Admin only webcams"
@@ -235,11 +235,11 @@ msgstr "Opnemen in de cloud toestaan"
 
 #: helpers/helper.php:848
 msgid "Allow create ingress"
-msgstr "Binnenkomen voor maken toestaan"
+msgstr "Ingress aanmaken toestaan"
 
 #: admin/partials/form-parts/permission.php:88
 msgid "Allow Delete <br/>Recordings"
-msgstr "Verwijderen toestaan <br/>Opnamen"
+msgstr "Opnamen verwijderen <br/>toestaan"
 
 #: helpers/helper.php:821
 msgid "Allow Display External Link"
@@ -247,7 +247,7 @@ msgstr "Externe link weergeven toestaan"
 
 #: admin/partials/form-parts/permission.php:87
 msgid "Allow Download <br/>Recordings"
-msgstr "Downloaden toestaan <br/>Opnamen"
+msgstr "Opnamen downloaden <br/>toestaan"
 
 #: helpers/helper.php:592
 msgid "Allow External Broadcasting Features"
@@ -271,7 +271,7 @@ msgstr "Lokale opname toestaan"
 
 #: helpers/helper.php:1144
 msgid "Allow meeting summarization"
-msgstr "Samenvatting van vergaderingen mogelijk"
+msgstr "Samenvattingen van vergaderingen toestaan"
 
 #: helpers/plugnmeet-help-texts.php:29
 msgid "Allow participants to raise their hand."
@@ -299,7 +299,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:86
 msgid "Allow Play <br/>Recordings"
-msgstr "Spelen toestaan <br/>Opnamen"
+msgstr "Opnamen afspelen <br/>toestaan"
 
 #: helpers/helper.php:875 helpers/helper.php:1414
 msgid "Allow polls"
@@ -367,7 +367,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:85
 msgid "Allow View <br/>Recordings"
-msgstr "Weergave toestaan <br/>Opnamen"
+msgstr "Opnamen bekijken <br/>toestaan"
 
 #: helpers/helper.php:418
 msgid "Allow view other users list"
@@ -440,11 +440,11 @@ msgstr "Elke tekst die hier wordt ingevoerd, verschijnt als het eerste bericht i
 #: public/class-plugnmeet-public.php:434 admin/class-plugnmeet-admin.php:126
 #: admin/class-plugnmeet-admin.php:198
 msgid "Are you sure to delete?"
-msgstr "Weet je zeker dat je gaat verwijderen?"
+msgstr "Weet u zeker dat u wilt verwijderen?"
 
 #: admin/class-plugnmeet-admin.php:151
 msgid "Are you sure you want to delete this artifact?"
-msgstr "Weet je zeker dat je dit artefact wilt verwijderen?"
+msgstr "Weet u zeker dat u dit artefact wilt verwijderen?"
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:73
 msgid "Are you sure you want to merge the following recordings in this order?"
@@ -565,7 +565,7 @@ msgstr "Achtergrondafbeelding"
 
 #: helpers/plugnmeet-help-texts.php:157 helpers/plugnmeet-help-texts.php:193
 msgid "Background wallpaper. For best results, use a 1920x1080 image."
-msgstr "Achtergrondachtergrond. Voor het beste resultaat gebruik je een afbeelding van 1920x1080."
+msgstr "Achtergrondafbeelding. Gebruik voor het beste resultaat een afbeelding van 1920 × 1080 pixels."
 
 #: helpers/plugnmeet-help-texts.php:212
 msgid "Base endpoint of the avatar provider. Leave empty to use the provider default."
@@ -603,7 +603,7 @@ msgstr "Brandingtekst wordt weergegeven in de voettekst van de client. HTML word
 
 #: helpers/analyticsHelper.php:371
 msgid "Breakout Room Count"
-msgstr "Aantal breakoutkamers"
+msgstr "Aantal subruimten"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:224
 msgid "Breakout rooms"
@@ -656,7 +656,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:314
 msgid "Client load"
-msgstr "Belasting van klanten"
+msgstr "Leveringswijze van de client"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:446
 msgid "Close"
@@ -668,7 +668,7 @@ msgstr "Samenwerkende teksteditor."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:116
 msgid "Collapse all"
-msgstr "Stort alles in"
+msgstr "Alles inklappen"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:403
 msgid "Colors, logo and background."
@@ -913,7 +913,7 @@ msgstr ""
 
 #: helpers/helper.php:989
 msgid "Enable dial in on create"
-msgstr "Inbellen bij Create inschakelen inschakelen"
+msgstr "Telefonisch inbellen inschakelen bij het aanmaken van de ruimte"
 
 #: admin/class-plugnmeet-settings-page.php:345
 msgid "Enable Dynacast"
@@ -945,7 +945,7 @@ msgstr ""
 
 #: helpers/helper.php:917
 msgid "Enable self insert key"
-msgstr "Schakel zelf-invoegsleutel in"
+msgstr "Deelnemers toestaan de encryptiesleutel zelf in te voeren"
 
 #: admin/class-plugnmeet-settings-page.php:354
 msgid "Enable Simulcast"
@@ -1027,7 +1027,7 @@ msgstr "Voer het kamerwachtwoord in"
 
 #: public/partials/parts/login-form.php:36
 msgid "Enter your name"
-msgstr "Voer je naam in"
+msgstr "Voer uw naam in"
 
 #: admin/class-plugnmeet-room-page.php:214
 #: admin/class-plugnmeet-room-page.php:228
@@ -1241,7 +1241,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:370
 msgid "Ingress Created Count"
-msgstr "Ingang Aangemaakt Graaf"
+msgstr "Aantal aangemaakte Ingresses"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:345
 msgid "Insights & AI meeting tools"
@@ -1296,23 +1296,23 @@ msgstr "Jibon L. Costa <jibon@mynaparrot.com>"
 #: admin/class-plugnmeet-rooms-list-table.php:107
 #: public/partials/parts/login-form.php:55
 msgid "Join"
-msgstr "Verbinden"
+msgstr "Deelnemen"
 
 #: admin/partials/form-parts/permission.php:83
 msgid "Join as <br/>Attendee"
-msgstr "Meld je aan als <br/>Genodigde"
+msgstr "Deelnemen als <br/>deelnemer"
 
 #: admin/partials/form-parts/permission.php:82
 msgid "Join as <br/>Moderator"
-msgstr "Meld je aan als <br/>Moderator"
+msgstr "Deelnemen als <br/>moderator"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:310
 msgid "Join the audio by phone call."
-msgstr "Doe mee aan de audio via een telefoongesprek."
+msgstr "Telefonisch deelnemen aan de audiosessie."
 
 #: helpers/analyticsHelper.php:383
 msgid "Joined At"
-msgstr "Lid van At"
+msgstr "Deelgenomen op"
 
 #: helpers/aiSummaryHelper.php:336
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
@@ -1368,7 +1368,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
-msgstr "Links bij"
+msgstr "Vertrokken op"
 
 #: helpers/plugnmeet-help-texts.php:122
 msgid "Lets the agent draw, clear and read the whiteboard (including snapshots). Turn it off to remove the whole whiteboard toolset; the minimum-drawings rule is then ignored."
@@ -1421,7 +1421,7 @@ msgstr "Chatbestandsdeling vergrendelen"
 
 #: helpers/helper.php:2178
 msgid "Lock chat send message"
-msgstr "Chat vergrendelen, bericht verzenden"
+msgstr "Berichten in de chat vergrendelen"
 
 #: helpers/plugnmeet-help-texts.php:137
 msgid "Lock file sharing in chat for participants. They cannot share files in the chat until a moderator unlocks it."
@@ -1445,7 +1445,7 @@ msgstr "Sluit de privéchat voor deelnemers af. Ze kunnen geen privéberichten n
 
 #: helpers/helper.php:2223
 msgid "Lock reactions"
-msgstr "Lockreacties"
+msgstr "Reacties vergrendelen"
 
 #: helpers/plugnmeet-help-texts.php:139
 msgid "Lock reactions for participants. They cannot send reactions until a moderator unlocks it."
@@ -1586,11 +1586,11 @@ msgstr "Opnames samenvoegen"
 
 #: helpers/analyticsHelper.php:387
 msgid "Mic Enabled Duration"
-msgstr "Microfoon-actieve duur"
+msgstr "Duur dat de microfoon ingeschakeld was"
 
 #: helpers/analyticsHelper.php:386
 msgid "Mic Muted Count"
-msgstr "Microfoon Gedempte Telling"
+msgstr "Aantal keer dat de microfoon is gedempt"
 
 #: helpers/analyticsHelper.php:385
 msgid "Mic Status Changes"
@@ -1709,7 +1709,7 @@ msgstr "Nee"
 
 #: admin/class-plugnmeet-admin.php:753
 msgid "No id was sent"
-msgstr "Er is geen identiteitsbewijs verzonden"
+msgstr "Er is geen ID meegestuurd."
 
 #: public/class-plugnmeet-public.php:433
 msgid "No recordings found"
@@ -1717,11 +1717,11 @@ msgstr "Geen opnames gevonden"
 
 #: public/class-plugnmeet-public.php:365
 msgid "no room found"
-msgstr "Geen kamer gevonden"
+msgstr "Geen ruimte gevonden."
 
 #: admin/class-plugnmeet-rooms-list-table.php:64
 msgid "No rooms found."
-msgstr "Geen kamers gevonden."
+msgstr "Geen ruimtes gevonden."
 
 #: admin/class-plugnmeet-admin.php:204
 msgid "No users found."
@@ -1887,7 +1887,7 @@ msgstr ""
 
 #: public/class-plugnmeet-public.php:435
 msgid "Play"
-msgstr "Spelen"
+msgstr "Afspelen"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:242
 msgid "Play external videos in sync for everyone."
@@ -2073,7 +2073,7 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:631
 msgid "Redirecting you to the meeting..."
-msgstr "Je doorverwijs naar de vergadering..."
+msgstr "U wordt doorgestuurd naar de vergadering..."
 
 #: public/class-plugnmeet-public.php:97
 msgid "Redirecting..."
@@ -2128,7 +2128,7 @@ msgstr "Kameranalyse"
 
 #: helpers/analyticsHelper.php:359
 msgid "Room Creation Time"
-msgstr "Tijd voor het maken van kamers"
+msgstr "Aanmaaktijd van de ruimte"
 
 #: admin/class-plugnmeet-admin.php:773
 msgid "Room deleted successfully"
@@ -2148,7 +2148,7 @@ msgstr "Kamerduur"
 
 #: helpers/analyticsHelper.php:360
 msgid "Room Ended Time"
-msgstr "Tijd voor het einde van de kamer"
+msgstr "Eindtijd van de ruimte"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:57
 #: admin/partials/plugnmeet-admin-edit-room.php:96
@@ -2203,7 +2203,7 @@ msgstr "Kamertitel"
 
 #: admin/partials/form-parts/basic.php:41
 msgid "Room title"
-msgstr "Titel van de kamer"
+msgstr "Titel van de ruimte"
 
 #: admin/class-plugnmeet-admin.php:241
 #: admin/class-plugnmeet-rooms-list-table.php:24
@@ -2482,7 +2482,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:388
 msgid "Talked Count"
-msgstr "Praatte Graaf"
+msgstr "Aantal spreekbeurten"
 
 #: helpers/analyticsHelper.php:389
 msgid "Talked Duration"
@@ -3082,7 +3082,7 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:647 helpers/ajaxHelper.php:682
 msgid "You do not have permission to join this room."
-msgstr "Je hebt geen toestemming om deze kamer te betreden."
+msgstr "U hebt geen toestemming om aan deze ruimte deel te nemen."
 
 #: helpers/ajaxHelper.php:214 helpers/ajaxHelper.php:252
 #: helpers/ajaxHelper.php:290 helpers/ajaxHelper.php:324
@@ -3096,7 +3096,7 @@ msgstr "U heeft geen toestemming om deze pagina te bekijken."
 
 #: helpers/ajaxHelper.php:434
 msgid "You must select at least two recordings to merge."
-msgstr "Je moet minstens twee opnames selecteren om te samenvoegen."
+msgstr "U moet ten minste twee opnamen selecteren om samen te voegen."
 
 #: helpers/ajaxHelper.php:540
 msgid "Your account is not on the allowed participant list for this AI session."
@@ -3109,7 +3109,7 @@ msgstr ""
 #: helpers/ajaxHelper.php:424 helpers/ajaxHelper.php:471
 #: helpers/ajaxHelper.php:755
 msgid "Your session has expired. Please refresh the page and try again."
-msgstr "Je sessie is verlopen. Ververs alstublieft de pagina en probeer het opnieuw."
+msgstr "Uw sessie is verlopen. Vernieuw de pagina en probeer het opnieuw."
 
 #: admin/class-plugnmeet-admin.php:597
 msgid "Your uploads folder is not reachable at a public https:// URL on port 443, so uploaded knowledge files cannot be downloaded by the plugNmeet server. Use public https knowledge URLs instead."

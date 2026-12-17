@@ -116,7 +116,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-rooms.php:23
 msgid "Add New"
-msgstr "הוסף חדש"
+msgstr "הוספת חדר חדש"
 
 #: helpers/helper.php:388
 msgid "Admin only webcams"
@@ -235,11 +235,11 @@ msgstr "אפשר הקלטה בענן"
 
 #: helpers/helper.php:848
 msgid "Allow create ingress"
-msgstr "אפשר ליצור חדירה"
+msgstr "לאפשר יצירת Ingress"
 
 #: admin/partials/form-parts/permission.php:88
 msgid "Allow Delete <br/>Recordings"
-msgstr "אפשר מחיקה <br/>הקלטות"
+msgstr "לאפשר מחיקת <br/>הקלטות"
 
 #: helpers/helper.php:821
 msgid "Allow Display External Link"
@@ -247,7 +247,7 @@ msgstr "אפשר הצגת קישור חיצוני"
 
 #: admin/partials/form-parts/permission.php:87
 msgid "Allow Download <br/>Recordings"
-msgstr "אפשר הורדה <br/>הקלטות"
+msgstr "לאפשר הורדת <br/>הקלטות"
 
 #: helpers/helper.php:592
 msgid "Allow External Broadcasting Features"
@@ -299,7 +299,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:86
 msgid "Allow Play <br/>Recordings"
-msgstr "אפשר משחק <br/>הקלטות"
+msgstr "לאפשר הפעלת <br/>הקלטות"
 
 #: helpers/helper.php:875 helpers/helper.php:1414
 msgid "Allow polls"
@@ -347,7 +347,7 @@ msgstr "אפשר תמלול"
 
 #: helpers/helper.php:1062
 msgid "Allow translation feature"
-msgstr "אפשרות תרגום"
+msgstr "לאפשר שימוש בתכונת התרגום"
 
 #: helpers/plugnmeet-help-texts.php:170
 msgid "Allow users with this role to delete this room's recordings. Not applicable for guests."
@@ -367,7 +367,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:85
 msgid "Allow View <br/>Recordings"
-msgstr "אפשר תצוגה <br/>הקלטות"
+msgstr "לאפשר צפייה ב־<br/>הקלטות"
 
 #: helpers/helper.php:418
 msgid "Allow view other users list"
@@ -440,11 +440,11 @@ msgstr "כל טקסט שייכנס כאן יופיע כהודעה הראשונה
 #: public/class-plugnmeet-public.php:434 admin/class-plugnmeet-admin.php:126
 #: admin/class-plugnmeet-admin.php:198
 msgid "Are you sure to delete?"
-msgstr "האם אתה בטוח למחוק?"
+msgstr "האם ברצונך למחוק?"
 
 #: admin/class-plugnmeet-admin.php:151
 msgid "Are you sure you want to delete this artifact?"
-msgstr "אתה בטוח שאתה רוצה למחוק את החפץ הזה?"
+msgstr "האם ברצונך למחוק את התוצר הזה?"
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:73
 msgid "Are you sure you want to merge the following recordings in this order?"
@@ -452,17 +452,17 @@ msgstr "האם אתה בטוח שברצונך למזג את ההקלטות הב�
 
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:20
 msgid "Artifact Details"
-msgstr "פרטי החפץ"
+msgstr "פרטי התוצר"
 
 #: admin/class-plugnmeet-room-page.php:199
 #: admin/partials/plugnmeet-admin-display-artifacts.php:37
 msgid "Artifact ID"
-msgstr "מזהה ארטיפקט"
+msgstr "מזהה התוצר"
 
 #: admin/class-plugnmeet-admin.php:261
 #: admin/class-plugnmeet-rooms-list-table.php:109
 msgid "Artifacts"
-msgstr "חפצים"
+msgstr "תוצרים"
 
 #: admin/class-plugnmeet-admin.php:444
 msgid "attendee & moderator password can't be same"
@@ -539,7 +539,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:24
 msgid "Back to Artifacts"
-msgstr "חזרה ל-Artifacts"
+msgstr "חזרה לתוצרים"
 
 #: admin/class-plugnmeet-settings-page.php:525
 #: admin/partials/form-parts/design.php:47
@@ -603,7 +603,7 @@ msgstr "טקסט המיתוג מוצג בפוטר של הלקוח. HTML נתמך
 
 #: helpers/analyticsHelper.php:371
 msgid "Breakout Room Count"
-msgstr "ספירת חדרי בריצה"
+msgstr "מספר חדרי המשנה"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:224
 msgid "Breakout rooms"
@@ -656,7 +656,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:314
 msgid "Client load"
-msgstr "עומס לקוח"
+msgstr "אופן טעינת ממשק הפגישה"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:446
 msgid "Close"
@@ -668,7 +668,7 @@ msgstr "עורך טקסט שיתופי."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:116
 msgid "Collapse all"
-msgstr "קריסת הכל"
+msgstr "כיווץ הכול"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:403
 msgid "Colors, logo and background."
@@ -808,7 +808,7 @@ msgstr "הגדרות נעילה המוגדרות כברירת מחדל"
 
 #: admin/class-plugnmeet-room-page.php:74
 msgid "Default technical configurations applied to every new session."
-msgstr "הגדרות טכניות ברירת מחדל החלו על כל סשן חדש."
+msgstr "הגדרות טכניות ברירת מחדל לכל סשן חדש."
 
 #: helpers/plugnmeet-help-texts.php:25
 msgid "Defines how long the room can stay open, in minutes, before it closes automatically. Enter 0 for no time limit. This value cannot be changed after the session has started — the new duration will apply from the next session, or you can end the current session to apply it immediately."
@@ -913,7 +913,7 @@ msgstr ""
 
 #: helpers/helper.php:989
 msgid "Enable dial in on create"
-msgstr "הפעל חיוג תוך כדי יצירת"
+msgstr "הפעלת גישה טלפונית בעת יצירת החדר"
 
 #: admin/class-plugnmeet-settings-page.php:345
 msgid "Enable Dynacast"
@@ -945,7 +945,7 @@ msgstr ""
 
 #: helpers/helper.php:917
 msgid "Enable self insert key"
-msgstr "הפעלת מפתח ההכנסה העצמית"
+msgstr "לאפשר למשתתפים להזין בעצמם את מפתח ההצפנה"
 
 #: admin/class-plugnmeet-settings-page.php:354
 msgid "Enable Simulcast"
@@ -1027,7 +1027,7 @@ msgstr "הזן סיסמת חדר"
 
 #: public/partials/parts/login-form.php:36
 msgid "Enter your name"
-msgstr "הזן את שמך"
+msgstr "נא להזין את השם"
 
 #: admin/class-plugnmeet-room-page.php:214
 #: admin/class-plugnmeet-room-page.php:228
@@ -1241,7 +1241,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:370
 msgid "Ingress Created Count"
-msgstr "אינגרס נוצר רוזן"
+msgstr "מספר מופעי Ingress שנוצרו"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:345
 msgid "Insights & AI meeting tools"
@@ -1287,7 +1287,7 @@ msgstr "ממשק Invisible Count"
 
 #: helpers/analyticsHelper.php:381
 msgid "Is Admin"
-msgstr "האם הוא מנהל"
+msgstr "מנהל מערכת"
 
 #. Author of the plugin
 msgid "Jibon L. Costa <jibon@mynaparrot.com>"
@@ -1296,7 +1296,7 @@ msgstr "ג'יבון ל. קוסטה <jibon@mynaparrot.com>"
 #: admin/class-plugnmeet-rooms-list-table.php:107
 #: public/partials/parts/login-form.php:55
 msgid "Join"
-msgstr "הצטרף"
+msgstr "הצטרפות"
 
 #: admin/partials/form-parts/permission.php:83
 msgid "Join as <br/>Attendee"
@@ -1308,11 +1308,11 @@ msgstr "הצטרף כ <br/>מנחה"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:310
 msgid "Join the audio by phone call."
-msgstr "הצטרפו לאודיו בשיחת טלפון."
+msgstr "השתתפות בשיחת שמע באמצעות הטלפון."
 
 #: helpers/analyticsHelper.php:383
 msgid "Joined At"
-msgstr "הצטרף ב"
+msgstr "מועד ההצטרפות"
 
 #: helpers/aiSummaryHelper.php:336
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
@@ -1368,7 +1368,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
-msgstr "שמאלה ב"
+msgstr "מועד העזיבה"
 
 #: helpers/plugnmeet-help-texts.php:122
 msgid "Lets the agent draw, clear and read the whiteboard (including snapshots). Turn it off to remove the whole whiteboard toolset; the minimum-drawings rule is then ignored."
@@ -1421,7 +1421,7 @@ msgstr "נעילת שיתוף קובץ צ'אט"
 
 #: helpers/helper.php:2178
 msgid "Lock chat send message"
-msgstr "נעילת צ'אט שליחת הודעה"
+msgstr "נעילת שליחת הודעות בצ׳אט"
 
 #: helpers/plugnmeet-help-texts.php:137
 msgid "Lock file sharing in chat for participants. They cannot share files in the chat until a moderator unlocks it."
@@ -1445,7 +1445,7 @@ msgstr "נעל את הצ'אט הפרטי למשתתפים. הם לא יכולי�
 
 #: helpers/helper.php:2223
 msgid "Lock reactions"
-msgstr "תגובות לנעילה"
+msgstr "נעילת תגובות"
 
 #: helpers/plugnmeet-help-texts.php:139
 msgid "Lock reactions for participants. They cannot send reactions until a moderator unlocks it."
@@ -1453,7 +1453,7 @@ msgstr "נעל תגובות למשתתפים. הם לא יכולים לשלוח 
 
 #: helpers/helper.php:2118
 msgid "Lock screen sharing"
-msgstr "שיתוף מסך נעילה"
+msgstr "נעילת שיתוף מסך"
 
 #: helpers/plugnmeet-help-texts.php:132
 msgid "Lock screen sharing for participants. They cannot share their screen until a moderator unlocks it."
@@ -1501,7 +1501,7 @@ msgstr "צבע הדגש הראשי משמש לכפתורים, מצבים פעי�
 
 #: admin/class-plugnmeet-admin.php:260
 msgid "Manage artifacts"
-msgstr "ניהול ארטיפקטים"
+msgstr "ניהול תוצרים"
 
 #: admin/class-plugnmeet-admin.php:250
 msgid "Manage recordings"
@@ -1586,11 +1586,11 @@ msgstr "מיזוג הקלטות"
 
 #: helpers/analyticsHelper.php:387
 msgid "Mic Enabled Duration"
-msgstr "משך ההפעלה באמצעות מיקרופון"
+msgstr "משך הזמן שבו המיקרופון היה פעיל"
 
 #: helpers/analyticsHelper.php:386
 msgid "Mic Muted Count"
-msgstr "מיקרופון מושתק"
+msgstr "מספר הפעמים שהמיקרופון הושתק"
 
 #: helpers/analyticsHelper.php:385
 msgid "Mic Status Changes"
@@ -1709,7 +1709,7 @@ msgstr "לא"
 
 #: admin/class-plugnmeet-admin.php:753
 msgid "No id was sent"
-msgstr "לא נשלחה תעודה מזהה"
+msgstr "לא נשלח מזהה"
 
 #: public/class-plugnmeet-public.php:433
 msgid "No recordings found"
@@ -1717,7 +1717,7 @@ msgstr "לא נמצאו הקלטות"
 
 #: public/class-plugnmeet-public.php:365
 msgid "no room found"
-msgstr "לא נמצא חדר"
+msgstr "החדר לא נמצא"
 
 #: admin/class-plugnmeet-rooms-list-table.php:64
 msgid "No rooms found."
@@ -1887,7 +1887,7 @@ msgstr ""
 
 #: public/class-plugnmeet-public.php:435
 msgid "Play"
-msgstr "משחק"
+msgstr "הפעלה"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:242
 msgid "Play external videos in sync for everyone."
@@ -1932,7 +1932,7 @@ msgstr "סקרים"
 
 #: helpers/analyticsHelper.php:410
 msgid "Poor"
-msgstr "גרוע"
+msgstr "ירודה"
 
 #: public/partials/parts/recordings.php:39
 msgid "Pre"
@@ -2482,7 +2482,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:388
 msgid "Talked Count"
-msgstr "הרוזן המדובר"
+msgstr "מספר הפעמים שבהן המשתמש דיבר"
 
 #: helpers/analyticsHelper.php:389
 msgid "Talked Duration"
@@ -2752,7 +2752,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-admin.php:152
 msgid "Total artifacts"
-msgstr "סך כל הממצאים"
+msgstr "סך התוצרים"
 
 #: helpers/aiSummaryHelper.php:343
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:29
@@ -2866,7 +2866,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:115
 msgid "User Analytics"
-msgstr "אנליטיקת משתמשים"
+msgstr "ניתוח נתוני משתמשים"
 
 #: helpers/analyticsHelper.php:378 helpers/analyticsHelper.php:379
 #: helpers/analyticsHelper.php:380 helpers/aiSummaryHelper.php:321

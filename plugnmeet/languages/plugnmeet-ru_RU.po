@@ -94,7 +94,7 @@ msgstr ""
 
 #: public/partials/parts/recordings.php:28
 msgid "Action"
-msgstr "Бой"
+msgstr "Действие"
 
 #: helpers/helper.php:757
 msgid "Activate waiting room"
@@ -116,7 +116,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-rooms.php:23
 msgid "Add New"
-msgstr "Добавить новый"
+msgstr "Добавить комнату"
 
 #: helpers/helper.php:388
 msgid "Admin only webcams"
@@ -235,11 +235,11 @@ msgstr "Разрешение записи в облако"
 
 #: helpers/helper.php:848
 msgid "Allow create ingress"
-msgstr "Разрешить создание входящего трафика"
+msgstr "Разрешить создание Ingress"
 
 #: admin/partials/form-parts/permission.php:88
 msgid "Allow Delete <br/>Recordings"
-msgstr "Разрешить удаление <br/>Записи"
+msgstr "Разрешить удаление <br/>записей"
 
 #: helpers/helper.php:821
 msgid "Allow Display External Link"
@@ -247,7 +247,7 @@ msgstr "Разрешить отображение внешней ссылки"
 
 #: admin/partials/form-parts/permission.php:87
 msgid "Allow Download <br/>Recordings"
-msgstr "Разрешить загрузку <br/>Записи"
+msgstr "Разрешить скачивание <br/>записей"
 
 #: helpers/helper.php:592
 msgid "Allow External Broadcasting Features"
@@ -271,7 +271,7 @@ msgstr "Разрешить локальную запись"
 
 #: helpers/helper.php:1144
 msgid "Allow meeting summarization"
-msgstr "Разрешить резюме заседаний"
+msgstr "Разрешить создание сводок встреч"
 
 #: helpers/plugnmeet-help-texts.php:29
 msgid "Allow participants to raise their hand."
@@ -299,7 +299,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:86
 msgid "Allow Play <br/>Recordings"
-msgstr "Разрешить воспроизведение <br/>Записи"
+msgstr "Разрешить воспроизведение <br/>записей"
 
 #: helpers/helper.php:875 helpers/helper.php:1414
 msgid "Allow polls"
@@ -347,7 +347,7 @@ msgstr "Разрешить транскрипцию"
 
 #: helpers/helper.php:1062
 msgid "Allow translation feature"
-msgstr "Функция разрешения перевода"
+msgstr "Разрешить перевод"
 
 #: helpers/plugnmeet-help-texts.php:170
 msgid "Allow users with this role to delete this room's recordings. Not applicable for guests."
@@ -367,7 +367,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:85
 msgid "Allow View <br/>Recordings"
-msgstr "Разрешить просмотр <br/>Записи"
+msgstr "Разрешить просмотр <br/>записей"
 
 #: helpers/helper.php:418
 msgid "Allow view other users list"
@@ -440,11 +440,11 @@ msgstr "Любой введённый здесь текст будет отоб�
 #: public/class-plugnmeet-public.php:434 admin/class-plugnmeet-admin.php:126
 #: admin/class-plugnmeet-admin.php:198
 msgid "Are you sure to delete?"
-msgstr "Вы уверены, что удалите?"
+msgstr "Вы уверены, что хотите удалить?"
 
 #: admin/class-plugnmeet-admin.php:151
 msgid "Are you sure you want to delete this artifact?"
-msgstr "Ты уверен, что хочешь удалить этот артефакт?"
+msgstr "Вы уверены, что хотите удалить этот артефакт?"
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:73
 msgid "Are you sure you want to merge the following recordings in this order?"
@@ -603,7 +603,7 @@ msgstr "Брендинговый текст, отображаемый в кли�
 
 #: helpers/analyticsHelper.php:371
 msgid "Breakout Room Count"
-msgstr "Подсчёт в комнатах для прорыва"
+msgstr "Количество комнат для групповой работы"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:224
 msgid "Breakout rooms"
@@ -656,7 +656,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:314
 msgid "Client load"
-msgstr "Клиентская нагрузка"
+msgstr "Способ загрузки клиента"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:446
 msgid "Close"
@@ -668,7 +668,7 @@ msgstr "Совместный текстовый редактор."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:116
 msgid "Collapse all"
-msgstr "Свалить все"
+msgstr "Свернуть все"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:403
 msgid "Colors, logo and background."
@@ -808,7 +808,7 @@ msgstr "Настройки блокировки по умолчанию"
 
 #: admin/class-plugnmeet-room-page.php:74
 msgid "Default technical configurations applied to every new session."
-msgstr "Технические настройки по умолчанию применялись к каждой новой сессии."
+msgstr "Технические настройки по умолчанию применяются к каждой новой сессии."
 
 #: helpers/plugnmeet-help-texts.php:25
 msgid "Defines how long the room can stay open, in minutes, before it closes automatically. Enter 0 for no time limit. This value cannot be changed after the session has started — the new duration will apply from the next session, or you can end the current session to apply it immediately."
@@ -881,7 +881,7 @@ msgstr "Включено E2EE"
 
 #: admin/class-plugnmeet-rooms-list-table.php:108
 msgid "Edit"
-msgstr "Редактирование"
+msgstr "Редактировать"
 
 #: helpers/helper.php:1278
 msgid "Enable a talking avatar"
@@ -913,7 +913,7 @@ msgstr ""
 
 #: helpers/helper.php:989
 msgid "Enable dial in on create"
-msgstr "Включите dial in при создании"
+msgstr "Включить подключение по телефону при создании комнаты"
 
 #: admin/class-plugnmeet-settings-page.php:345
 msgid "Enable Dynacast"
@@ -945,7 +945,7 @@ msgstr ""
 
 #: helpers/helper.php:917
 msgid "Enable self insert key"
-msgstr "Включить клавишу самовставки"
+msgstr "Разрешить участникам самостоятельно вводить ключ шифрования"
 
 #: admin/class-plugnmeet-settings-page.php:354
 msgid "Enable Simulcast"
@@ -1023,11 +1023,11 @@ msgstr ""
 
 #: public/partials/parts/login-form.php:44
 msgid "Enter room password"
-msgstr "Введите пароль от номера"
+msgstr "Введите пароль комнаты"
 
 #: public/partials/parts/login-form.php:36
 msgid "Enter your name"
-msgstr "Введите своё имя"
+msgstr "Введите ваше имя"
 
 #: admin/class-plugnmeet-room-page.php:214
 #: admin/class-plugnmeet-room-page.php:228
@@ -1241,7 +1241,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:370
 msgid "Ingress Created Count"
-msgstr "Ингресс создан графом"
+msgstr "Количество созданных Ingress"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:345
 msgid "Insights & AI meeting tools"
@@ -1287,7 +1287,7 @@ msgstr "Счётчик невидимых интерфейсов"
 
 #: helpers/analyticsHelper.php:381
 msgid "Is Admin"
-msgstr "Это админ"
+msgstr "Администратор"
 
 #. Author of the plugin
 msgid "Jibon L. Costa <jibon@mynaparrot.com>"
@@ -1296,7 +1296,7 @@ msgstr "Джибон Л. Коста <jibon@mynaparrot.com>"
 #: admin/class-plugnmeet-rooms-list-table.php:107
 #: public/partials/parts/login-form.php:55
 msgid "Join"
-msgstr "Соединять"
+msgstr "Присоединиться"
 
 #: admin/partials/form-parts/permission.php:83
 msgid "Join as <br/>Attendee"
@@ -1308,11 +1308,11 @@ msgstr "Присоединиться как <br/>Посредник"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:310
 msgid "Join the audio by phone call."
-msgstr "Присоединяйтесь к аудиозаписи по телефону."
+msgstr "Присоединиться к аудиосеансу по телефону."
 
 #: helpers/analyticsHelper.php:383
 msgid "Joined At"
-msgstr "Присоединились в"
+msgstr "Время присоединения"
 
 #: helpers/aiSummaryHelper.php:336
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
@@ -1368,7 +1368,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
-msgstr "Left At"
+msgstr "Время выхода"
 
 #: helpers/plugnmeet-help-texts.php:122
 msgid "Lets the agent draw, clear and read the whiteboard (including snapshots). Turn it off to remove the whole whiteboard toolset; the minimum-drawings rule is then ignored."
@@ -1421,7 +1421,7 @@ msgstr "Блокировка общего доступа к файлам чат�
 
 #: helpers/helper.php:2178
 msgid "Lock chat send message"
-msgstr "Заблокировать чат отправить сообщение"
+msgstr "Заблокировать отправку сообщений в чате"
 
 #: helpers/plugnmeet-help-texts.php:137
 msgid "Lock file sharing in chat for participants. They cannot share files in the chat until a moderator unlocks it."
@@ -1445,7 +1445,7 @@ msgstr "Заблокируйте приватный чат для участни
 
 #: helpers/helper.php:2223
 msgid "Lock reactions"
-msgstr "Реакции замка"
+msgstr "Заблокировать реакции"
 
 #: helpers/plugnmeet-help-texts.php:139
 msgid "Lock reactions for participants. They cannot send reactions until a moderator unlocks it."
@@ -1453,7 +1453,7 @@ msgstr "Заблокируйте реакции для участников. О�
 
 #: helpers/helper.php:2118
 msgid "Lock screen sharing"
-msgstr "Блокировка экрана"
+msgstr "Заблокировать демонстрацию экрана"
 
 #: helpers/plugnmeet-help-texts.php:132
 msgid "Lock screen sharing for participants. They cannot share their screen until a moderator unlocks it."
@@ -1586,11 +1586,11 @@ msgstr "Merge Recordings"
 
 #: helpers/analyticsHelper.php:387
 msgid "Mic Enabled Duration"
-msgstr "Длительность с микрофоном"
+msgstr "Время с включённым микрофоном"
 
 #: helpers/analyticsHelper.php:386
 msgid "Mic Muted Count"
-msgstr "Отсчёт микрофона"
+msgstr "Количество отключений звука микрофона"
 
 #: helpers/analyticsHelper.php:385
 msgid "Mic Status Changes"
@@ -1647,7 +1647,7 @@ msgstr "Пароль модератора"
 
 #: admin/class-plugnmeet-settings-page.php:463
 msgid "Modern"
-msgstr "Современность"
+msgstr "Современный"
 
 #: helpers/helper.php:343
 msgid "Mute on start"
@@ -1709,7 +1709,7 @@ msgstr "Нет"
 
 #: admin/class-plugnmeet-admin.php:753
 msgid "No id was sent"
-msgstr "Удостоверение личности не было отправлено"
+msgstr "ID не был передан."
 
 #: public/class-plugnmeet-public.php:433
 msgid "No recordings found"
@@ -1717,11 +1717,11 @@ msgstr "Записей не найдено"
 
 #: public/class-plugnmeet-public.php:365
 msgid "no room found"
-msgstr "Номер не найден"
+msgstr "Комната не найдена."
 
 #: admin/class-plugnmeet-rooms-list-table.php:64
 msgid "No rooms found."
-msgstr "Комнат не нашли."
+msgstr "Комнаты не найдены."
 
 #: admin/class-plugnmeet-admin.php:204
 msgid "No users found."
@@ -1748,7 +1748,7 @@ msgstr ""
 
 #: helpers/helper.php:804
 msgid "Number of rooms"
-msgstr "Количество номеров"
+msgstr "Количество комнат"
 
 #: helpers/aiSummaryHelper.php:582
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:177
@@ -1887,7 +1887,7 @@ msgstr ""
 
 #: public/class-plugnmeet-public.php:435
 msgid "Play"
-msgstr "Играть"
+msgstr "Воспроизвести"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:242
 msgid "Play external videos in sync for everyone."
@@ -1932,7 +1932,7 @@ msgstr "Опросы"
 
 #: helpers/analyticsHelper.php:410
 msgid "Poor"
-msgstr "Бедный"
+msgstr "Низкое"
 
 #: public/partials/parts/recordings.php:39
 msgid "Pre"
@@ -2073,7 +2073,7 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:631
 msgid "Redirecting you to the meeting..."
-msgstr "Перенаправляю тебя на встречу..."
+msgstr "Перенаправление на встречу..."
 
 #: public/class-plugnmeet-public.php:97
 msgid "Redirecting..."
@@ -2482,7 +2482,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:388
 msgid "Talked Count"
-msgstr "Говорящий граф"
+msgstr "Количество речевых реплик"
 
 #: helpers/analyticsHelper.php:389
 msgid "Talked Duration"
@@ -2721,7 +2721,7 @@ msgstr ""
 #: admin/class-plugnmeet-admin.php:291 admin/class-plugnmeet-admin.php:393
 #: admin/class-plugnmeet-admin.php:744
 msgid "Token mismatched"
-msgstr "Несоответствие токенов"
+msgstr "Токен не совпадает."
 
 #: admin/class-plugnmeet-room-page.php:213
 msgid "Token Usage"
@@ -3082,7 +3082,7 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:647 helpers/ajaxHelper.php:682
 msgid "You do not have permission to join this room."
-msgstr "У тебя нет разрешения присоединяться к этой комнате."
+msgstr "У вас нет разрешения на присоединение к этой комнате."
 
 #: helpers/ajaxHelper.php:214 helpers/ajaxHelper.php:252
 #: helpers/ajaxHelper.php:290 helpers/ajaxHelper.php:324
@@ -3109,7 +3109,7 @@ msgstr ""
 #: helpers/ajaxHelper.php:424 helpers/ajaxHelper.php:471
 #: helpers/ajaxHelper.php:755
 msgid "Your session has expired. Please refresh the page and try again."
-msgstr "Твоя сессия истёкла. Пожалуйста, обновите страницу и попробуйте снова."
+msgstr "Срок действия сеанса истёк. Обновите страницу и попробуйте снова."
 
 #: admin/class-plugnmeet-admin.php:597
 msgid "Your uploads folder is not reachable at a public https:// URL on port 443, so uploaded knowledge files cannot be downloaded by the plugNmeet server. Use public https knowledge URLs instead."

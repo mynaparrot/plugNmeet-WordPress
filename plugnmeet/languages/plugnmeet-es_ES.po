@@ -98,7 +98,7 @@ msgstr "Acción"
 
 #: helpers/helper.php:757
 msgid "Activate waiting room"
-msgstr "Activar sala de espera"
+msgstr "Activar la sala de espera"
 
 #: helpers/aiSummaryHelper.php:367
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:322
@@ -116,7 +116,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-rooms.php:23
 msgid "Add New"
-msgstr "Añadir Nueva"
+msgstr "Añadir sala"
 
 #: helpers/helper.php:388
 msgid "Admin only webcams"
@@ -124,7 +124,7 @@ msgstr "Cámaras web solo para administradores"
 
 #: helpers/plugnmeet-help-texts.php:176
 msgid "Advanced option for using your own customized plugNmeet client. The Update button downloads the client zip from this URL to your server. Only used when client load is set to Local."
-msgstr "Opción avanzada para usar tu propio cliente plugNmeet personalizado. El botón Actualizar descarga el zip del cliente desde esta URL a tu servidor. Solo se usa cuando la carga del cliente está configurada en Local."
+msgstr "Opción avanzada para utilizar un cliente plugNmeet personalizado. El botón «Actualizar» descarga el archivo ZIP del cliente desde esta URL al servidor. Esta opción solo se utiliza cuando el modo de distribución del cliente está configurado como Local."
 
 #: helpers/aiSummaryHelper.php:322
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:15
@@ -215,11 +215,11 @@ msgstr "Permitir chat de texto con IA"
 
 #: helpers/helper.php:789
 msgid "Allow breakout rooms"
-msgstr "Permitir salas de grupos"
+msgstr "Permitir salas para grupos"
 
 #: helpers/helper.php:634
 msgid "Allow chat"
-msgstr "Permitir Chat"
+msgstr "Permitir el chat"
 
 #: helpers/helper.php:1428
 msgid "Allow chat messages"
@@ -231,11 +231,11 @@ msgstr "Permitir la traducción del chat"
 
 #: helpers/helper.php:535
 msgid "Allow cloud recording"
-msgstr "Permitir grabación en la nube"
+msgstr "Permitir la grabación en la nube"
 
 #: helpers/helper.php:848
 msgid "Allow create ingress"
-msgstr "Permitir crear ingress"
+msgstr "Permitir crear Ingress"
 
 #: admin/partials/form-parts/permission.php:88
 msgid "Allow Delete <br/>Recordings"
@@ -243,7 +243,7 @@ msgstr "Permitir eliminar <br/>grabaciones"
 
 #: helpers/helper.php:821
 msgid "Allow Display External Link"
-msgstr "Permitir mostrar enlace externo"
+msgstr "Permitir mostrar un enlace externo"
 
 #: admin/partials/form-parts/permission.php:87
 msgid "Allow Download <br/>Recordings"
@@ -255,7 +255,7 @@ msgstr "Permitir funciones de transmisión externa"
 
 #: helpers/helper.php:730
 msgid "Allow external media player"
-msgstr "Permitir reproductor de medios externos"
+msgstr "Permitir el uso de un reproductor multimedia externo"
 
 #: helpers/helper.php:649
 msgid "Allow file upload"
@@ -267,11 +267,11 @@ msgstr ""
 
 #: helpers/helper.php:565
 msgid "Allow local recording"
-msgstr "Permitir grabación local"
+msgstr "Permitir la grabación local"
 
 #: helpers/helper.php:1144
 msgid "Allow meeting summarization"
-msgstr "Permitir resumen de reuniones"
+msgstr "Permitir resumir las reuniones"
 
 #: helpers/plugnmeet-help-texts.php:29
 msgid "Allow participants to raise their hand."
@@ -283,7 +283,7 @@ msgstr "Permite que los participantes vean la lista de otros participantes."
 
 #: helpers/plugnmeet-help-texts.php:30
 msgid "Allow participants to send floating reactions (e.g., thumbs up, clap) during the session."
-msgstr "Permite a los participantes enviar reacciones flotantes (por ejemplo, pulgar arriba, aplausos) durante la sesión."
+msgstr "Permite a los participantes enviar reacciones animadas, como un pulgar hacia arriba o aplausos, durante la sesión."
 
 #: helpers/plugnmeet-help-texts.php:21
 msgid "Allow participants to share their screen."
@@ -303,7 +303,7 @@ msgstr "Permitir reproducir <br/>grabaciones"
 
 #: helpers/helper.php:875 helpers/helper.php:1414
 msgid "Allow polls"
-msgstr "Permitir encuestas"
+msgstr "Permitir crear encuestas"
 
 #: helpers/helper.php:448
 msgid "Allow raise hand"
@@ -315,7 +315,7 @@ msgstr "Permitir reacciones"
 
 #: helpers/helper.php:520
 msgid "Allow recording"
-msgstr "Permitir grabaciones"
+msgstr "Permitir la grabación"
 
 #: helpers/plugnmeet-help-texts.php:207
 msgid "Allow rooms to enable a realtime talking avatar for the AI agent."
@@ -327,15 +327,15 @@ msgstr "Permitir la transmisión RTMP"
 
 #: helpers/helper.php:403
 msgid "Allow screen share"
-msgstr "Permitir compartir pantalla"
+msgstr "Permitir compartir la pantalla"
 
 #: helpers/helper.php:676
 msgid "Allow shared notepad"
-msgstr "Permitir bloc de notas compartido"
+msgstr "Permitir el bloc de notas compartido"
 
 #: helpers/helper.php:974
 msgid "Allow SIP/VoIP dial in"
-msgstr "Permitir llamadas SIP/VoIP"
+msgstr "Permitir el acceso telefónico mediante SIP/VoIP"
 
 #: helpers/helper.php:1077
 msgid "Allow speech synthesis"
@@ -343,11 +343,11 @@ msgstr "Permitir la síntesis de voz"
 
 #: helpers/helper.php:1047
 msgid "Allow transcription"
-msgstr "Permitir transcripción"
+msgstr "Permitir la transcripción"
 
 #: helpers/helper.php:1062
 msgid "Allow translation feature"
-msgstr "Función de permitir traducción"
+msgstr "Permitir la función de traducción"
 
 #: helpers/plugnmeet-help-texts.php:170
 msgid "Allow users with this role to delete this room's recordings. Not applicable for guests."
@@ -371,23 +371,23 @@ msgstr "Permitir ver <br/>grabaciones"
 
 #: helpers/helper.php:418
 msgid "Allow view other users list"
-msgstr "Permitir ver la lista de usuarios"
+msgstr "Permitir ver la lista del resto de usuarios"
 
 #: helpers/helper.php:373
 msgid "Allow view other webcams"
-msgstr "Permitir ver otras cámaras web"
+msgstr "Permitir ver las cámaras web de los demás participantes"
 
 #: helpers/helper.php:433
 msgid "Allow virtual background"
-msgstr "Permitir fondo virtual"
+msgstr "Permitir fondos virtuales"
 
 #: helpers/helper.php:358
 msgid "Allow webcams"
-msgstr "Permitir cámaras web"
+msgstr "Permitir el uso de cámaras web"
 
 #: helpers/helper.php:703
 msgid "Allow whiteboard"
-msgstr "Permitir pizarra"
+msgstr "Permitir la pizarra"
 
 #: helpers/helper.php:1407
 msgid "Allow whiteboard vision"
@@ -403,7 +403,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:68
 msgid "Allows moderators to broadcast high-quality video into the session using external software like OBS via RTMP or WHIP protocols. This is ideal for sharing high-resolution video content, pre-recorded sessions, or bypassing browser upload limitations."
-msgstr "Permite a los moderadores emitir vídeo de alta calidad en la sesión usando software externo como OBS mediante protocolos RTMP o WHIP. Esto es ideal para compartir contenido de vídeo de alta resolución, sesiones pregrabadas o para evitar limitaciones de subida en el navegador."
+msgstr "Permite a los moderadores retransmitir vídeo de alta calidad durante la sesión con programas externos como OBS mediante los protocolos RTMP o WHIP. Es ideal para compartir vídeos de alta resolución o sesiones pregrabadas, y para sortear las limitaciones de carga del navegador."
 
 #: helpers/plugnmeet-help-texts.php:65
 msgid "Allows moderators to display external content, such as H5P activities, SCORM packages, or quiz systems (e.g., Kahoot), directly to all participants during the session."
@@ -411,11 +411,11 @@ msgstr "Permite a los moderadores mostrar contenido externo, como actividades H5
 
 #: helpers/plugnmeet-help-texts.php:54
 msgid "Allows moderators to sync and play videos from sources like YouTube or Vimeo for everyone. Ideal for analyzing clips or watching videos together without bandwidth lag."
-msgstr "Permite a los moderadores sincronizar y reproducir vídeos de fuentes como YouTube o Vimeo para todos. Ideal para analizar clips o ver vídeos juntos sin retraso en ancho de banda."
+msgstr "Permite a los moderadores sincronizar y reproducir para todos vídeos de plataformas como YouTube o Vimeo. Es ideal para analizar clips o ver vídeos en grupo sin interrupciones por problemas de conexión."
 
 #: helpers/plugnmeet-help-texts.php:74
 msgid "Allows participants to join the audio session via a traditional phone call. This is essential for participants with poor internet connections or those who need to join while on the go."
-msgstr "Permite a los participantes unirse a la sesión de audio mediante una llamada telefónica tradicional. Esto es esencial para quienes tienen malas conexiones a internet o quienes necesitan unirse mientras están en movimiento."
+msgstr "Permite a los participantes unirse a la sesión de audio mediante una llamada telefónica convencional. Es especialmente útil para quienes tienen una conexión a Internet deficiente o necesitan participar mientras se desplazan."
 
 #: helpers/plugnmeet-help-texts.php:80
 msgid "Allows participants to manually enter a shared secret key, offering the highest level of privacy as the server never has access to the encryption keys. It is the host's responsibility to share the same secret with all participants; if different keys are used, users will not be able to communicate with each other. <strong>Note:</strong> When this option is enabled, features that require server-side media processing (like cloud recording, transcription, and AI summarization) will be automatically disabled."
@@ -423,7 +423,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:37
 msgid "Allows recording directly to the computer. <strong>Note:</strong> Requires Google Chrome. To capture all session audio, the user must share their \"Chrome Tab\" and check the \"Also share tab audio\" box. The file is saved locally to the device once finished."
-msgstr "Permite grabar directamente en el ordenador. <strong>Nota:</strong> Requiere Google Chrome. Para capturar todo el audio de la sesión, el usuario debe compartir su \"Pestaña de Chrome\" y marcar la casilla \"También compartir audio de la pestaña\". El archivo se guarda localmente en el dispositivo una vez terminado."
+msgstr "Permite grabar directamente en el ordenador. <strong>Nota:</strong> Requiere Google Chrome. Para capturar todo el audio de la sesión, debe compartir la pestaña de Chrome y marcar la casilla «Compartir también el audio de la pestaña». Al finalizar, el archivo se guarda en el dispositivo."
 
 #: helpers/plugnmeet-help-texts.php:87
 msgid "Allows the live transcript to be translated into different languages, supporting multilingual sessions."
@@ -435,20 +435,20 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:147
 msgid "Any text entered here will appear as the first message in the public chat when users join the room. This is useful for sharing instructions, links, or important information with participants as they enter."
-msgstr "Cualquier texto introducido aquí aparecerá como el primer mensaje en el chat público cuando los usuarios se unan a la sala. Esto es útil para compartir instrucciones, enlaces o información importante con los participantes al entrar."
+msgstr "El texto que se introduzca aquí aparecerá como primer mensaje del chat público cuando los usuarios entren en la sala. Puede servir para compartir instrucciones, enlaces u otra información importante con los participantes al acceder."
 
 #: public/class-plugnmeet-public.php:434 admin/class-plugnmeet-admin.php:126
 #: admin/class-plugnmeet-admin.php:198
 msgid "Are you sure to delete?"
-msgstr "¿Estás seguro de eliminar?"
+msgstr "¿Confirma que desea eliminarlo?"
 
 #: admin/class-plugnmeet-admin.php:151
 msgid "Are you sure you want to delete this artifact?"
-msgstr "¿Estás seguro de que quieres borrar este artefacto?"
+msgstr "¿Confirma que desea eliminar este artefacto?"
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:73
 msgid "Are you sure you want to merge the following recordings in this order?"
-msgstr "¿Está seguro de que desea fusionar las siguientes grabaciones en este orden?"
+msgstr "¿Confirma que desea fusionar las siguientes grabaciones en este orden?"
 
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:20
 msgid "Artifact Details"
@@ -466,12 +466,12 @@ msgstr "Artefactos"
 
 #: admin/class-plugnmeet-admin.php:444
 msgid "attendee & moderator password can't be same"
-msgstr "la contraseña de asistente y moderador no puede ser la misma"
+msgstr "Las contraseñas del participante y del moderador no pueden coincidir."
 
 #: admin/class-plugnmeet-rooms-list-table.php:92
 #: admin/partials/form-parts/basic.php:61
 msgid "Attendee Password"
-msgstr "Contraseña del asistente"
+msgstr "Contraseña del participante"
 
 #: admin/class-plugnmeet-settings-page.php:398
 msgid "Audio preset"
@@ -483,7 +483,7 @@ msgstr "Generar ID de usuario automáticamente"
 
 #: helpers/plugnmeet-help-texts.php:75
 msgid "Automatically activate SIP dial-in when the room is created, so participants can join by phone immediately without a moderator enabling it during the session."
-msgstr "Activa automáticamente el SIP dial-in cuando se crea la sala, para que los participantes puedan unirse por teléfono inmediatamente sin que un moderador lo active durante la sesión."
+msgstr "El acceso telefónico SIP se activa automáticamente al crear la sala. Así, los participantes pueden llamar de inmediato sin que un moderador tenga que activar esta opción durante la sesión."
 
 #: helpers/plugnmeet-help-texts.php:92
 msgid "Automatically generates a concise AI summary after the session ends, highlighting key points, decisions, and follow-up tasks."
@@ -491,11 +491,11 @@ msgstr "Genera automáticamente un resumen conciso de IA tras el final de la ses
 
 #: helpers/plugnmeet-help-texts.php:20
 msgid "Automatically mute all participants when they join the session."
-msgstr "Silencia automáticamente a todos los participantes cuando se unan a la sesión."
+msgstr "Silenciar automáticamente a todos los participantes al entrar en la sesión."
 
 #: helpers/plugnmeet-help-texts.php:36
 msgid "Automatically triggers the cloud recording the moment the first moderator joins the session. Ideal for ensuring no session is forgotten."
-msgstr "Activa automáticamente la grabación en la nube en el momento en que el primer moderador se une a la sesión. Ideal para asegurarse de que no se olvide ninguna sesión."
+msgstr "La grabación en la nube se inicia automáticamente cuando el primer moderador entra en la sesión. Así se evita que una sesión quede sin grabar."
 
 #: admin/class-plugnmeet-rooms-list-table.php:125
 #: admin/partials/plugnmeet-admin-edit-room.php:37
@@ -552,7 +552,7 @@ msgstr "Color de fondo para la barra de herramientas inferior."
 
 #: helpers/plugnmeet-help-texts.php:161 helpers/plugnmeet-help-texts.php:196
 msgid "Background color for the right-side panels (Chat and Participants list)."
-msgstr "Color de fondo para los paneles del lado derecho (Chat y lista de participantes)."
+msgstr "Color de fondo de los paneles de la derecha (chat y lista de participantes)."
 
 #: helpers/plugnmeet-help-texts.php:159 helpers/plugnmeet-help-texts.php:194
 msgid "Background color for the top navigation bar."
@@ -565,7 +565,7 @@ msgstr "Imagen de fondo"
 
 #: helpers/plugnmeet-help-texts.php:157 helpers/plugnmeet-help-texts.php:193
 msgid "Background wallpaper. For best results, use a 1920x1080 image."
-msgstr "Fondo de pantalla. Para obtener los mejores resultados, usa una imagen de 1920x1080."
+msgstr "Imagen de fondo. Para obtener los mejores resultados, utilice una imagen de 1920 × 1080 píxeles."
 
 #: helpers/plugnmeet-help-texts.php:212
 msgid "Base endpoint of the avatar provider. Leave empty to use the provider default."
@@ -599,11 +599,11 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:186
 msgid "Branding text displayed in the client footer. HTML is supported for links or custom styling."
-msgstr "Texto de marca mostrado en el pie de página del cliente. HTML es compatible con enlaces o estilo personalizado."
+msgstr "Texto de marca que aparece en el pie de página del cliente de reunión. Se admite HTML para incluir enlaces o aplicar estilos personalizados."
 
 #: helpers/analyticsHelper.php:371
 msgid "Breakout Room Count"
-msgstr "Cantidad de salas de grupo"
+msgstr "Número de salas para grupos"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:224
 msgid "Breakout rooms"
@@ -611,7 +611,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-admin.php:317
 msgid "Can't write file"
-msgstr "No se puede escribir archivo"
+msgstr "No se puede escribir el archivo"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:46
 #: admin/partials/plugnmeet-admin-display-recordings.php:78
@@ -624,7 +624,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-room-page.php:234
 msgid "Character Count Usage"
-msgstr "Uso del recuento de caracteres"
+msgstr "Consumo de caracteres"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:139
 msgid "Chat"
@@ -636,11 +636,11 @@ msgstr "Archivos de chat compartidos"
 
 #: public/class-plugnmeet-public.php:96
 msgid "Checking..."
-msgstr "Comprobando..."
+msgstr "Comprobando…"
 
 #: helpers/plugnmeet-help-texts.php:175
 msgid "Choose how the meeting client is delivered. Remote (default): the meeting opens on a standalone page served by this plugin, with the client files loaded from your plugNmeet server. Local: the client files are served from this plugin — use the Update button to download them first; useful for serving your own customized client. Redirect: users are taken directly to your plugNmeet server's interface and leave your site."
-msgstr "Elige cómo se entrega el cliente de reuniones. Remoto (por defecto): la reunión se abre en una página independiente servida por este plugin, con los archivos cliente cargados desde tu servidor plugNmeet. Local: los archivos cliente se sirven desde este plugin — usa primero el botón Actualizar para descargarlos; útil para servir a tu propio cliente personalizado. Redirección: los usuarios son llevados directamente a la interfaz de tu servidor plugNmeet y abandonan tu sitio."
+msgstr "Seleccione cómo se distribuye el cliente de reunión. Remoto (predeterminado): la reunión se abre en una página independiente de este plugin y los archivos del cliente se cargan desde su servidor plugNmeet. Local: los archivos del cliente se sirven desde este plugin. Descárguelos primero con el botón «Actualizar» si desea utilizar un cliente personalizado. Redirección: los usuarios acceden directamente a la interfaz de su servidor plugNmeet y salen de su sitio."
 
 #: helpers/plugnmeet-help-texts.php:197
 msgid "Choose how the room page (login form and recordings) looks. Theme default (no plugin CSS): your theme's own styling. Clean: a minimal, light design with an inline login form (name, password and Join button in one line). Modern: a bolder design using your primary color. The color fields below apply to the selected design."
@@ -648,7 +648,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:462
 msgid "Clean"
-msgstr "Limpio"
+msgstr "Minimalista"
 
 #: helpers/helper.php:1576
 msgid "Clear all"
@@ -656,7 +656,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:314
 msgid "Client load"
-msgstr "Carga del cliente"
+msgstr "Modo de distribución del cliente"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:446
 msgid "Close"
@@ -668,7 +668,7 @@ msgstr "Editor de texto colaborativo."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:116
 msgid "Collapse all"
-msgstr "Colapsar todo"
+msgstr "Contraer todo"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:403
 msgid "Colors, logo and background."
@@ -719,7 +719,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-room-page.php:73
 msgid "Connection details for your plugNmeet server and client delivery."
-msgstr "Detalles de conexión para tu servidor plugNmeet y entrega al cliente."
+msgstr "Datos de conexión de su servidor plugNmeet y de distribución del cliente."
 
 #: helpers/analyticsHelper.php:402
 msgid "Connection Quality"
@@ -754,7 +754,7 @@ msgstr "Creado"
 #: helpers/analyticsHelper.php:238 helpers/analyticsHelper.php:268
 #: admin/class-plugnmeet-room-page.php:202
 msgid "Created At"
-msgstr "Creado en"
+msgstr "Fecha de creación"
 
 #: admin/class-plugnmeet-settings-page.php:730
 msgid "Custom AI provider"
@@ -808,11 +808,11 @@ msgstr "Configuración de bloqueo predeterminada"
 
 #: admin/class-plugnmeet-room-page.php:74
 msgid "Default technical configurations applied to every new session."
-msgstr "Las configuraciones técnicas por defecto se aplicaban a cada nueva sesión."
+msgstr "Configuraciones técnicas predeterminadas aplicadas a cada nueva sesión."
 
 #: helpers/plugnmeet-help-texts.php:25
 msgid "Defines how long the room can stay open, in minutes, before it closes automatically. Enter 0 for no time limit. This value cannot be changed after the session has started — the new duration will apply from the next session, or you can end the current session to apply it immediately."
-msgstr "Define cuánto tiempo puede permanecer abierta la sala, en minutos, antes de cerrarse automáticamente. Introduce 0 sin límite de tiempo. Este valor no puede cambiarse después de que la sesión haya comenzado: la nueva duración se aplicará a partir de la siguiente sesión, o puedes terminar la sesión actual para aplicarlo inmediatamente."
+msgstr "Define durante cuántos minutos puede permanecer abierta la sala antes de cerrarse automáticamente. Introduzca 0 para no establecer un límite de tiempo. Este valor no se puede modificar una vez iniciada la sesión. La nueva duración se aplicará a partir de la siguiente sesión; si desea aplicarla de inmediato, puede finalizar la sesión actual."
 
 #: helpers/aiSummaryHelper.php:630 admin/class-plugnmeet-room-page.php:278
 msgid "Delegated model"
@@ -850,7 +850,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:185
 msgid "Display the copyright text in the client footer."
-msgstr "Muestra el texto de derechos de autor en el pie de página del cliente."
+msgstr "Mostrar el aviso de derechos de autor en el pie de página del cliente de reunión."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:465
 msgid "Done"
@@ -881,7 +881,7 @@ msgstr "E2EE habilitado"
 
 #: admin/class-plugnmeet-rooms-list-table.php:108
 msgid "Edit"
-msgstr "Edición"
+msgstr "Editar"
 
 #: helpers/helper.php:1278
 msgid "Enable a talking avatar"
@@ -897,11 +897,11 @@ msgstr "Habilitar funciones de IA"
 
 #: helpers/helper.php:478
 msgid "Enable analytics"
-msgstr "Habilitación de análisis"
+msgstr "Activar las analíticas"
 
 #: helpers/helper.php:550
 msgid "Enable auto cloud recording"
-msgstr "Activar la auto grabación en la nube"
+msgstr "Activar la grabación automática en la nube"
 
 #: admin/class-plugnmeet-settings-page.php:721
 msgid "Enable custom AI provider"
@@ -913,7 +913,7 @@ msgstr ""
 
 #: helpers/helper.php:989
 msgid "Enable dial in on create"
-msgstr "Habilitar llamadas telefónicas al crear"
+msgstr "Activar el acceso telefónico al crear la sala"
 
 #: admin/class-plugnmeet-settings-page.php:345
 msgid "Enable Dynacast"
@@ -921,19 +921,19 @@ msgstr "Activar Dynacast"
 
 #: helpers/helper.php:932
 msgid "Enable encryption for chat"
-msgstr "Habilitar el cifrado para el chat"
+msgstr "Activar el cifrado del chat"
 
 #: helpers/helper.php:947
 msgid "Enable encryption for whiteboard"
-msgstr "Habilitar el cifrado para la pizarra"
+msgstr "Activar el cifrado de la pizarra"
 
 #: helpers/helper.php:902
 msgid "Enable End-To-End Encryption (E2EE)"
-msgstr "Habilitar el cifrado de extremo a extremo (E2EE)"
+msgstr "Activar el cifrado de extremo a extremo (E2EE)"
 
 #: helpers/helper.php:1031
 msgid "Enable insights features"
-msgstr "Habilitar funciones de insights"
+msgstr "Activar las funciones de Insights"
 
 #: helpers/helper.php:1438
 msgid "Enable MCP servers"
@@ -945,7 +945,7 @@ msgstr ""
 
 #: helpers/helper.php:917
 msgid "Enable self insert key"
-msgstr "Habilitar la clave de autoinserción"
+msgstr "Permitir que los participantes introduzcan manualmente la clave de cifrado"
 
 #: admin/class-plugnmeet-settings-page.php:354
 msgid "Enable Simulcast"
@@ -953,7 +953,7 @@ msgstr "Activar Simulcast"
 
 #: helpers/plugnmeet-help-texts.php:57
 msgid "Enable the waiting room for this session."
-msgstr "Activa la sala de espera para esta sesión."
+msgstr "Activar la sala de espera para esta sesión."
 
 #: helpers/helper.php:1513
 msgid "Enable whiteboard tools"
@@ -961,39 +961,39 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:48
 msgid "Enables a collaborative text editor where participants and moderators can take real-time notes together. This is perfect for brainstorming, co-writing, or building a shared summary."
-msgstr "Permite un editor de texto colaborativo donde participantes y moderadores pueden tomar notas en tiempo real juntos. Esto es perfecto para hacer lluvia de ideas, coescribir o construir un resumen compartido."
+msgstr "Habilita un editor de texto colaborativo en el que participantes y moderadores pueden tomar notas en tiempo real. Es ideal para generar ideas, redactar textos en equipo o preparar un resumen conjunto."
 
 #: helpers/plugnmeet-help-texts.php:41
 msgid "Enables moderators to broadcast the live session to external platforms like YouTube, Facebook, or Twitch. Perfect for public webinars or guest lectures."
-msgstr "Permite a los moderadores retransmitir la sesión en directo a plataformas externas como YouTube, Facebook o Twitch. Perfecto para seminarios web públicos o conferencias invitadas."
+msgstr "Permite a los moderadores retransmitir la sesión en directo en plataformas como YouTube, Facebook o Twitch. Es ideal para seminarios web públicos o ponencias de invitados."
 
 #: helpers/plugnmeet-help-texts.php:71
 msgid "Enables moderators to create interactive polls and quick quizzes during the session. This is a great way to check participant understanding and increase engagement."
-msgstr "Permite a los moderadores crear encuestas interactivas y cuestionarios rápidos durante la sesión. Esta es una excelente manera de comprobar la comprensión de los participantes y aumentar la participación."
+msgstr "Permite a los moderadores crear encuestas interactivas y cuestionarios breves durante la sesión. Es una buena forma de comprobar si los participantes han comprendido el contenido y fomentar su participación."
 
 #: helpers/plugnmeet-help-texts.php:61
 msgid "Enables moderators to split participants into smaller groups for focused discussions, collaborative projects, or private group activities."
-msgstr "Permite a los moderadores dividir a los participantes en grupos más pequeños para discusiones específicas, proyectos colaborativos o actividades grupales privadas."
+msgstr "Permite a los moderadores dividir a los participantes en grupos pequeños para debatir temas concretos, trabajar en proyectos colaborativos o realizar actividades en grupo."
 
 #: helpers/plugnmeet-help-texts.php:28
 msgid "Enables participants to blur their background or use a virtual image. Great for maintaining privacy and ensuring a professional appearance."
-msgstr "Permite a los participantes difuminar su fondo o usar una imagen virtual. Ideal para mantener la privacidad y asegurar una apariencia profesional."
+msgstr "Permite a los participantes desenfocar el fondo o utilizar una imagen virtual. Es una opción útil para proteger la privacidad y mantener una apariencia profesional."
 
 #: helpers/plugnmeet-help-texts.php:86
 msgid "Enables real-time speech-to-text during the session. This must be enabled for transcription translation or speech synthesis (TTS) to work."
-msgstr "Permite la conversión de voz a texto en tiempo real durante la sesión. Esto debe estar habilitado para que la traducción de transcripción o la síntesis de voz (TTS) funcionen."
+msgstr "Permite transcribir el habla en tiempo real durante la sesión. Esta opción debe estar activada para que funcionen la traducción de las transcripciones y la síntesis de voz (TTS)."
 
 #: helpers/plugnmeet-help-texts.php:89
 msgid "Enables real-time translation of chat messages, allowing participants to communicate instantly across different languages."
-msgstr "Permite la traducción en tiempo real de los mensajes de chat, permitiendo que los participantes se comuniquen instantáneamente entre diferentes idiomas."
+msgstr "Traduce los mensajes del chat en tiempo real para que los participantes puedan comunicarse de inmediato en distintos idiomas."
 
 #: helpers/plugnmeet-help-texts.php:35
 msgid "Enables recording on the PlugNmeet server. The final video is processed and stored in the cloud, making it easy to share via a link once the session ends."
-msgstr "Permite la grabación en el servidor PlugNmeet. El vídeo final se procesa y almacena en la nube, facilitando su intercambio mediante un enlace una vez finalizada la sesión."
+msgstr "Permite grabar en el servidor PlugNmeet. El vídeo final se procesa y se almacena en la nube para poder compartirlo mediante un enlace al terminar la sesión."
 
 #: helpers/plugnmeet-help-texts.php:88
 msgid "Enables Text-to-Speech, allowing the live transcript to be read aloud for better accessibility and for visually impaired participants."
-msgstr "Permite la conversión de texto a voz, permitiendo que la transcripción en directo sea leída en voz alta para una mejor accesibilidad y para los participantes con discapacidad visual."
+msgstr "Permite leer en voz alta la transcripción en directo mediante síntesis de voz, lo que mejora la accesibilidad para los participantes con discapacidad visual."
 
 #: helpers/plugnmeet-help-texts.php:45
 msgid "Enables the ability to share files within the chat. This requires the chat feature to be active."
@@ -1027,7 +1027,7 @@ msgstr "Introduzca la contraseña de la sala"
 
 #: public/partials/parts/login-form.php:36
 msgid "Enter your name"
-msgstr "Introduce tu nombre"
+msgstr "Introduzca su nombre"
 
 #: admin/class-plugnmeet-room-page.php:214
 #: admin/class-plugnmeet-room-page.php:228
@@ -1074,7 +1074,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:81
 msgid "Extends end-to-end encryption to text chat, ensuring messages are only readable by participants in the room."
-msgstr "Extiende el cifrado de extremo a extremo al chat de texto, asegurando que los mensajes solo sean legibles por los participantes en la sala."
+msgstr "Extiende el cifrado de extremo a extremo al chat de texto para que solo los participantes de la sala puedan leer los mensajes."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:275
 msgid "External broadcasting"
@@ -1082,7 +1082,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:369
 msgid "External Display Link Status Count"
-msgstr "Recuento de estado del enlace de pantalla externo"
+msgstr "Número de activaciones de enlaces de pantalla externa"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:241
 msgid "External media player"
@@ -1090,7 +1090,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:367
 msgid "External Media Player Status Count"
-msgstr "Recuento de estado de los reproductores de medios externos"
+msgstr "Número de inicios del reproductor multimedia externo"
 
 #: helpers/plugnmeet-help-texts.php:93
 msgid "Extra instructions for the AI that writes the meeting summary. Leave empty to use the default summary."
@@ -1120,7 +1120,7 @@ msgstr ""
 #: admin/class-plugnmeet-settings-page.php:561
 #: admin/partials/form-parts/design.php:89
 msgid "Footer Color"
-msgstr "Color del Pie de Página"
+msgstr "Color del pie de página"
 
 #: helpers/helper.php:1460
 msgid "Forbidden topics"
@@ -1128,11 +1128,11 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:447
 msgid "Frontend design"
-msgstr "Diseño frontal"
+msgstr "Diseño de la interfaz pública"
 
 #: admin/class-plugnmeet-settings-page.php:454
 msgid "Frontend theme"
-msgstr "Tema frontal"
+msgstr "Tema de la interfaz pública"
 
 #: admin/class-plugnmeet-room-page.php:76
 msgid "Global defaults for the meeting client. Rooms can override the design and logo from their Design tab; copyright is always global."
@@ -1174,11 +1174,11 @@ msgstr ""
 
 #: helpers/helper.php:1004
 msgid "Hide phone number"
-msgstr "Ocultar número de teléfono"
+msgstr "Ocultar el número de teléfono"
 
 #: helpers/plugnmeet-help-texts.php:76
 msgid "Hide the phone numbers of participants who joined via SIP dial-in from the participants list and chat."
-msgstr "Oculta los números de teléfono de los participantes que se unieron mediante marcación SIP de la lista de participantes y del chat."
+msgstr "Oculte los números de teléfono de los participantes que acceden mediante SIP en la lista de participantes y en el chat."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:157
 msgid "Hold participants until admitted."
@@ -1241,7 +1241,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:370
 msgid "Ingress Created Count"
-msgstr "Recuento creado por Ingress"
+msgstr "Número de Ingress creados"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:345
 msgid "Insights & AI meeting tools"
@@ -1283,11 +1283,11 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:401
 msgid "Interface Invisible Count"
-msgstr "Conteo Invisible de Interfaz"
+msgstr "Número de veces que se ocultó la interfaz"
 
 #: helpers/analyticsHelper.php:381
 msgid "Is Admin"
-msgstr "Es Admin"
+msgstr "Es administrador"
 
 #. Author of the plugin
 msgid "Jibon L. Costa <jibon@mynaparrot.com>"
@@ -1300,19 +1300,19 @@ msgstr "Unirse"
 
 #: admin/partials/form-parts/permission.php:83
 msgid "Join as <br/>Attendee"
-msgstr "Unirse como <br/>Asistente"
+msgstr "Unirse como <br/>participante"
 
 #: admin/partials/form-parts/permission.php:82
 msgid "Join as <br/>Moderator"
-msgstr "Unirse como <br/>Moderador"
+msgstr "Unirse como <br/>moderador"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:310
 msgid "Join the audio by phone call."
-msgstr "Únete al audio por llamada telefónica."
+msgstr "Únase a la sesión de audio por teléfono."
 
 #: helpers/analyticsHelper.php:383
 msgid "Joined At"
-msgstr "Incorporado en"
+msgstr "Hora de incorporación"
 
 #: helpers/aiSummaryHelper.php:336
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
@@ -1368,7 +1368,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
-msgstr "Izquierda en"
+msgstr "Hora de salida"
 
 #: helpers/plugnmeet-help-texts.php:122
 msgid "Lets the agent draw, clear and read the whiteboard (including snapshots). Turn it off to remove the whole whiteboard toolset; the minimum-drawings rule is then ignored."
@@ -1396,7 +1396,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:153 helpers/plugnmeet-help-texts.php:189
 msgid "Link an external .css file to overwrite or customize the interface styles."
-msgstr "Enlaza un archivo .css externo para sobrescribir o personalizar los estilos de la interfaz."
+msgstr "Enlace un archivo .css externo para sobrescribir o personalizar los estilos de la interfaz."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:32
 msgid "Live Web Conference"
@@ -1421,15 +1421,15 @@ msgstr "Bloquear el intercambio de archivos por chat"
 
 #: helpers/helper.php:2178
 msgid "Lock chat send message"
-msgstr "Bloquear enviar mensaje en el chat"
+msgstr "Bloquear el envío de mensajes en el chat"
 
 #: helpers/plugnmeet-help-texts.php:137
 msgid "Lock file sharing in chat for participants. They cannot share files in the chat until a moderator unlocks it."
-msgstr "Bloquear el intercambio de archivos en el chat para los participantes. No pueden compartir archivos en el chat hasta que un moderador lo desbloquee."
+msgstr "El envío de archivos por chat está bloqueado para los participantes. No podrán compartir archivos hasta que un moderador desbloquee esta opción."
 
 #: helpers/plugnmeet-help-texts.php:136
 msgid "Lock message sending for participants. They can still read the chat but cannot send messages until a moderator unlocks it."
-msgstr "Bloquear el envío de mensajes para los participantes. Aún pueden leer el chat pero no pueden enviar mensajes hasta que un moderador lo desbloquee."
+msgstr "El envío de mensajes está bloqueado para los participantes. Pueden seguir leyendo el chat, pero no podrán enviar mensajes hasta que un moderador desbloquee esta opción."
 
 #: helpers/helper.php:2088
 msgid "Lock microphone"
@@ -1441,23 +1441,23 @@ msgstr "Bloquear chat privado"
 
 #: helpers/plugnmeet-help-texts.php:138
 msgid "Lock private chat for participants. They cannot send private messages to other participants until a moderator unlocks it. They can still send private messages to moderators."
-msgstr "Bloquear el chat privado para los participantes. No pueden enviar mensajes privados a otros participantes hasta que un moderador lo desbloquee. Aún pueden enviar mensajes privados a los moderadores."
+msgstr "El chat privado está bloqueado para los participantes. No podrán enviar mensajes privados a otros participantes hasta que un moderador lo desbloquee. Sí podrán enviar mensajes privados a los moderadores."
 
 #: helpers/helper.php:2223
 msgid "Lock reactions"
-msgstr "Reacciones de bloqueo"
+msgstr "Bloquear las reacciones"
 
 #: helpers/plugnmeet-help-texts.php:139
 msgid "Lock reactions for participants. They cannot send reactions until a moderator unlocks it."
-msgstr "Bloquear reacciones para los participantes. No pueden enviar reacciones hasta que un moderador las desbloquee."
+msgstr "Las reacciones están bloqueadas para los participantes. No podrán enviar reacciones hasta que un moderador desbloquee esta opción."
 
 #: helpers/helper.php:2118
 msgid "Lock screen sharing"
-msgstr "Bloquear compartir pantalla"
+msgstr "Bloquear la opción de compartir pantalla"
 
 #: helpers/plugnmeet-help-texts.php:132
 msgid "Lock screen sharing for participants. They cannot share their screen until a moderator unlocks it."
-msgstr "Compartir pantalla de bloqueo para los participantes. No pueden compartir su pantalla hasta que un moderador la desbloquee."
+msgstr "La opción de compartir pantalla está bloqueada para los participantes. No podrán compartirla hasta que un moderador desbloquee esta opción."
 
 #: helpers/helper.php:2148
 msgid "Lock shared notepad"
@@ -1465,23 +1465,23 @@ msgstr "Bloquear bloc de notas compartido"
 
 #: helpers/plugnmeet-help-texts.php:135
 msgid "Lock the chat for participants. They cannot use the chat until a moderator unlocks it."
-msgstr "Bloquea el chat para los participantes. No pueden usar el chat hasta que un moderador lo desbloquee."
+msgstr "El chat está bloqueado para los participantes. No podrán utilizarlo hasta que un moderador lo desbloquee."
 
 #: helpers/plugnmeet-help-texts.php:130
 msgid "Lock the microphone for participants. They cannot turn on or use their microphone until a moderator unlocks it."
-msgstr "Bloquea el micrófono para los participantes. No pueden encender ni usar el micrófono hasta que un moderador lo desbloquee."
+msgstr "El micrófono está bloqueado para los participantes. No podrán activarlo ni utilizarlo hasta que un moderador lo desbloquee."
 
 #: helpers/plugnmeet-help-texts.php:134
 msgid "Lock the shared notepad for participants. They cannot write in the shared notepad until a moderator unlocks it."
-msgstr "Bloquea el bloc de notas compartido para los participantes. No pueden escribir en el bloc de notas compartido hasta que un moderador lo desbloquee."
+msgstr "El bloc de notas compartido está bloqueado para los participantes. No podrán escribir en él hasta que un moderador lo desbloquee."
 
 #: helpers/plugnmeet-help-texts.php:131
 msgid "Lock the webcam for participants. They cannot share their camera until a moderator unlocks it."
-msgstr "Bloquea la webcam para los participantes. No pueden compartir su cámara hasta que un moderador la desbloquee."
+msgstr "La cámara web está bloqueada para los participantes. No podrán compartirla hasta que un moderador la desbloquee."
 
 #: helpers/plugnmeet-help-texts.php:133
 msgid "Lock the whiteboard for participants. They cannot draw or annotate on the whiteboard until a moderator unlocks it."
-msgstr "Bloquea la pizarra para los participantes. No pueden dibujar ni anotar en la pizarra hasta que un moderador la desbloquee."
+msgstr "La pizarra está bloqueada para los participantes. No podrán dibujar ni añadir anotaciones hasta que un moderador la desbloquee."
 
 #: helpers/helper.php:2103
 msgid "Lock webcam"
@@ -1497,7 +1497,7 @@ msgstr "Logotipo"
 
 #: helpers/plugnmeet-help-texts.php:154 helpers/plugnmeet-help-texts.php:190
 msgid "Main accent color used for buttons, active states, and highlights."
-msgstr "Color principal de acento usado para botones, estados activos y luces."
+msgstr "Color de acento principal utilizado en botones, estados activos y elementos resaltados."
 
 #: admin/class-plugnmeet-admin.php:260
 msgid "Manage artifacts"
@@ -1505,7 +1505,7 @@ msgstr "Gestionar artefactos"
 
 #: admin/class-plugnmeet-admin.php:250
 msgid "Manage recordings"
-msgstr "Gestionar los registros"
+msgstr "Gestionar las grabaciones"
 
 #: admin/class-plugnmeet-admin.php:240
 msgid "Manage Rooms"
@@ -1537,7 +1537,7 @@ msgstr ""
 
 #: admin/partials/form-parts/basic.php:74
 msgid "Maximum participants"
-msgstr "Máximo de participantes"
+msgstr "Número máximo de participantes"
 
 #: helpers/helper.php:1340
 msgid "Maximum session duration (minutes)"
@@ -1586,11 +1586,11 @@ msgstr "Fusionar grabaciones"
 
 #: helpers/analyticsHelper.php:387
 msgid "Mic Enabled Duration"
-msgstr "Duración habilitada por micrófono"
+msgstr "Tiempo con el micrófono activado"
 
 #: helpers/analyticsHelper.php:386
 msgid "Mic Muted Count"
-msgstr "Conteo de micrófono silenciado"
+msgstr "Número de veces que se silenció el micrófono"
 
 #: helpers/analyticsHelper.php:385
 msgid "Mic Status Changes"
@@ -1638,7 +1638,7 @@ msgstr ""
 
 #: helpers/helper.php:328
 msgid "Moderator join first"
-msgstr "El moderador se une primero"
+msgstr "El moderador debe entrar primero"
 
 #: admin/class-plugnmeet-rooms-list-table.php:91
 #: admin/partials/form-parts/basic.php:54
@@ -1651,7 +1651,7 @@ msgstr "Moderno"
 
 #: helpers/helper.php:343
 msgid "Mute on start"
-msgstr "Silencio al inicio"
+msgstr "Silenciar al entrar"
 
 #: helpers/analyticsHelper.php:377 public/partials/parts/login-form.php:33
 msgid "Name"
@@ -1709,7 +1709,7 @@ msgstr "No"
 
 #: admin/class-plugnmeet-admin.php:753
 msgid "No id was sent"
-msgstr "No se envió ningún id"
+msgstr "No se proporcionó ningún ID."
 
 #: public/class-plugnmeet-public.php:433
 msgid "No recordings found"
@@ -1717,11 +1717,11 @@ msgstr "No se han encontrado grabaciones"
 
 #: public/class-plugnmeet-public.php:365
 msgid "no room found"
-msgstr "no se encontró sala"
+msgstr "No se encontró la sala."
 
 #: admin/class-plugnmeet-rooms-list-table.php:64
 msgid "No rooms found."
-msgstr "No se ha encontrado ninguna sala."
+msgstr "No se encontraron salas."
 
 #: admin/class-plugnmeet-admin.php:204
 msgid "No users found."
@@ -1771,7 +1771,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:24
 msgid "Only allow moderators to use their webcams."
-msgstr "Solo permite que los moderadores usen sus webcams."
+msgstr "Permitir que solo los moderadores utilicen sus cámaras web."
 
 #: helpers/aiSummaryHelper.php:369
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:330
@@ -1878,7 +1878,7 @@ msgstr ""
 #: admin/partials/plugnmeet-admin-edit-room.php:72
 #: admin/partials/plugnmeet-admin-edit-room.php:421
 msgid "Permission"
-msgstr "Permisos"
+msgstr "Permiso"
 
 #: helpers/aiSummaryHelper.php:532
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:200
@@ -1891,7 +1891,7 @@ msgstr "Reproducir"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:242
 msgid "Play external videos in sync for everyone."
-msgstr "Reproduce vídeos externos sincronizados para todos."
+msgstr "Reproducir vídeos externos sincronizados para todos los participantes."
 
 #: helpers/ajaxHelper.php:489
 msgid "Please enter your name to join the meeting."
@@ -1932,11 +1932,11 @@ msgstr "Encuestas"
 
 #: helpers/analyticsHelper.php:410
 msgid "Poor"
-msgstr "Pobre"
+msgstr "Deficiente"
 
 #: public/partials/parts/recordings.php:39
 msgid "Pre"
-msgstr "Pre"
+msgstr "Anterior"
 
 #: helpers/plugnmeet-help-texts.php:204
 msgid "Pre-filled maximum AI session duration in minutes for new rooms (applies to session, audio, and avatar)."
@@ -2042,7 +2042,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:44
 msgid "Record Id"
-msgstr "ID"
+msgstr "ID del registro"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:123
 msgid "Record on the server or locally."
@@ -2059,7 +2059,7 @@ msgstr "Fecha de grabación"
 
 #: helpers/analyticsHelper.php:364
 msgid "Recording Status Count"
-msgstr "Recuento de estado de grabación"
+msgstr "Número de inicios de grabación"
 
 #: admin/class-plugnmeet-admin.php:251
 #: admin/class-plugnmeet-rooms-list-table.php:110
@@ -2073,11 +2073,11 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:631
 msgid "Redirecting you to the meeting..."
-msgstr "Redirigiéndote a la reunión..."
+msgstr "Redirigiendo a la reunión…"
 
 #: public/class-plugnmeet-public.php:97
 msgid "Redirecting..."
-msgstr "Redirigiendo..."
+msgstr "Redirigiendo…"
 
 #: helpers/helper.php:291 admin/class-plugnmeet-admin.php:187
 msgid "Remove"
@@ -2097,11 +2097,11 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:84
 msgid "Require <br/> Password"
-msgstr "Contraseña obligatoria"
+msgstr "Exigir una <br/> contraseña"
 
 #: helpers/plugnmeet-help-texts.php:166
 msgid "Require users with this role to enter a password before joining, depending on their join mode."
-msgstr "Exigir a los usuarios con este rol introducir una contraseña antes de unirse, dependiendo de su modo de unirse."
+msgstr "Exigir a los usuarios de este rol que introduzcan una contraseña antes de acceder, según su modalidad de acceso."
 
 #: helpers/helper.php:1520
 msgid "Required milestones (one per line)"
@@ -2128,7 +2128,7 @@ msgstr "Análisis de la sala"
 
 #: helpers/analyticsHelper.php:359
 msgid "Room Creation Time"
-msgstr "Tiempo de creación de la sala"
+msgstr "Hora de creación de la sala"
 
 #: admin/class-plugnmeet-admin.php:773
 msgid "Room deleted successfully"
@@ -2153,15 +2153,15 @@ msgstr "Hora de finalización de la sala"
 #: admin/partials/plugnmeet-admin-edit-room.php:57
 #: admin/partials/plugnmeet-admin-edit-room.php:96
 msgid "Room features"
-msgstr "Características de la sala"
+msgstr "Funciones de la sala"
 
 #: admin/class-plugnmeet-settings-page.php:427
 msgid "Room Host Page"
-msgstr "Página de anfitrión de la sala"
+msgstr "Página de la sala"
 
 #: helpers/analyticsHelper.php:357 admin/class-plugnmeet-room-page.php:200
 msgid "Room ID"
-msgstr "ID de sala"
+msgstr "ID de la sala"
 
 #: admin/class-plugnmeet-rooms-list-table.php:90
 #: admin/partials/form-parts/basic.php:29
@@ -2170,15 +2170,15 @@ msgstr "ID de la sala"
 
 #: public/class-plugnmeet-public.php:191
 msgid "room Id is missing"
-msgstr "Falta el Id de la sala"
+msgstr "Falta el ID de la sala"
 
 #: public/class-plugnmeet-public.php:348
 msgid "Room ID not provided for the shortcode."
-msgstr "No se proporcionó el ID de la sala para el shortcode"
+msgstr "No se indicó el ID de la sala para el shortcode."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:82
 msgid "Room identity, passwords and welcome message."
-msgstr "Identidad de la sala, contraseñas y mensaje de bienvenida."
+msgstr "ID, contraseñas y mensaje de bienvenida de la sala."
 
 #: helpers/analyticsHelper.php:176
 msgid "Room Info"
@@ -2190,7 +2190,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:436
 msgid "Room Slug Path"
-msgstr "Ruta del slug de la sala"
+msgstr "Prefijo de la URL de la sala"
 
 #: helpers/helper.php:2260
 msgid "Room Status"
@@ -2213,7 +2213,7 @@ msgstr "Salas"
 
 #: helpers/analyticsHelper.php:365
 msgid "RTMP Status Count"
-msgstr "Recuento de estado RTMP"
+msgstr "Número de inicios de transmisión RTMP"
 
 #: helpers/aiSummaryHelper.php:338
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:88
@@ -2235,7 +2235,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:396
 msgid "Screen Share Status Changes"
-msgstr "Cambios en el estado de la compartición de pantalla"
+msgstr "Número de veces que se compartió la pantalla"
 
 #: admin/class-plugnmeet-settings-page.php:385
 msgid "Screen Sharing Resolution"
@@ -2315,7 +2315,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:148
 msgid "Set this value to limit how many users can join the session at the same time. Set it to 0 to allow unlimited participants. This value cannot be changed after the session has started — the new limit will apply from the next session, or you can end the current session to apply it immediately."
-msgstr "Establece este valor para limitar cuántos usuarios pueden unirse a la sesión al mismo tiempo. Ponlo en 0 para permitir participantes ilimitados. Este valor no puede cambiarse después de que la sesión haya comenzado: el nuevo límite se aplicará a partir de la siguiente sesión, o puedes terminar la sesión actual para aplicarlo inmediatamente."
+msgstr "Establezca este valor para limitar el número de usuarios que pueden participar simultáneamente en la sesión. Introduzca 0 para permitir un número ilimitado de participantes. Este valor no se puede modificar una vez iniciada la sesión. El nuevo límite se aplicará a partir de la siguiente sesión; si desea aplicarlo de inmediato, puede finalizar la sesión actual."
 
 #: admin/class-plugnmeet-settings-page.php:244
 msgid "Setting saved"
@@ -2347,7 +2347,7 @@ msgstr "Mostrar artefactos"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:259
 msgid "Show external content inside the session."
-msgstr "Muestra contenido externo dentro de la sesión."
+msgstr "Mostrar contenido externo durante la sesión."
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:29
 msgid "Show recordings"
@@ -2389,7 +2389,7 @@ msgstr "Uso de los servicios de voz"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:225
 msgid "Split participants into sub-rooms."
-msgstr "Divide a los participantes en subsalas."
+msgstr "Dividir a los participantes en salas para grupos."
 
 #: helpers/helper.php:1356
 msgid "Spoken language"
@@ -2412,7 +2412,7 @@ msgstr "Estado"
 
 #: admin/class-plugnmeet-settings-page.php:418
 msgid "Stop mic track on mute"
-msgstr "Detener el micrófono al silenciar"
+msgstr "Detener la pista del micrófono al silenciarlo"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:276
 msgid "Stream the session to external platforms."
@@ -2482,7 +2482,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:388
 msgid "Talked Count"
-msgstr "Conteo de intervenciones"
+msgstr "Número de intervenciones"
 
 #: helpers/analyticsHelper.php:389
 msgid "Talked Duration"
@@ -2490,11 +2490,11 @@ msgstr "Tiempo de habla"
 
 #: helpers/plugnmeet-help-texts.php:44
 msgid "The absolute master switch for all chat functions. If disabled, the entire chat area is removed for everyone, including moderators. No public or private chat will be possible."
-msgstr "El interruptor maestro absoluto para todas las funciones del chat. Si se desactiva, se elimina toda la zona de chat para todos, incluidos los moderadores. No será posible ningún chat público o privado."
+msgstr "Interruptor general de todas las funciones del chat. Si se desactiva, el área de chat desaparece para todos, incluidos los moderadores. No se podrá utilizar el chat público ni el privado."
 
 #: helpers/plugnmeet-help-texts.php:155 helpers/plugnmeet-help-texts.php:191
 msgid "The accent color used for secondary UI elements."
-msgstr "El color de acento usado para los elementos secundarios de la interfaz."
+msgstr "Color de acento utilizado en los elementos secundarios de la interfaz."
 
 #: admin/class-plugnmeet-admin.php:651
 msgid "The AI agent needs a topic. Please fill in the session topic."
@@ -2526,7 +2526,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:174
 msgid "The API secret provided by your PlugNmeet server used for secure authentication."
-msgstr "El secreto de la API proporcionado por tu servidor PlugNmeet se utiliza para la autenticación segura."
+msgstr "El secreto de la API que proporciona el servidor PlugNmeet se utiliza para la autenticación segura."
 
 #: helpers/plugnmeet-help-texts.php:182
 msgid "The audio quality profile optimized for the session."
@@ -2538,11 +2538,11 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:172
 msgid "The base URL of your PlugNmeet server (e.g., https://pnm.example.com)."
-msgstr "La URL base de tu servidor PlugNmeet (por ejemplo, https://pnm.example.com)."
+msgstr "URL base del servidor PlugNmeet (por ejemplo, https://pnm.example.com)."
 
 #: helpers/plugnmeet-help-texts.php:179
 msgid "The encoding standard for video transmission. VP8 is the default and offers the widest browser compatibility. VP9 offers a superior balance of video quality, CPU efficiency and low latency, and automatically falls back to VP8 on older browsers. <strong>Warning:</strong> Advanced codecs like AV1 require modern browser support; ensure your users are on compatible setups if you deviate from the default."
-msgstr "El estándar de codificación para la transmisión de vídeo. VP8 es el predeterminado y ofrece la mayor compatibilidad con navegadores. VP9 ofrece un equilibrio superior entre calidad de vídeo, eficiencia de CPU y baja latencia, y automáticamente vuelve a VP8 en navegadores antiguos. <strong>Advertencia:</strong> Códecs avanzados como AV1 requieren soporte moderno para navegadores; asegúrate de que tus usuarios estén en configuraciones compatibles si te desvías de la predeterminada."
+msgstr "Estándar de codificación para la transmisión de vídeo. VP8 es la opción predeterminada y ofrece la mayor compatibilidad con los navegadores. VP9 proporciona un equilibrio superior entre calidad de vídeo, eficiencia de la CPU y baja latencia, y recurre automáticamente a VP8 en navegadores antiguos. <strong>Advertencia:</strong> Los códecs avanzados, como AV1, requieren compatibilidad con navegadores modernos. Si cambia la opción predeterminada, compruebe que los usuarios dispongan de configuraciones compatibles."
 
 #: helpers/plugnmeet-help-texts.php:230
 msgid "The endpoint URL of MCP server %d."
@@ -2550,7 +2550,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:188
 msgid "The first part of every room link. The default plugnmeet/room gives links like yoursite.com/plugnmeet/room/room-id; you can change it to any word you prefer, e.g. meetings. After changing it, go to Settings > Permalinks and simply click \"Save Changes\"."
-msgstr "La primera parte de cada enlace de sala. El plugnmeet/room por defecto da enlaces como yoursite.com/plugnmeet/room/room-id; puedes cambiarlo a cualquier palabra que prefieras, por ejemplo, meetings. Después de cambiarlo, ve a Configuración > Permalinks y simplemente haz clic en \"Guardar cambios\"."
+msgstr "Es el primer segmento de cada enlace a una sala. De forma predeterminada, el prefijo es plugnmeet/room y genera enlaces como yoursite.com/plugnmeet/room/room-id. Puede sustituirlo por otra palabra, por ejemplo, meetings. Después, vaya a Ajustes > Enlaces permanentes y haga clic en «Guardar cambios»."
 
 #: helpers/plugnmeet-help-texts.php:205
 msgid "The highest AI session duration in minutes that a room can set (maximum 120)."
@@ -2574,15 +2574,15 @@ msgstr "El elemento fue eliminado con éxito."
 
 #: helpers/plugnmeet-help-texts.php:198
 msgid "The main color of the selected frontend design: the Join button, accents and focus rings on the room page. Leave blank to use the design's default."
-msgstr "El color principal del diseño de la interfaz seleccionado: el botón de unirse, los acentos y los anillos de enfoque en la página de la sala. Deja en blanco para usar el diseño por defecto."
+msgstr "Color principal del diseño de interfaz seleccionado: botón Unirse, detalles destacados e indicadores de enfoque en la página de la sala. Deje el campo en blanco para utilizar el color predeterminado del diseño."
 
 #: helpers/plugnmeet-help-texts.php:90
 msgid "The master switch for all AI-powered capabilities. If disabled, specific features like AI Chat and Meeting Summarization will be hidden, even if Insights is active."
-msgstr "El interruptor maestro para todas las capacidades impulsadas por IA. Si se desactiva, funciones específicas como el chat de IA y la resumen de reuniones quedarán ocultas, incluso si Insights está activo."
+msgstr "Interruptor general de todas las funciones de IA. Si se desactiva, se ocultan funciones como el chat de IA y los resúmenes de reuniones, aunque Insights esté activado."
 
 #: helpers/plugnmeet-help-texts.php:62
 msgid "The maximum number of sub-rooms a moderator can create within a single session."
-msgstr "El número máximo de subsalas que un moderador puede crear en una sola sesión."
+msgstr "Número máximo de salas para grupos que puede crear un moderador en una sesión."
 
 #: helpers/ajaxHelper.php:563
 msgid "The meeting has not started yet. Please wait for a moderator to begin the session."
@@ -2610,19 +2610,19 @@ msgstr "El nombre utilizado para el encabezado de la reunión. Ayuda a los parti
 
 #: helpers/plugnmeet-help-texts.php:187
 msgid "The page a room link opens on. By default the room opens inside your theme's normal layout; for a clean, distraction-free meeting view, create an empty page (Pages > Add New) and select it here. After changing, go to Settings > Permalinks and simply click \"Save Changes\"."
-msgstr "La página en la que se abre un enlace de sala. Por defecto, la sala se abre dentro del diseño normal de tu tema; para una vista de reunión limpia y sin distracciones, crea una página vacía (Páginas > Añadir Nuevas) y seleccionala aquí. Después de cambiar, ve a Configuración > Permalinks y simplemente haz clic en \"Guardar cambios\"."
+msgstr "Página en la que se abre el enlace de una sala. De forma predeterminada, la sala se muestra con el diseño habitual del tema. Para obtener una vista de reunión sencilla y sin distracciones, cree una página vacía (Páginas > Añadir nueva) y selecciónela aquí. Después, vaya a Ajustes > Enlaces permanentes y haga clic en «Guardar cambios»."
 
 #: helpers/plugnmeet-help-texts.php:145
 msgid "The password required to join this room as a moderator. It is auto-generated when the room is created and can be replaced."
-msgstr "La contraseña requerida para unirse a esta sala como moderador. Se genera automáticamente cuando se crea la sala y puede ser reemplazada."
+msgstr "Contraseña necesaria para acceder a la sala como moderador. Se genera automáticamente al crear la sala y se puede sustituir."
 
 #: helpers/plugnmeet-help-texts.php:146
 msgid "The password required to join this room as an attendee. It is auto-generated when the room is created and can be replaced."
-msgstr "La contraseña necesaria para unirse a esta sala como asistente. Se genera automáticamente cuando se crea la sala y puede ser reemplazada."
+msgstr "Contraseña necesaria para acceder a la sala como participante. Se genera automáticamente al crear la sala y se puede sustituir."
 
 #: helpers/ajaxHelper.php:692
 msgid "The password you entered is incorrect. Please try again."
-msgstr "La contraseña es incorrecta. Por favor, inténtelo de nuevo."
+msgstr "La contraseña introducida no es correcta. Inténtelo de nuevo."
 
 #: helpers/plugnmeet-help-texts.php:156 helpers/plugnmeet-help-texts.php:192
 msgid "The primary background color of the interface."
@@ -2630,15 +2630,15 @@ msgstr "El color de fondo principal de la interfaz."
 
 #: helpers/plugnmeet-help-texts.php:40
 msgid "The primary master switch for all broadcasting features. If disabled, all other broadcasting options will be disabled."
-msgstr "El interruptor principal maestro para todas las funciones de radiodifusión. Si está desactivado, todas las demás opciones de emisión estarán deshabilitadas."
+msgstr "Interruptor general de todas las funciones de retransmisión. Si se desactiva, también se desactivan las demás opciones de retransmisión."
 
 #: helpers/plugnmeet-help-texts.php:85
 msgid "The primary master switch for all data-driven features. If disabled, all sub-options, including Transcription, AI Assistant, and Meeting Reports, will be completely unavailable."
-msgstr "El interruptor principal maestro para todas las funciones basadas en datos. Si se desactiva, todas las subopciones, incluyendo Transcripción, Asistente de IA y Informes de Reuniones, estarán completamente indisponibles."
+msgstr "Interruptor general de todas las funciones basadas en datos. Si se desactiva, dejarán de estar disponibles todas las opciones relacionadas, incluida la transcripción, el asistente de IA y los informes de reunión."
 
 #: helpers/plugnmeet-help-texts.php:34
 msgid "The primary master switch for all recording features. If disabled, both cloud and local recording options will be hidden from moderators."
-msgstr "El interruptor principal maestro para todas las funciones de grabación. Si está desactivado, tanto las opciones de grabación en la nube como las locales estarán ocultas para los moderadores."
+msgstr "Interruptor general de todas las funciones de grabación. Si se desactiva, las opciones de grabación en la nube y local se ocultan a los moderadores."
 
 #: helpers/plugnmeet-help-texts.php:217
 msgid "The provider used for bring-your-own-key requests."
@@ -2654,7 +2654,7 @@ msgstr "La grabación fue eliminada con éxito."
 
 #: helpers/ajaxHelper.php:462
 msgid "The recordings are being merged. This may take a few moments."
-msgstr "Las grabaciones se están fusionando. Esto puede tardar unos momentos."
+msgstr "Las grabaciones se están fusionando. Esta operación puede tardar unos instantes."
 
 #: admin/class-plugnmeet-admin.php:696
 msgid "The required activity count must be between 0 and 20."
@@ -2662,19 +2662,19 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:504 helpers/ajaxHelper.php:655
 msgid "The room you are trying to join does not exist."
-msgstr "La sala a la que intentas unirte no existe."
+msgstr "La sala a la que intenta acceder no existe."
 
 #: helpers/plugnmeet-help-texts.php:199
 msgid "The secondary color of the selected frontend design: soft backgrounds and the recordings table header. Leave blank to use the design's default."
-msgstr "El color secundario del diseño frontal seleccionado: fondos suaves y la cabecera de la tabla de grabaciones. Deja en blanco para usar el diseño por defecto."
+msgstr "Color secundario del diseño de interfaz seleccionado: fondos suaves y cabecera de la tabla de grabaciones. Deje el campo en blanco para utilizar el color predeterminado del diseño."
 
 #: helpers/plugnmeet-help-texts.php:173
 msgid "The unique API key provided by your PlugNmeet server."
-msgstr "La clave API única proporcionada por tu servidor PlugNmeet."
+msgstr "Clave de API única proporcionada por el servidor PlugNmeet."
 
 #: helpers/plugnmeet-help-texts.php:142
 msgid "The unique ID of this room and everything tied to it. The SDK uses this ID to create the room, and recordings, artifacts and other room data will always be linked to it. It is generated automatically and cannot be changed. The second field shows the WordPress shortcode you can paste into any post or page to embed this room."
-msgstr "El ID único de esta sala y todo lo relacionado con ella. El SDK usa este ID para crear la habitación, y las grabaciones, artefactos y otros datos de la sala siempre estarán vinculados a ella. Se genera automáticamente y no puede cambiarse. El segundo campo muestra el código corto de WordPress que puedes pegar en cualquier publicación o página para incrustar esta sala."
+msgstr "ID único de esta sala y de todos los datos asociados. El SDK utiliza este ID para crear la sala; las grabaciones, los artefactos y los demás datos de la sala siempre quedan vinculados a él. Se genera automáticamente y no se puede modificar. El segundo campo muestra el shortcode de WordPress que puede insertar en cualquier entrada o página para integrar esta sala."
 
 #: helpers/helper.php:1510
 msgid "The whiteboard and notepad give the agent extra tools. Each enabled tool is sent to the model on every turn, so turning off the ones you do not need keeps sessions faster and cheaper."
@@ -2686,7 +2686,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:461
 msgid "Theme default (no plugin CSS)"
-msgstr "Tema por defecto (sin plugin, CSS)"
+msgstr "Tema predeterminado (sin CSS del plugin)"
 
 #: public/partials/parts/login-form.php:28
 msgid "This AI session is restricted to selected registered users. Please log in to your account to start the session."
@@ -2702,11 +2702,11 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:58
 msgid "This message is shown to users while they are waiting to be admitted to the room. Use it to share instructions, expectations, or helpful information before the session starts."
-msgstr "Este mensaje se muestra a los usuarios mientras esperan ser admitidos en la sala. Úsalo para compartir instrucciones, expectativas o información útil antes de que comience la sesión."
+msgstr "Este mensaje se muestra a los usuarios mientras esperan a que se les admita en la sala. Utilícelo para compartir instrucciones u otra información útil antes de que comience la sesión."
 
 #: helpers/ajaxHelper.php:507 helpers/ajaxHelper.php:659
 msgid "This room is not currently active. Please contact the administrator."
-msgstr "Esta sala no está activa en este momento. Por favor, contacte al administrador."
+msgstr "Esta sala no está activa en este momento. Póngase en contacto con el administrador."
 
 #: helpers/aiSummaryHelper.php:581
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:176
@@ -2752,7 +2752,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-admin.php:152
 msgid "Total artifacts"
-msgstr "Artefactos totales"
+msgstr "Número total de artefactos"
 
 #: helpers/aiSummaryHelper.php:343
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:29
@@ -2761,7 +2761,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:362
 msgid "Total Participants"
-msgstr "Total de participantes"
+msgstr "Número total de participantes"
 
 #: admin/class-plugnmeet-admin.php:129
 msgid "Total recordings"
@@ -2804,7 +2804,7 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:51
 msgid "Unlocks an interactive drawing space for the session. Use it for sketching diagrams, solving math problems visually, or letting participants annotate shared content."
-msgstr "Desbloquea un espacio de dibujo interactivo para la sesión. Úsalo para dibujar diagramas, resolver problemas matemáticos visualmente o permitir que los participantes anoten contenido compartido."
+msgstr "Habilita un espacio de dibujo interactivo para la sesión. Permite crear diagramas, resolver problemas matemáticos de forma visual y añadir anotaciones al contenido compartido."
 
 #: helpers/helper.php:2255 admin/class-plugnmeet-rooms-list-table.php:77
 msgid "Unpublished"
@@ -2824,7 +2824,7 @@ msgstr "Cliente actualizado correctamente"
 
 #: helpers/plugnmeet-help-texts.php:158 helpers/plugnmeet-help-texts.php:184
 msgid "Upload your logo to the meeting room. If left blank, the default PlugNmeet logo will be used."
-msgstr "Sube tu logo a la sala de reuniones. Si se deja en blanco, se usará el logo predeterminado de PlugNmeet."
+msgstr "Suba su logotipo a la sala de reuniones. Si el campo queda en blanco, se utilizará el logotipo predeterminado de PlugNmeet."
 
 #: admin/class-plugnmeet-settings-page.php:184
 #: admin/partials/form-parts/design.php:64
@@ -2901,7 +2901,7 @@ msgstr "Códec de vídeo"
 
 #: admin/class-plugnmeet-admin.php:150
 msgid "View"
-msgstr "Vista"
+msgstr "Ver"
 
 #: helpers/helper.php:1377
 msgid "Voice"
@@ -2913,7 +2913,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:393
 msgid "Voted Poll Count"
-msgstr "Recuento de votos"
+msgstr "Número de votos emitidos"
 
 #: helpers/aiSummaryHelper.php:491
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:121
@@ -2935,28 +2935,28 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:319
 msgid "We couldn't find the item you're trying to delete. Please try again."
-msgstr "No pudimos encontrar el elemento que intentas eliminar. Por favor, inténtalo de nuevo."
+msgstr "No se ha encontrado el elemento que desea eliminar. Vuelva a intentarlo."
 
 #: helpers/ajaxHelper.php:209 helpers/ajaxHelper.php:247
 #: helpers/ajaxHelper.php:285
 msgid "We couldn't find the item you're trying to download. Please try again."
-msgstr "No hemos encontrado el artículo que intentas descargar. Por favor, inténtalo de nuevo."
+msgstr "No se ha encontrado el elemento que desea descargar. Vuelva a intentarlo."
 
 #: helpers/ajaxHelper.php:397
 msgid "We couldn't find the recording you're trying to delete. Please try again."
-msgstr "No pudimos encontrar la grabación que intentas borrar. Por favor, inténtalo de nuevo."
+msgstr "No se ha encontrado la grabación que desea eliminar. Vuelva a intentarlo."
 
 #: helpers/ajaxHelper.php:361
 msgid "We couldn't find the recording you're trying to download. Please try again."
-msgstr "No hemos encontrado la grabación que intentas descargar. Por favor, inténtalo de nuevo."
+msgstr "No se ha encontrado la grabación que desea descargar. Vuelva a intentarlo."
 
 #: helpers/ajaxHelper.php:95 helpers/ajaxHelper.php:142
 msgid "We couldn't find the room you're looking for. Please check the link and try again."
-msgstr "No hemos encontrado la sala que buscas. Por favor, revisa el enlace e inténtalo de nuevo."
+msgstr "No se ha encontrado la sala que busca. Compruebe el enlace y vuelva a intentarlo."
 
 #: helpers/ajaxHelper.php:484
 msgid "We couldn't find the room you're trying to join. Please check the link and try again."
-msgstr "No hemos encontrado la sala a la que intentas unirte. Por favor, revisa el enlace e inténtalo de nuevo."
+msgstr "No se ha encontrado la sala a la que intenta acceder. Compruebe el enlace y vuelva a intentarlo."
 
 #: admin/class-plugnmeet-rooms-list-table.php:133
 msgid "Web Conference"
@@ -2968,7 +2968,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:391
 msgid "Webcam Enabled Duration"
-msgstr "Duración de la cámara web activada"
+msgstr "Tiempo con la cámara web activada"
 
 #: admin/class-plugnmeet-settings-page.php:372
 msgid "Webcam Resolution"
@@ -2976,11 +2976,11 @@ msgstr "Resolución de la cámara web"
 
 #: helpers/analyticsHelper.php:390
 msgid "Webcam Status Changes"
-msgstr "Cambios en el estado de la cámara web"
+msgstr "Número de activaciones de la cámara web"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:97
 msgid "Webcams, screen sharing and more."
-msgstr "Webcams, compartición de pantalla y más."
+msgstr "Cámaras web, uso compartido de pantalla y mucho más."
 
 #: admin/partials/form-parts/basic.php:68
 msgid "Welcome Message"
@@ -2988,7 +2988,7 @@ msgstr "Mensaje de bienvenida"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:384
 msgid "What participants can do when they join."
-msgstr "Qué pueden hacer los participantes cuando se unen."
+msgstr "Funciones disponibles para los participantes al acceder a la sala."
 
 #: helpers/plugnmeet-help-texts.php:102
 msgid "What this AI session is about, in 200 characters or less. The agent uses it to keep the conversation on topic and to remind participants what the session is for."
@@ -3005,15 +3005,15 @@ msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:183
 msgid "When enabled, the microphone track is fully stopped while muted instead of just being silenced, so no audio data is sent while muted."
-msgstr "Cuando está activada, la pista del micrófono se detiene completamente mientras está silenciada en lugar de simplemente silenciarla, por lo que no se envía ningún dato de audio mientras está silenciada."
+msgstr "Al activar esta opción, la pista de audio del micrófono se detiene por completo al silenciarlo, en lugar de limitarse a silenciar el sonido. Así no se transmiten datos de audio mientras el micrófono está silenciado."
 
 #: helpers/plugnmeet-help-texts.php:26
 msgid "When enabled, the session will not start and no one can join until a moderator joins first. Participants will remain on the page and will not enter the room or a waiting area. This is different from the Waiting Room option, where users can still join and wait."
-msgstr "Cuando está habilitada, la sesión no comenzará y nadie podrá unirse hasta que un moderador se una primero. Los participantes permanecerán en la página y no entrarán en la sala ni en la sala de espera. Esto es diferente de la opción de Sala de Espera, donde los usuarios pueden seguir participando y esperando."
+msgstr "Al activar esta opción, la sesión no comenzará hasta que se una un moderador; nadie más podrá acceder antes. Los participantes permanecerán en la página, sin entrar en la sala ni en una zona de espera. A diferencia de la sala de espera, esta opción no permite acceder a la sesión para esperar."
 
 #: helpers/plugnmeet-help-texts.php:31
 msgid "When enabled, the system creates a new ID for each join so the same user can join from multiple devices, for example from a tablet to draw on the whiteboard while using a PC for the camera and microphone. When disabled, the system uses the WordPress user ID for logged-in users and auto-generates an ID based on the session ID for users who are not logged in. It is recommended to keep this off so duplicate joins are prevented."
-msgstr "Cuando está habilitado, el sistema crea un nuevo ID para cada unión, de modo que el mismo usuario pueda unirse desde varios dispositivos, por ejemplo desde una tableta para dibujar en la pizarra mientras usa un PC para la cámara y el micrófono. Cuando está desactivado, el sistema utiliza el ID de usuario de WordPress para los usuarios iniciados sesión y genera automáticamente un ID basado en el ID de sesión para los usuarios que no están conectados. Se recomienda mantener esto desactivado para evitar duplicados de unirse."
+msgstr "Al activar esta opción, el sistema genera un ID nuevo cada vez que alguien accede. Así, una misma persona puede participar desde varios dispositivos; por ejemplo, puede usar una tableta para dibujar en la pizarra y un ordenador para la cámara y el micrófono. Si se desactiva, el sistema utiliza el ID de usuario de WordPress para quienes hayan iniciado sesión y genera automáticamente un ID basado en el ID de sesión para quienes no lo hayan hecho. Se recomienda mantener esta opción desactivada para evitar accesos duplicados."
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:317
 msgid "Where the session stopped"
@@ -3030,15 +3030,15 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:394
 msgid "Whiteboard Annotated Count"
-msgstr "Veces que se anotó la pizarra blanca"
+msgstr "Número de anotaciones en la pizarra"
 
 #: helpers/analyticsHelper.php:262
 msgid "Whiteboard Files"
-msgstr "Archivos de pizarra blanca"
+msgstr "Archivos de la pizarra"
 
 #: helpers/analyticsHelper.php:395
 msgid "Whiteboard Files Count"
-msgstr "Recuento de archivos de pizarra blanca"
+msgstr "Número de archivos de la pizarra"
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:263
 msgid "Workspace activity"
@@ -3082,21 +3082,21 @@ msgstr ""
 
 #: helpers/ajaxHelper.php:647 helpers/ajaxHelper.php:682
 msgid "You do not have permission to join this room."
-msgstr "No tienes permiso para entrar en esta sala."
+msgstr "No tiene permiso para unirse a esta sala."
 
 #: helpers/ajaxHelper.php:214 helpers/ajaxHelper.php:252
 #: helpers/ajaxHelper.php:290 helpers/ajaxHelper.php:324
 #: helpers/ajaxHelper.php:439
 msgid "You do not have permission to perform this action."
-msgstr "No tienes permiso para realizar esta acción."
+msgstr "No tiene permiso para realizar esta acción."
 
 #: helpers/ajaxHelper.php:147
 msgid "You do not have permission to view this page."
-msgstr "No tienes permiso para ver esta página."
+msgstr "No tiene permiso para ver esta página."
 
 #: helpers/ajaxHelper.php:434
 msgid "You must select at least two recordings to merge."
-msgstr "Debes seleccionar al menos dos grabaciones para fusionar."
+msgstr "Debe seleccionar al menos dos grabaciones para fusionarlas."
 
 #: helpers/ajaxHelper.php:540
 msgid "Your account is not on the allowed participant list for this AI session."
@@ -3109,7 +3109,7 @@ msgstr ""
 #: helpers/ajaxHelper.php:424 helpers/ajaxHelper.php:471
 #: helpers/ajaxHelper.php:755
 msgid "Your session has expired. Please refresh the page and try again."
-msgstr "Tu sesión ha expirado. Por favor, actualiza la página e inténtalo de nuevo."
+msgstr "Su sesión ha caducado. Actualice la página y vuelva a intentarlo."
 
 #: admin/class-plugnmeet-admin.php:597
 msgid "Your uploads folder is not reachable at a public https:// URL on port 443, so uploaded knowledge files cannot be downloaded by the plugNmeet server. Use public https knowledge URLs instead."

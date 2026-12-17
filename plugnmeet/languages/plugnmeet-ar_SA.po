@@ -94,7 +94,7 @@ msgstr ""
 
 #: public/partials/parts/recordings.php:28
 msgid "Action"
-msgstr "الحدث"
+msgstr "الإجراء"
 
 #: helpers/helper.php:757
 msgid "Activate waiting room"
@@ -116,7 +116,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-rooms.php:23
 msgid "Add New"
-msgstr "إضافة جديد"
+msgstr "إضافة غرفة جديدة"
 
 #: helpers/helper.php:388
 msgid "Admin only webcams"
@@ -235,11 +235,11 @@ msgstr "السماح بالتسجيل السحابي"
 
 #: helpers/helper.php:848
 msgid "Allow create ingress"
-msgstr "السماح بإنشاء دخول"
+msgstr "السماح بإنشاء Ingress"
 
 #: admin/partials/form-parts/permission.php:88
 msgid "Allow Delete <br/>Recordings"
-msgstr "السماح بالحذف <br/>التسجيلات"
+msgstr "السماح بحذف <br/>التسجيلات"
 
 #: helpers/helper.php:821
 msgid "Allow Display External Link"
@@ -247,7 +247,7 @@ msgstr "السماح بعرض الرابط الخارجي"
 
 #: admin/partials/form-parts/permission.php:87
 msgid "Allow Download <br/>Recordings"
-msgstr "السماح بالتنزيل <br/>التسجيلات"
+msgstr "السماح بتنزيل <br/>التسجيلات"
 
 #: helpers/helper.php:592
 msgid "Allow External Broadcasting Features"
@@ -299,7 +299,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:86
 msgid "Allow Play <br/>Recordings"
-msgstr "السماح باللعب <br/>التسجيلات"
+msgstr "السماح بتشغيل <br/>التسجيلات"
 
 #: helpers/helper.php:875 helpers/helper.php:1414
 msgid "Allow polls"
@@ -347,7 +347,7 @@ msgstr "السماح بالنسخ"
 
 #: helpers/helper.php:1062
 msgid "Allow translation feature"
-msgstr "ميزة السماح بالترجمة"
+msgstr "السماح باستخدام ميزة الترجمة"
 
 #: helpers/plugnmeet-help-texts.php:170
 msgid "Allow users with this role to delete this room's recordings. Not applicable for guests."
@@ -367,7 +367,7 @@ msgstr ""
 
 #: admin/partials/form-parts/permission.php:85
 msgid "Allow View <br/>Recordings"
-msgstr "السماح بالعرض <br/>التسجيلات"
+msgstr "السماح بمشاهدة <br/>التسجيلات"
 
 #: helpers/helper.php:418
 msgid "Allow view other users list"
@@ -440,11 +440,11 @@ msgstr "أي نص يدخل هنا سيظهر كأول رسالة في الدرد
 #: public/class-plugnmeet-public.php:434 admin/class-plugnmeet-admin.php:126
 #: admin/class-plugnmeet-admin.php:198
 msgid "Are you sure to delete?"
-msgstr "هل أنت متأكد من حذف؟"
+msgstr "هل ترغب بالتأكيد في الحذف؟"
 
 #: admin/class-plugnmeet-admin.php:151
 msgid "Are you sure you want to delete this artifact?"
-msgstr "هل أنت متأكد أنك تريد حذف هذه القطعة الأثرية؟"
+msgstr "هل ترغب بالتأكيد في حذف هذا المُخرج؟"
 
 #: admin/partials/plugnmeet-admin-display-recordings.php:73
 msgid "Are you sure you want to merge the following recordings in this order?"
@@ -452,17 +452,17 @@ msgstr "هل أنت متأكد من رغبتك في دمج التسجيلات ا
 
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:20
 msgid "Artifact Details"
-msgstr "تفاصيل القطع الأثرية"
+msgstr "تفاصيل المُخرج"
 
 #: admin/class-plugnmeet-room-page.php:199
 #: admin/partials/plugnmeet-admin-display-artifacts.php:37
 msgid "Artifact ID"
-msgstr "معرف القطع الأثرية"
+msgstr "معرّف المُخرج"
 
 #: admin/class-plugnmeet-admin.php:261
 #: admin/class-plugnmeet-rooms-list-table.php:109
 msgid "Artifacts"
-msgstr "القطع الأثرية"
+msgstr "مخرجات الجلسة"
 
 #: admin/class-plugnmeet-admin.php:444
 msgid "attendee & moderator password can't be same"
@@ -539,7 +539,7 @@ msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:24
 msgid "Back to Artifacts"
-msgstr "العودة إلى القطع الأثرية"
+msgstr "العودة إلى مخرجات الجلسة"
 
 #: admin/class-plugnmeet-settings-page.php:525
 #: admin/partials/form-parts/design.php:47
@@ -565,7 +565,7 @@ msgstr "صورة الخلفية"
 
 #: helpers/plugnmeet-help-texts.php:157 helpers/plugnmeet-help-texts.php:193
 msgid "Background wallpaper. For best results, use a 1920x1080 image."
-msgstr "خلفية خلفية. للحصول على أفضل النتائج، استخدم صورة بدقة 1920x1080."
+msgstr "صورة الخلفية. للحصول على أفضل النتائج، يُرجى استخدام صورة بأبعاد 1920 × 1080 بكسل."
 
 #: helpers/plugnmeet-help-texts.php:212
 msgid "Base endpoint of the avatar provider. Leave empty to use the provider default."
@@ -603,7 +603,7 @@ msgstr "نص العلامة التجارية يعرض في تذييل العمي
 
 #: helpers/analyticsHelper.php:371
 msgid "Breakout Room Count"
-msgstr "عدد غرف الهروب"
+msgstr "عدد الغرف الفرعية"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:224
 msgid "Breakout rooms"
@@ -656,7 +656,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:314
 msgid "Client load"
-msgstr "تحميل العميل"
+msgstr "طريقة تحميل واجهة الاجتماع"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:446
 msgid "Close"
@@ -668,7 +668,7 @@ msgstr "محرر نصوص تعاوني."
 
 #: admin/partials/plugnmeet-admin-edit-room.php:116
 msgid "Collapse all"
-msgstr "انهيار الجميع"
+msgstr "طيّ الكل"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:403
 msgid "Colors, logo and background."
@@ -913,7 +913,7 @@ msgstr ""
 
 #: helpers/helper.php:989
 msgid "Enable dial in on create"
-msgstr "تفعيل الاتصال عند إنشاء"
+msgstr "تفعيل الاتصال الهاتفي عند إنشاء الغرفة"
 
 #: admin/class-plugnmeet-settings-page.php:345
 msgid "Enable Dynacast"
@@ -945,7 +945,7 @@ msgstr ""
 
 #: helpers/helper.php:917
 msgid "Enable self insert key"
-msgstr "تفعيل مفتاح الإدراج الذاتي"
+msgstr "السماح للمشاركين بإدخال مفتاح التشفير بأنفسهم"
 
 #: admin/class-plugnmeet-settings-page.php:354
 msgid "Enable Simulcast"
@@ -1027,7 +1027,7 @@ msgstr "أدخل كلمة مرور الغرفة"
 
 #: public/partials/parts/login-form.php:36
 msgid "Enter your name"
-msgstr "أدخل اسمك"
+msgstr "يرجى إدخال الاسم"
 
 #: admin/class-plugnmeet-room-page.php:214
 #: admin/class-plugnmeet-room-page.php:228
@@ -1241,7 +1241,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:370
 msgid "Ingress Created Count"
-msgstr "إنغريس خلق كونت"
+msgstr "عدد مرات إنشاء Ingress"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:345
 msgid "Insights & AI meeting tools"
@@ -1287,7 +1287,7 @@ msgstr "عدد الواجهة غير المرئي"
 
 #: helpers/analyticsHelper.php:381
 msgid "Is Admin"
-msgstr "هل هو إداري"
+msgstr "مسؤول"
 
 #. Author of the plugin
 msgid "Jibon L. Costa <jibon@mynaparrot.com>"
@@ -1296,7 +1296,7 @@ msgstr "جيبون ل. كوستا <jibon@mynaparrot.com>"
 #: admin/class-plugnmeet-rooms-list-table.php:107
 #: public/partials/parts/login-form.php:55
 msgid "Join"
-msgstr "ينضم"
+msgstr "انضمام"
 
 #: admin/partials/form-parts/permission.php:83
 msgid "Join as <br/>Attendee"
@@ -1308,11 +1308,11 @@ msgstr "انضم باسم <br/>مشرف"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:310
 msgid "Join the audio by phone call."
-msgstr "انضم إلى الصوت عبر مكالمة هاتفية."
+msgstr "المشاركة في الجلسة الصوتية عبر الهاتف."
 
 #: helpers/analyticsHelper.php:383
 msgid "Joined At"
-msgstr "انضم إلى"
+msgstr "وقت الانضمام"
 
 #: helpers/aiSummaryHelper.php:336
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
@@ -1368,7 +1368,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:384
 msgid "Left At"
-msgstr "يسار عند"
+msgstr "وقت المغادرة"
 
 #: helpers/plugnmeet-help-texts.php:122
 msgid "Lets the agent draw, clear and read the whiteboard (including snapshots). Turn it off to remove the whole whiteboard toolset; the minimum-drawings rule is then ignored."
@@ -1421,7 +1421,7 @@ msgstr "قفل مشاركة ملف الدردشة"
 
 #: helpers/helper.php:2178
 msgid "Lock chat send message"
-msgstr "قفل الدردشة إرسال رسالة"
+msgstr "قفل إرسال الرسائل في الدردشة"
 
 #: helpers/plugnmeet-help-texts.php:137
 msgid "Lock file sharing in chat for participants. They cannot share files in the chat until a moderator unlocks it."
@@ -1445,7 +1445,7 @@ msgstr "اقفل الدردشة الخاصة للمشاركين. لا يمكنه
 
 #: helpers/helper.php:2223
 msgid "Lock reactions"
-msgstr "ردود فعل الأقفال"
+msgstr "قفل التفاعلات"
 
 #: helpers/plugnmeet-help-texts.php:139
 msgid "Lock reactions for participants. They cannot send reactions until a moderator unlocks it."
@@ -1453,7 +1453,7 @@ msgstr "قفل ردود الفعل للمشاركين. لا يمكنهم إرس�
 
 #: helpers/helper.php:2118
 msgid "Lock screen sharing"
-msgstr "مشاركة شاشة القفل"
+msgstr "قفل مشاركة الشاشة"
 
 #: helpers/plugnmeet-help-texts.php:132
 msgid "Lock screen sharing for participants. They cannot share their screen until a moderator unlocks it."
@@ -1501,7 +1501,7 @@ msgstr "اللون الرئيسي المستخدم للأزرار والحالا
 
 #: admin/class-plugnmeet-admin.php:260
 msgid "Manage artifacts"
-msgstr "إدارة القطع الأثرية"
+msgstr "إدارة مخرجات الجلسة"
 
 #: admin/class-plugnmeet-admin.php:250
 msgid "Manage recordings"
@@ -1586,11 +1586,11 @@ msgstr "تسجيلات ميرج"
 
 #: helpers/analyticsHelper.php:387
 msgid "Mic Enabled Duration"
-msgstr "مدة الميكروفون"
+msgstr "مدة تفعيل الميكروفون"
 
 #: helpers/analyticsHelper.php:386
 msgid "Mic Muted Count"
-msgstr "عدد الميكروفون المكتوم"
+msgstr "عدد مرات كتم الميكروفون"
 
 #: helpers/analyticsHelper.php:385
 msgid "Mic Status Changes"
@@ -1709,7 +1709,7 @@ msgstr "لا"
 
 #: admin/class-plugnmeet-admin.php:753
 msgid "No id was sent"
-msgstr "لم يتم إرسال أي معرف"
+msgstr "لم يتم إرسال أي معرّف"
 
 #: public/class-plugnmeet-public.php:433
 msgid "No recordings found"
@@ -1717,11 +1717,11 @@ msgstr "لم يتم العثور على أي تسجيلات"
 
 #: public/class-plugnmeet-public.php:365
 msgid "no room found"
-msgstr "لم يتم العثور على غرفة"
+msgstr "لم يتم العثور على الغرفة"
 
 #: admin/class-plugnmeet-rooms-list-table.php:64
 msgid "No rooms found."
-msgstr "لم يتم العثور على غرف."
+msgstr "لم يتم العثور على أي غرف."
 
 #: admin/class-plugnmeet-admin.php:204
 msgid "No users found."
@@ -1887,7 +1887,7 @@ msgstr ""
 
 #: public/class-plugnmeet-public.php:435
 msgid "Play"
-msgstr "لعب"
+msgstr "تشغيل"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:242
 msgid "Play external videos in sync for everyone."
@@ -1932,7 +1932,7 @@ msgstr "استطلاعات الرأي"
 
 #: helpers/analyticsHelper.php:410
 msgid "Poor"
-msgstr "فقير"
+msgstr "ضعيفة"
 
 #: public/partials/parts/recordings.php:39
 msgid "Pre"
@@ -2482,7 +2482,7 @@ msgstr ""
 
 #: helpers/analyticsHelper.php:388
 msgid "Talked Count"
-msgstr "الكونت المتكلم"
+msgstr "عدد مرات التحدث"
 
 #: helpers/analyticsHelper.php:389
 msgid "Talked Duration"
@@ -2752,7 +2752,7 @@ msgstr ""
 
 #: admin/class-plugnmeet-admin.php:152
 msgid "Total artifacts"
-msgstr "إجمالي القطع الأثرية"
+msgstr "إجمالي المخرجات"
 
 #: helpers/aiSummaryHelper.php:343
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:29
