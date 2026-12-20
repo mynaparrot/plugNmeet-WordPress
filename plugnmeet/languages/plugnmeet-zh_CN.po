@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plugnmeet-wordpress\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 19:14+0000\n"
-"PO-Revision-Date: 2026-12-13 09:30\n"
+"POT-Creation-Date: 2026-12-20 19:21+0000\n"
+"PO-Revision-Date: 2026-12-20 19:32\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -22,41 +22,41 @@ msgstr ""
 msgid " can't be empty."
 msgstr " 不能为空。"
 
-#: admin/class-plugnmeet-admin.php:184
+#: admin/class-plugnmeet-admin.php:188
 #, php-format
 msgid "\"%1$s\" is larger than %2$s and was skipped."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:185
+#: admin/class-plugnmeet-admin.php:189
 #, php-format
 msgid "\"%1$s\" is not a supported file type and was skipped."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:567
+#: admin/class-plugnmeet-admin.php:571
 #, php-format
 msgid "\"%s\" is larger than 10 MB and will be skipped."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:562
+#: admin/class-plugnmeet-admin.php:566
 #, php-format
 msgid "\"%s\" is not a PDF, Word, Excel, PowerPoint, image, TXT or MD file and will be skipped."
 msgstr ""
 
-#: helpers/helper.php:317 admin/class-plugnmeet-admin.php:183
+#: helpers/helper.php:465 admin/class-plugnmeet-admin.php:187
 #, php-format
 msgid "%1$d of %2$d sources"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:589
+#: admin/class-plugnmeet-admin.php:593
 msgid "%d knowledge URLs cannot be read by the plugNmeet server and will be skipped."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:326
+#: helpers/aiSummaryHelper.php:357
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:25
 msgid "%d min"
 msgstr ""
 
-#: helpers/helper.php:1575
+#: helpers/helper.php:1721
 msgid "+ Select users"
 msgstr ""
 
@@ -64,31 +64,47 @@ msgstr ""
 msgid "1-on-1 Autonomous AI Session"
 msgstr ""
 
-#: helpers/helper.php:1207
+#: helpers/helper.php:1355
 msgid "1-on-1 Tutor & Concept Explainer"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:668
+#: admin/class-plugnmeet-admin.php:672
 msgid "A controlled AI session needs between 1 and 32 selected users."
 msgstr ""
 
-#: helpers/ajaxHelper.php:705
+#: helpers/helper.php:268
+msgid "A live stream is already running for this room."
+msgstr ""
+
+#: helpers/ajaxHelper.php:709
 msgid "A password is required to join this room."
 msgstr "加入该房间需要密码。"
 
-#: admin/class-plugnmeet-admin.php:552
+#: helpers/helper.php:233
+msgid "A poll must have at least two options."
+msgstr ""
+
+#: helpers/helper.php:257
+msgid "A recording merge is already in progress for this room."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:556
 msgid "A selected knowledge file could not be read and was ignored."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:559
+#: admin/class-plugnmeet-admin.php:563
 msgid "A selected knowledge file no longer exists and will be skipped."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:144
+#: helpers/plugnmeet-help-texts.php:143
 msgid "A short description of the room. Useful for internal notes and for identifying the session."
 msgstr "对房间的简短描述。有助于内部笔记和识别会议时间。"
 
-#: helpers/aiSummaryHelper.php:349
+#: helpers/helper.php:277
+msgid "A user is pre-assigned to multiple breakout rooms."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:387
 msgid "Accuracy"
 msgstr ""
 
@@ -96,21 +112,21 @@ msgstr ""
 msgid "Action"
 msgstr "操作"
 
-#: helpers/helper.php:757
+#: helpers/helper.php:905
 msgid "Activate waiting room"
 msgstr "激活等候室"
 
-#: helpers/aiSummaryHelper.php:367
+#: helpers/aiSummaryHelper.php:375
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:322
 msgid "Active activity at stop"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:708
+#: helpers/aiSummaryHelper.php:725
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:373
 msgid "Activity"
 msgstr ""
 
-#: helpers/helper.php:284
+#: helpers/helper.php:432
 msgid "Add files"
 msgstr ""
 
@@ -118,32 +134,36 @@ msgstr ""
 msgid "Add New"
 msgstr "新增"
 
-#: helpers/helper.php:388
+#: helpers/helper.php:536
 msgid "Admin only webcams"
 msgstr "仅限管理员的网络摄像机"
 
-#: helpers/plugnmeet-help-texts.php:176
+#: helpers/plugnmeet-help-texts.php:175
 msgid "Advanced option for using your own customized plugNmeet client. The Update button downloads the client zip from this URL to your server. Only used when client load is set to Local."
 msgstr "使用你自定义的 plugNmeet 客户端的高级选项。更新按钮将客户端从该 URL 下载到 服务器的压缩包。仅在客户端加载设置为本地时使用。"
 
-#: helpers/aiSummaryHelper.php:322
+#: helpers/aiSummaryHelper.php:353
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:15
 msgid "Agent"
 msgstr ""
 
-#: helpers/helper.php:1320
+#: helpers/helper.php:1479
 msgid "Agent display name"
 msgstr ""
 
-#: helpers/helper.php:1333
+#: helpers/helper.php:1492
 msgid "Agent instructions"
 msgstr ""
 
-#: helpers/helper.php:1509
+#: helpers/helper.php:1569
+msgid "Agent language"
+msgstr ""
+
+#: helpers/helper.php:1512
 msgid "Agent workspace tools"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:200
+#: admin/class-plugnmeet-admin.php:204
 msgid "AI Agent"
 msgstr ""
 
@@ -155,7 +175,7 @@ msgstr ""
 msgid "AI Agent & Autonomous Session Settings"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:379
+#: admin/class-plugnmeet-room-page.php:393
 msgid "AI Agent Avatar Usage"
 msgstr ""
 
@@ -163,11 +183,11 @@ msgstr ""
 msgid "AI agent only"
 msgstr ""
 
-#: helpers/ajaxHelper.php:734 admin/class-plugnmeet-room-page.php:376
+#: helpers/ajaxHelper.php:738 admin/class-plugnmeet-room-page.php:390
 msgid "AI Agent Usage"
 msgstr ""
 
-#: helpers/helper.php:1321 helpers/helper.php:1669
+#: helpers/helper.php:1480 helpers/helper.php:1815
 #: public/partials/plugnmeet-public-display.php:51
 msgid "AI Assistant"
 msgstr ""
@@ -176,7 +196,7 @@ msgstr ""
 msgid "AI Avatar (BYOK)"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:673
+#: helpers/aiSummaryHelper.php:690
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:297
 msgid "AI did"
 msgstr ""
@@ -185,11 +205,11 @@ msgstr ""
 msgid "AI Session Report"
 msgstr ""
 
-#: helpers/ajaxHelper.php:731 admin/class-plugnmeet-room-page.php:373
+#: helpers/ajaxHelper.php:735 admin/class-plugnmeet-room-page.php:387
 msgid "AI Session Summary"
 msgstr ""
 
-#: helpers/ajaxHelper.php:737 admin/class-plugnmeet-room-page.php:382
+#: helpers/ajaxHelper.php:741 admin/class-plugnmeet-room-page.php:396
 msgid "AI Session Transcript"
 msgstr ""
 
@@ -201,7 +221,7 @@ msgstr ""
 msgid "All roles"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:202
+#: helpers/plugnmeet-help-texts.php:201
 msgid "Allow AI agents in rooms and in 1-on-1 autonomous sessions. When disabled, no room can start an AI agent session."
 msgstr ""
 
@@ -209,31 +229,31 @@ msgstr ""
 msgid "Allow AI avatar"
 msgstr ""
 
-#: helpers/helper.php:1127
+#: helpers/helper.php:1275
 msgid "Allow AI text chat"
 msgstr "允许AI文本聊天"
 
-#: helpers/helper.php:789
+#: helpers/helper.php:937
 msgid "Allow breakout rooms"
 msgstr "允许分组会议"
 
-#: helpers/helper.php:634
+#: helpers/helper.php:782
 msgid "Allow chat"
 msgstr "允许聊天"
 
-#: helpers/helper.php:1428
+#: helpers/helper.php:1544
 msgid "Allow chat messages"
 msgstr ""
 
-#: helpers/helper.php:1094
+#: helpers/helper.php:1242
 msgid "Allow chat translation"
 msgstr "允许聊天翻译"
 
-#: helpers/helper.php:535
+#: helpers/helper.php:683
 msgid "Allow cloud recording"
 msgstr "允许云录制"
 
-#: helpers/helper.php:848
+#: helpers/helper.php:996
 msgid "Allow create ingress"
 msgstr "允许创建 Ingress"
 
@@ -241,7 +261,7 @@ msgstr "允许创建 Ingress"
 msgid "Allow Delete <br/>Recordings"
 msgstr "允许删除 <br/>录制内容"
 
-#: helpers/helper.php:821
+#: helpers/helper.php:969
 msgid "Allow Display External Link"
 msgstr "允许显示外部链接"
 
@@ -249,15 +269,15 @@ msgstr "允许显示外部链接"
 msgid "Allow Download <br/>Recordings"
 msgstr "允许下载 <br/>录制内容"
 
-#: helpers/helper.php:592
+#: helpers/helper.php:740
 msgid "Allow External Broadcasting Features"
 msgstr "允许外部广播功能"
 
-#: helpers/helper.php:730
+#: helpers/helper.php:878
 msgid "Allow external media player"
 msgstr "允许外部媒体播放器"
 
-#: helpers/helper.php:649
+#: helpers/helper.php:797
 msgid "Allow file upload"
 msgstr "允许文件上传"
 
@@ -265,11 +285,11 @@ msgstr "允许文件上传"
 msgid "Allow knowledge sources"
 msgstr ""
 
-#: helpers/helper.php:565
+#: helpers/helper.php:713
 msgid "Allow local recording"
 msgstr "允许本地录制"
 
-#: helpers/helper.php:1144
+#: helpers/helper.php:1292
 msgid "Allow meeting summarization"
 msgstr "允许会议摘要"
 
@@ -301,67 +321,67 @@ msgstr ""
 msgid "Allow Play <br/>Recordings"
 msgstr "允许播放 <br/>录制内容"
 
-#: helpers/helper.php:875 helpers/helper.php:1414
+#: helpers/helper.php:1023 helpers/helper.php:1530
 msgid "Allow polls"
 msgstr "允许轮询"
 
-#: helpers/helper.php:448
+#: helpers/helper.php:596
 msgid "Allow raise hand"
 msgstr "允许举手"
 
-#: helpers/helper.php:463
+#: helpers/helper.php:611
 msgid "Allow reactions"
 msgstr "允许反应"
 
-#: helpers/helper.php:520
+#: helpers/helper.php:668
 msgid "Allow recording"
 msgstr "允许录制"
 
-#: helpers/plugnmeet-help-texts.php:207
+#: helpers/plugnmeet-help-texts.php:206
 msgid "Allow rooms to enable a realtime talking avatar for the AI agent."
 msgstr ""
 
-#: helpers/helper.php:607
+#: helpers/helper.php:755
 msgid "Allow RTMP broadcasting"
 msgstr "允许RTMP广播"
 
-#: helpers/helper.php:403
+#: helpers/helper.php:551
 msgid "Allow screen share"
 msgstr "允许屏幕共享"
 
-#: helpers/helper.php:676
+#: helpers/helper.php:824
 msgid "Allow shared notepad"
 msgstr "允许共享记事本"
 
-#: helpers/helper.php:974
+#: helpers/helper.php:1122
 msgid "Allow SIP/VoIP dial in"
 msgstr "允许SIP/VoIP拨入"
 
-#: helpers/helper.php:1077
+#: helpers/helper.php:1225
 msgid "Allow speech synthesis"
 msgstr "允许语音合成"
 
-#: helpers/helper.php:1047
+#: helpers/helper.php:1195
 msgid "Allow transcription"
 msgstr "允许转录"
 
-#: helpers/helper.php:1062
+#: helpers/helper.php:1210
 msgid "Allow translation feature"
 msgstr "允许使用翻译功能"
 
-#: helpers/plugnmeet-help-texts.php:170
+#: helpers/plugnmeet-help-texts.php:169
 msgid "Allow users with this role to delete this room's recordings. Not applicable for guests."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:169
+#: helpers/plugnmeet-help-texts.php:168
 msgid "Allow users with this role to download this room's recordings."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:168
+#: helpers/plugnmeet-help-texts.php:167
 msgid "Allow users with this role to play this room's recordings."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:167
+#: helpers/plugnmeet-help-texts.php:166
 msgid "Allow users with this role to view this room's recordings."
 msgstr ""
 
@@ -369,35 +389,35 @@ msgstr ""
 msgid "Allow View <br/>Recordings"
 msgstr "允许查看 <br/>录制内容"
 
-#: helpers/helper.php:418
+#: helpers/helper.php:566
 msgid "Allow view other users list"
 msgstr "允许查看其他用户列表"
 
-#: helpers/helper.php:373
+#: helpers/helper.php:521
 msgid "Allow view other webcams"
 msgstr "允许查看其他网络摄像头"
 
-#: helpers/helper.php:433
+#: helpers/helper.php:581
 msgid "Allow virtual background"
 msgstr "允许虚拟背景"
 
-#: helpers/helper.php:358
+#: helpers/helper.php:506
 msgid "Allow webcams"
 msgstr "允许网络摄像头"
 
-#: helpers/helper.php:703
+#: helpers/helper.php:851
 msgid "Allow whiteboard"
 msgstr "允许白板"
 
-#: helpers/helper.php:1407
+#: helpers/helper.php:1523
 msgid "Allow whiteboard vision"
 msgstr ""
 
-#: helpers/helper.php:1571
+#: helpers/helper.php:1717
 msgid "Allowed participants"
 msgstr ""
 
-#: helpers/helper.php:1453
+#: helpers/helper.php:1599
 msgid "Allowed subtopics"
 msgstr ""
 
@@ -429,24 +449,44 @@ msgstr "允许直接录制到电脑。 <strong>注：</strong> 需要Google Chro
 msgid "Allows the live transcript to be translated into different languages, supporting multilingual sessions."
 msgstr "允许实时文字稿被翻译成不同语言，支持多语言课程。"
 
+#: helpers/helper.php:263
+msgid "An RTMP URL is required to start RTMP streaming."
+msgstr ""
+
 #: admin/class-plugnmeet-settings-page.php:683
 msgid "Anam"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:147
+#: helpers/helper.php:264
+msgid "Another recording request is already in progress. Please wait a moment and try again."
+msgstr ""
+
+#: helpers/helper.php:228
+msgid "Another whiteboard file upload is already in progress for this room."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:146
 msgid "Any text entered here will appear as the first message in the public chat when users join the room. This is useful for sharing instructions, links, or important information with participants as they enter."
 msgstr "这里输入的任何文字都会作为用户加入房间时公共聊天的首条消息出现。这对于在参与者进入时分享说明、链接或重要信息非常有用。"
 
-#: public/class-plugnmeet-public.php:434 admin/class-plugnmeet-admin.php:126
-#: admin/class-plugnmeet-admin.php:198
+#: helpers/helper.php:206
+msgid "API key is invalid"
+msgstr ""
+
+#: helpers/helper.php:207
+msgid "API key is missing"
+msgstr ""
+
+#: public/class-plugnmeet-public.php:445 admin/class-plugnmeet-admin.php:126
+#: admin/class-plugnmeet-admin.php:202
 msgid "Are you sure to delete?"
 msgstr "您确定要删除吗？"
 
-#: admin/class-plugnmeet-admin.php:151
+#: admin/class-plugnmeet-admin.php:153
 msgid "Are you sure you want to delete this artifact?"
 msgstr "您确定要删除此会议产物吗？"
 
-#: admin/partials/plugnmeet-admin-display-recordings.php:73
+#: admin/partials/plugnmeet-admin-display-recordings.php:77
 msgid "Are you sure you want to merge the following recordings in this order?"
 msgstr "您确定要按此顺序合并以下录音吗？"
 
@@ -454,17 +494,21 @@ msgstr "您确定要按此顺序合并以下录音吗？"
 msgid "Artifact Details"
 msgstr "会议产物详情"
 
-#: admin/class-plugnmeet-room-page.php:199
+#: admin/class-plugnmeet-room-page.php:204
 #: admin/partials/plugnmeet-admin-display-artifacts.php:37
 msgid "Artifact ID"
 msgstr "产物 ID"
 
-#: admin/class-plugnmeet-admin.php:261
+#: admin/class-plugnmeet-admin.php:265
 #: admin/class-plugnmeet-rooms-list-table.php:109
 msgid "Artifacts"
 msgstr "会议产物"
 
-#: admin/class-plugnmeet-admin.php:444
+#: helpers/helper.php:258
+msgid "At least two recordings are required to merge."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:448
 msgid "attendee & moderator password can't be same"
 msgstr "与会者和主持人的密码不能相同"
 
@@ -477,7 +521,7 @@ msgstr "与会者密码"
 msgid "Audio preset"
 msgstr "音频预设"
 
-#: helpers/helper.php:493
+#: helpers/helper.php:641
 msgid "Auto generate user ID"
 msgstr "自动生成 User ID"
 
@@ -514,26 +558,30 @@ msgstr ""
 msgid "Avatar authorization header"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:360 helpers/aiSummaryHelper.php:448
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:355
+#: helpers/aiSummaryHelper.php:398 helpers/aiSummaryHelper.php:495
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:456
 msgid "Avatar duration"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:361 helpers/aiSummaryHelper.php:450
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:356
+#: helpers/aiSummaryHelper.php:399 helpers/aiSummaryHelper.php:497
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:457
 msgid "Avatar estimated cost"
+msgstr ""
+
+#: helpers/helper.php:1436
+msgid "Avatar ID (optional)"
 msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:675
 msgid "Avatar provider"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:444
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:351
+#: helpers/aiSummaryHelper.php:491
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:452
 msgid "Avatar usage"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:354
+#: helpers/aiSummaryHelper.php:392
 msgid "Average pronunciation score"
 msgstr ""
 
@@ -546,15 +594,15 @@ msgstr "返回会议产物"
 msgid "Background Color"
 msgstr "背景颜色"
 
-#: helpers/plugnmeet-help-texts.php:160 helpers/plugnmeet-help-texts.php:195
+#: helpers/plugnmeet-help-texts.php:159 helpers/plugnmeet-help-texts.php:194
 msgid "Background color for the bottom toolbar."
 msgstr "底部工具栏的背景色。"
 
-#: helpers/plugnmeet-help-texts.php:161 helpers/plugnmeet-help-texts.php:196
+#: helpers/plugnmeet-help-texts.php:160 helpers/plugnmeet-help-texts.php:195
 msgid "Background color for the right-side panels (Chat and Participants list)."
 msgstr "右侧面板的背景色（聊天和参与者列表）。"
 
-#: helpers/plugnmeet-help-texts.php:159 helpers/plugnmeet-help-texts.php:194
+#: helpers/plugnmeet-help-texts.php:158 helpers/plugnmeet-help-texts.php:193
 msgid "Background color for the top navigation bar."
 msgstr "顶部导航栏的背景色。"
 
@@ -563,15 +611,15 @@ msgstr "顶部导航栏的背景色。"
 msgid "Background Image"
 msgstr "背景图像"
 
-#: helpers/plugnmeet-help-texts.php:157 helpers/plugnmeet-help-texts.php:193
+#: helpers/plugnmeet-help-texts.php:156 helpers/plugnmeet-help-texts.php:192
 msgid "Background wallpaper. For best results, use a 1920x1080 image."
 msgstr "背景图片。为获得最佳效果，请使用 1920 × 1080 像素的图片。"
 
-#: helpers/plugnmeet-help-texts.php:212
+#: helpers/plugnmeet-help-texts.php:211
 msgid "Base endpoint of the avatar provider. Leave empty to use the provider default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:219
+#: helpers/plugnmeet-help-texts.php:218
 msgid "Base endpoint of the custom AI provider. Leave empty to use the provider default."
 msgstr ""
 
@@ -587,21 +635,25 @@ msgstr "基本信息"
 msgid "Beyond Presence"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:365 helpers/aiSummaryHelper.php:408
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:316
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:67
+#: helpers/aiSummaryHelper.php:407 helpers/aiSummaryHelper.php:451
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:411
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:70
 msgid "Billed audio"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:373
+#: helpers/aiSummaryHelper.php:415
 msgid "Billing note"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:186
+#: helpers/helper.php:248
+msgid "Both user ID and poll ID are required."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:185
 msgid "Branding text displayed in the client footer. HTML is supported for links or custom styling."
 msgstr "品牌文字显示在客户端页脚中。支持HTML用于链接或自定义样式。"
 
-#: helpers/analyticsHelper.php:371
+#: helpers/analyticsHelper.php:375
 msgid "Breakout Room Count"
 msgstr "分组讨论室数量"
 
@@ -609,20 +661,20 @@ msgstr "分组讨论室数量"
 msgid "Breakout rooms"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:317
+#: admin/class-plugnmeet-admin.php:321
 msgid "Can't write file"
 msgstr "无法写入文件"
 
 #: admin/partials/plugnmeet-admin-edit-room.php:46
-#: admin/partials/plugnmeet-admin-display-recordings.php:78
+#: admin/partials/plugnmeet-admin-display-recordings.php:82
 msgid "Cancel"
 msgstr "取消"
 
-#: helpers/helper.php:1215
+#: helpers/helper.php:1363
 msgid "Candidate Interview & Skill Assessment"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:234
+#: admin/class-plugnmeet-room-page.php:240
 msgid "Character Count Usage"
 msgstr "字符数使用"
 
@@ -630,7 +682,7 @@ msgstr "字符数使用"
 msgid "Chat"
 msgstr ""
 
-#: helpers/analyticsHelper.php:400
+#: helpers/analyticsHelper.php:404
 msgid "Chat Files Shared"
 msgstr "聊天文件共享"
 
@@ -638,11 +690,11 @@ msgstr "聊天文件共享"
 msgid "Checking..."
 msgstr "检查中......"
 
-#: helpers/plugnmeet-help-texts.php:175
+#: helpers/plugnmeet-help-texts.php:174
 msgid "Choose how the meeting client is delivered. Remote (default): the meeting opens on a standalone page served by this plugin, with the client files loaded from your plugNmeet server. Local: the client files are served from this plugin — use the Update button to download them first; useful for serving your own customized client. Redirect: users are taken directly to your plugNmeet server's interface and leave your site."
 msgstr "选择会议客户端的交付方式。远程（默认）：会议在由该插件服务的独立页面上开启，客户端文件从你的 plugNmeet 服务器加载。本地：客户端文件由该插件提供——使用更新按钮先下载;对服务自定义客户端非常有用。重定向：用户直接进入 plugNmeet 服务器的界面，离开你的站点。"
 
-#: helpers/plugnmeet-help-texts.php:197
+#: helpers/plugnmeet-help-texts.php:196
 msgid "Choose how the room page (login form and recordings) looks. Theme default (no plugin CSS): your theme's own styling. Clean: a minimal, light design with an inline login form (name, password and Join button in one line). Modern: a bolder design using your primary color. The color fields below apply to the selected design."
 msgstr ""
 
@@ -650,7 +702,7 @@ msgstr ""
 msgid "Clean"
 msgstr "干净"
 
-#: helpers/helper.php:1576
+#: helpers/helper.php:1722
 msgid "Clear all"
 msgstr ""
 
@@ -674,58 +726,58 @@ msgstr "全部折叠"
 msgid "Colors, logo and background."
 msgstr "颜色、标志和背景。"
 
-#: helpers/plugnmeet-help-texts.php:232
+#: helpers/plugnmeet-help-texts.php:231
 msgid "Comma separated tool names exposed from MCP server %d. Leave empty to expose all tools."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:663
+#: helpers/aiSummaryHelper.php:680
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:291
 msgid "Completed activities"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:404
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:313
+#: helpers/aiSummaryHelper.php:446
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:405
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:64
 msgid "Completion tokens"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:612
+#: helpers/aiSummaryHelper.php:659
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:245
 msgid "Concept"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:333
+#: helpers/aiSummaryHelper.php:364
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:32
 msgid "Concepts mastered"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:334
+#: helpers/aiSummaryHelper.php:365
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:33
 msgid "Concepts practiced"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:78
+#: admin/class-plugnmeet-room-page.php:82
 msgid "Configure the realtime talking avatar for the AI agent. Avatar video minutes are billed separately from AI audio and token usage."
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-recordings.php:70
-#: admin/partials/plugnmeet-admin-display-recordings.php:80
+#: admin/partials/plugnmeet-admin-display-recordings.php:74
+#: admin/partials/plugnmeet-admin-display-recordings.php:84
 msgid "Confirm Merge"
 msgstr "确认合并"
 
-#: helpers/plugnmeet-help-texts.php:228
+#: helpers/plugnmeet-help-texts.php:227
 msgid "Connect MCP server %d so AI agents and AI text chat can use its tools."
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:73
+#: admin/class-plugnmeet-room-page.php:77
 msgid "Connection details for your plugNmeet server and client delivery."
 msgstr "关于你的 plugNmeet 服务器和客户端交付的连接详情。"
 
-#: helpers/analyticsHelper.php:402
+#: helpers/analyticsHelper.php:406
 msgid "Connection Quality"
 msgstr "连接质量"
 
-#: helpers/helper.php:1253
+#: helpers/helper.php:1396
 msgid "Controlled session for selected users"
 msgstr ""
 
@@ -733,16 +785,16 @@ msgstr ""
 msgid "Copyright text"
 msgstr "版权文本"
 
-#: helpers/aiSummaryHelper.php:348
+#: helpers/aiSummaryHelper.php:386
 msgid "Correct answers"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:490
+#: helpers/aiSummaryHelper.php:537
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:120
 msgid "Correct option"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:492
+#: helpers/aiSummaryHelper.php:539
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:122
 msgid "Correct votes"
 msgstr ""
@@ -751,8 +803,8 @@ msgstr ""
 msgid "Created"
 msgstr "创作"
 
-#: helpers/analyticsHelper.php:238 helpers/analyticsHelper.php:268
-#: admin/class-plugnmeet-room-page.php:202
+#: helpers/analyticsHelper.php:242 helpers/analyticsHelper.php:272
+#: admin/class-plugnmeet-room-page.php:207
 msgid "Created At"
 msgstr "诞生于"
 
@@ -781,7 +833,7 @@ msgstr ""
 msgid "Custom CSS URL"
 msgstr "自定义 CSS URL"
 
-#: helpers/helper.php:1195
+#: helpers/helper.php:1343
 msgid "Custom instructions"
 msgstr ""
 
@@ -789,7 +841,7 @@ msgstr ""
 msgid "Custom logo"
 msgstr "自定义 logo"
 
-#: helpers/helper.php:1199
+#: helpers/helper.php:1347
 msgid "Customer Support & Product Specialist"
 msgstr ""
 
@@ -806,7 +858,7 @@ msgstr ""
 msgid "Default lock settings"
 msgstr "默认锁定设置"
 
-#: admin/class-plugnmeet-room-page.php:74
+#: admin/class-plugnmeet-room-page.php:78
 msgid "Default technical configurations applied to every new session."
 msgstr "默认的技术配置应用到每个新会话。"
 
@@ -814,7 +866,7 @@ msgstr "默认的技术配置应用到每个新会话。"
 msgid "Defines how long the room can stay open, in minutes, before it closes automatically. Enter 0 for no time limit. This value cannot be changed after the session has started — the new duration will apply from the next session, or you can end the current session to apply it immediately."
 msgstr "定义房间可保持开放时间（分钟计），之后自动关闭。输入0表示无时间限制。该值在会话开始后无法更改——新的时长将从下一次会话开始生效，或者你可以结束当前会话立即应用。"
 
-#: helpers/aiSummaryHelper.php:630 admin/class-plugnmeet-room-page.php:278
+#: helpers/aiSummaryHelper.php:845 admin/class-plugnmeet-room-page.php:284
 msgid "Delegated model"
 msgstr ""
 
@@ -822,13 +874,17 @@ msgstr ""
 msgid "Delegation model"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:437 admin/class-plugnmeet-admin.php:128
+#: public/class-plugnmeet-public.php:448 admin/class-plugnmeet-admin.php:128
 #: admin/class-plugnmeet-rooms-list-table.php:111
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:40
 msgid "Delete"
 msgstr "删除"
 
-#: helpers/plugnmeet-help-texts.php:178
+#: helpers/helper.php:200
+msgid "Deleting this artifact type is not allowed."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:177
 msgid "Delivers multiple video quality layers to ensure a smooth experience for users on weak connections. <strong>Note:</strong> Simulcast will be automatically enabled if using SVC codecs (VP9/AV1) and is required for multi-codec simulcast."
 msgstr ""
 
@@ -848,7 +904,7 @@ msgstr "显示版权文本"
 msgid "Display external link"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:185
+#: helpers/plugnmeet-help-texts.php:184
 msgid "Display the copyright text in the client footer."
 msgstr "在客户端页脚显示版权文本。"
 
@@ -856,7 +912,7 @@ msgstr "在客户端页脚显示版权文本。"
 msgid "Done"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:436 admin/class-plugnmeet-admin.php:127
+#: public/class-plugnmeet-public.php:447 admin/class-plugnmeet-admin.php:127
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:28
 msgid "Download"
 msgstr "下载"
@@ -866,16 +922,16 @@ msgstr "下载"
 msgid "Download Excel"
 msgstr "下载Excel"
 
-#: helpers/analyticsHelper.php:382 helpers/aiSummaryHelper.php:326
+#: helpers/analyticsHelper.php:386 helpers/aiSummaryHelper.php:357
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:24
 msgid "Duration"
 msgstr "持续时间"
 
-#: admin/class-plugnmeet-room-page.php:227
+#: admin/class-plugnmeet-room-page.php:233
 msgid "Duration Usage"
 msgstr "持续时间使用"
 
-#: helpers/analyticsHelper.php:363
+#: helpers/analyticsHelper.php:367
 msgid "E2EE Enabled"
 msgstr "支持端对端加密"
 
@@ -883,7 +939,7 @@ msgstr "支持端对端加密"
 msgid "Edit"
 msgstr "编辑"
 
-#: helpers/helper.php:1278
+#: helpers/helper.php:1429
 msgid "Enable a talking avatar"
 msgstr ""
 
@@ -891,15 +947,15 @@ msgstr ""
 msgid "Enable AI Agent"
 msgstr ""
 
-#: helpers/helper.php:1111
+#: helpers/helper.php:1259
 msgid "Enable AI features"
 msgstr "启用AI功能"
 
-#: helpers/helper.php:478
+#: helpers/helper.php:626
 msgid "Enable analytics"
 msgstr "启用分析"
 
-#: helpers/helper.php:550
+#: helpers/helper.php:698
 msgid "Enable auto cloud recording"
 msgstr "启用自动云录制"
 
@@ -911,7 +967,7 @@ msgstr ""
 msgid "Enable custom avatar provider (BYOK)"
 msgstr ""
 
-#: helpers/helper.php:989
+#: helpers/helper.php:1137
 msgid "Enable dial in on create"
 msgstr "创建房间时启用电话接入"
 
@@ -919,31 +975,31 @@ msgstr "创建房间时启用电话接入"
 msgid "Enable Dynacast"
 msgstr "启用 Dynacast"
 
-#: helpers/helper.php:932
+#: helpers/helper.php:1080
 msgid "Enable encryption for chat"
 msgstr "启用聊天加密"
 
-#: helpers/helper.php:947
+#: helpers/helper.php:1095
 msgid "Enable encryption for whiteboard"
 msgstr "为白板启用加密"
 
-#: helpers/helper.php:902
+#: helpers/helper.php:1050
 msgid "Enable End-To-End Encryption (E2EE)"
 msgstr "启用端到端加密 （E2EE）"
 
-#: helpers/helper.php:1031
+#: helpers/helper.php:1179
 msgid "Enable insights features"
 msgstr "启用洞察功能"
 
-#: helpers/helper.php:1438
+#: helpers/helper.php:1554
 msgid "Enable MCP servers"
 msgstr ""
 
-#: helpers/helper.php:1534
+#: helpers/helper.php:1537
 msgid "Enable notepad tools"
 msgstr ""
 
-#: helpers/helper.php:917
+#: helpers/helper.php:1065
 msgid "Enable self insert key"
 msgstr "允许参与者手动输入加密密钥"
 
@@ -955,7 +1011,7 @@ msgstr "启用联播"
 msgid "Enable the waiting room for this session."
 msgstr "启用本次会谈的候诊室。"
 
-#: helpers/helper.php:1513
+#: helpers/helper.php:1516
 msgid "Enable whiteboard tools"
 msgstr ""
 
@@ -1003,7 +1059,7 @@ msgstr "支持在聊天中共享文件。这需要聊天功能处于激活状态
 msgid "Encrypt media streams between participants."
 msgstr "加密参与者之间的媒体流。"
 
-#: helpers/aiSummaryHelper.php:328
+#: helpers/aiSummaryHelper.php:359
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:19
 msgid "End reason"
 msgstr ""
@@ -1012,12 +1068,12 @@ msgstr ""
 msgid "End-to-end encryption"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:325
+#: helpers/aiSummaryHelper.php:356
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:18
 msgid "Ended at"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:715
+#: admin/class-plugnmeet-admin.php:717
 msgid "Enter at most 16 milestones of 240 characters or fewer, one per line."
 msgstr ""
 
@@ -1029,18 +1085,22 @@ msgstr "输入房间密码"
 msgid "Enter your name"
 msgstr "请输入您的姓名"
 
-#: admin/class-plugnmeet-room-page.php:214
-#: admin/class-plugnmeet-room-page.php:228
-#: admin/class-plugnmeet-room-page.php:235
+#: helpers/helper.php:229
+msgid "Error occurred"
+msgstr ""
+
+#: admin/class-plugnmeet-room-page.php:219
+#: admin/class-plugnmeet-room-page.php:234
+#: admin/class-plugnmeet-room-page.php:241
 msgid "Estimated Cost"
 msgstr "预计成本"
 
-#: helpers/aiSummaryHelper.php:410
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:318
+#: helpers/aiSummaryHelper.php:453
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:413
 msgid "Estimated cost"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:353
+#: helpers/aiSummaryHelper.php:391
 msgid "Evaluations"
 msgstr ""
 
@@ -1049,12 +1109,12 @@ msgstr ""
 msgid "Evaluations: %1$d · Average pronunciation score: %2$d"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:368
+#: helpers/aiSummaryHelper.php:376
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:325
 msgid "Exact stopping point"
 msgstr ""
 
-#: helpers/analyticsHelper.php:408
+#: helpers/analyticsHelper.php:412
 msgid "Excellent"
 msgstr "太好了"
 
@@ -1062,12 +1122,12 @@ msgstr "太好了"
 msgid "Expand all"
 msgstr "全部展开"
 
-#: helpers/aiSummaryHelper.php:580
+#: helpers/aiSummaryHelper.php:627
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:175
 msgid "Expected"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:531
+#: helpers/aiSummaryHelper.php:578
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:199
 msgid "Expected text"
 msgstr ""
@@ -1080,7 +1140,7 @@ msgstr "将端到端加密扩展到文本聊天，确保消息只有在场参与
 msgid "External broadcasting"
 msgstr ""
 
-#: helpers/analyticsHelper.php:369
+#: helpers/analyticsHelper.php:373
 msgid "External Display Link Status Count"
 msgstr "外部显示链路状态计数"
 
@@ -1088,7 +1148,7 @@ msgstr "外部显示链路状态计数"
 msgid "External media player"
 msgstr ""
 
-#: helpers/analyticsHelper.php:367
+#: helpers/analyticsHelper.php:371
 msgid "External Media Player Status Count"
 msgstr "外部媒体播放器状态计数"
 
@@ -1096,11 +1156,11 @@ msgstr "外部媒体播放器状态计数"
 msgid "Extra instructions for the AI that writes the meeting summary. Leave empty to use the default summary."
 msgstr ""
 
-#: helpers/analyticsHelper.php:267
+#: helpers/analyticsHelper.php:271
 msgid "File Name"
 msgstr "文件名"
 
-#: admin/class-plugnmeet-room-page.php:208
+#: admin/class-plugnmeet-room-page.php:213
 msgid "File Size"
 msgstr "文件大小"
 
@@ -1113,7 +1173,7 @@ msgstr "文件大小 （MB）"
 msgid "Fills in the agent instructions with a ready-made prompt for common scenarios. Choose Custom instructions to write your own. Changing the preset replaces the instructions that are currently written."
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:284
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:351
 msgid "Focus"
 msgstr ""
 
@@ -1122,7 +1182,7 @@ msgstr ""
 msgid "Footer Color"
 msgstr "页脚颜色"
 
-#: helpers/helper.php:1460
+#: helpers/helper.php:1606
 msgid "Forbidden topics"
 msgstr ""
 
@@ -1134,15 +1194,15 @@ msgstr "前端设计"
 msgid "Frontend theme"
 msgstr "前端主题"
 
-#: admin/class-plugnmeet-room-page.php:76
+#: admin/class-plugnmeet-room-page.php:80
 msgid "Global defaults for the meeting client. Rooms can override the design and logo from their Design tab; copyright is always global."
 msgstr "会议客户端的全局默认值。会议室可以通过设计标签覆盖设计和标志;版权始终是全局的。"
 
-#: admin/class-plugnmeet-room-page.php:77
+#: admin/class-plugnmeet-room-page.php:81
 msgid "Global limits and defaults for AI agents in web conferences and 1-on-1 autonomous sessions."
 msgstr ""
 
-#: helpers/analyticsHelper.php:409
+#: helpers/analyticsHelper.php:413
 msgid "Good"
 msgstr "很好"
 
@@ -1150,16 +1210,24 @@ msgstr "很好"
 msgid "Google Gemini"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:537
+#: helpers/aiSummaryHelper.php:584
 msgid "Grammar issues"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:369 helpers/aiSummaryHelper.php:463
+#: helpers/aiSummaryHelper.php:411 helpers/aiSummaryHelper.php:510
 msgid "Grand total"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:370
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:471
 msgid "Grand total estimated cost"
+msgstr ""
+
+#: helpers/helper.php:209
+msgid "Hash signature could not be verified"
+msgstr ""
+
+#: helpers/helper.php:210
+msgid "Hash signature is missing"
 msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:552
@@ -1167,12 +1235,12 @@ msgstr ""
 msgid "Header Color"
 msgstr "标题颜色"
 
-#: helpers/aiSummaryHelper.php:579
+#: helpers/aiSummaryHelper.php:626
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:174
 msgid "Heard"
 msgstr ""
 
-#: helpers/helper.php:1004
+#: helpers/helper.php:1152
 msgid "Hide phone number"
 msgstr "隐藏电话号码"
 
@@ -1184,7 +1252,7 @@ msgstr "将通过SIP拨入加入的参与者的电话号码隐藏在参与者列
 msgid "Hold participants until admitted."
 msgstr "在入场前暂停参与者。"
 
-#: helpers/plugnmeet-help-texts.php:113
+#: helpers/plugnmeet-help-texts.php:111
 msgid "How fast the AI agent speaks, from 0.5 (slow) to 2.0 (fast). 1.0 is the normal speed."
 msgstr ""
 
@@ -1192,7 +1260,7 @@ msgstr ""
 msgid "How many AI sessions may run at the same time in this room. Cannot be higher than the site-wide maximum concurrent AI sessions."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:115
+#: helpers/plugnmeet-help-texts.php:114
 msgid "How many minutes each AI session may run. This limit applies to the session, AI audio, and talking avatar."
 msgstr ""
 
@@ -1204,7 +1272,7 @@ msgstr ""
 msgid "How the AI agent should behave, what it covers and how it should guide participants. This is the main instruction the agent follows during the session."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:150
+#: helpers/plugnmeet-help-texts.php:149
 msgid "How this room runs. Live web conference is a standard room where participants join and an AI agent can take part once it is enabled under the AI agent card. Autonomous AI agent turns the room into a 1-on-1 session between the AI agent and one participant at a time, so the meeting features and lock settings of a conference are not used. With AI agent mode, the participant limit does not apply either."
 msgstr ""
 
@@ -1220,14 +1288,14 @@ msgstr "https://www.mynaparrot.com/"
 msgid "ID"
 msgstr "身份证"
 
-#: helpers/aiSummaryHelper.php:633 admin/class-plugnmeet-room-page.php:281
+#: helpers/aiSummaryHelper.php:848 admin/class-plugnmeet-room-page.php:287
 msgid "Image reading (vision)"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:180 helpers/aiSummaryHelper.php:274
-#: admin/class-plugnmeet-room-page.php:216
-#: admin/class-plugnmeet-room-page.php:230
-#: admin/class-plugnmeet-room-page.php:237
+#: helpers/aiSummaryHelper.php:189 helpers/aiSummaryHelper.php:303
+#: admin/class-plugnmeet-room-page.php:221
+#: admin/class-plugnmeet-room-page.php:236
+#: admin/class-plugnmeet-room-page.php:243
 msgid "Included"
 msgstr ""
 
@@ -1239,7 +1307,7 @@ msgstr "包含所有白板图纸和注释，采用端到端加密层，保障全
 msgid "Ingress"
 msgstr ""
 
-#: helpers/analyticsHelper.php:370
+#: helpers/analyticsHelper.php:374
 msgid "Ingress Created Count"
 msgstr "已创建的 Ingress 数量"
 
@@ -1247,14 +1315,10 @@ msgstr "已创建的 Ingress 数量"
 msgid "Insights & AI meeting tools"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:199
+#: admin/class-plugnmeet-admin.php:203
 #: admin/partials/plugnmeet-admin-edit-room.php:63
 msgid "Insights AI"
 msgstr "洞察人工智能"
-
-#: helpers/helper.php:1370
-msgid "Instructions language"
-msgstr ""
 
 #: admin/partials/plugnmeet-admin-edit-room.php:364
 msgid "Instructions, guardrails and limits for the AI agent."
@@ -1264,7 +1328,7 @@ msgstr ""
 msgid "Integrates an AI assistant directly into the chat to help answer questions, explain complex concepts, and facilitate discussion."
 msgstr "将AI助手直接集成到聊天中，帮助解答问题、解释复杂概念并促进讨论。"
 
-#: helpers/aiSummaryHelper.php:533
+#: helpers/aiSummaryHelper.php:580
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:201
 msgid "Intended text"
 msgstr ""
@@ -1277,15 +1341,15 @@ msgstr "互动绘图和注释空间。"
 msgid "Interactive polls and quizzes."
 msgstr "互动投票和测验。"
 
-#: helpers/helper.php:1203
+#: helpers/helper.php:1351
 msgid "Interactive Product Demo & Onboarding Guide"
 msgstr ""
 
-#: helpers/analyticsHelper.php:401
+#: helpers/analyticsHelper.php:405
 msgid "Interface Invisible Count"
 msgstr "接口隐形计数"
 
-#: helpers/analyticsHelper.php:381
+#: helpers/analyticsHelper.php:385
 msgid "Is Admin"
 msgstr "是管理员"
 
@@ -1310,83 +1374,75 @@ msgstr "加入身份 <br/>慢化剂"
 msgid "Join the audio by phone call."
 msgstr "通过电话加入音频会议。"
 
-#: helpers/analyticsHelper.php:383
+#: helpers/analyticsHelper.php:387
 msgid "Joined At"
 msgstr "加入时间"
 
-#: helpers/aiSummaryHelper.php:336
+#: helpers/aiSummaryHelper.php:367
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
 msgid "Key terms"
 msgstr ""
 
-#: helpers/helper.php:1297
+#: helpers/helper.php:1456
 msgid "Knowledge files"
 msgstr ""
 
-#: helpers/helper.php:1293
+#: helpers/helper.php:1452
 msgid "Knowledge sources"
 msgstr ""
 
-#: helpers/helper.php:1302
+#: helpers/helper.php:1461
 msgid "Knowledge URLs"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:530
+#: helpers/aiSummaryHelper.php:577
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:198
 msgid "Language"
 msgstr ""
 
-#: helpers/helper.php:1211
+#: helpers/helper.php:1359
 msgid "Language & Communication Coach"
 msgstr ""
 
-#: helpers/helper.php:1353
+#: helpers/helper.php:1566
 msgid "Language & voice"
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:109
-msgid "Language the AI agent listens to, as a code such as en-US. Leave empty to let the agent follow the participant."
+msgid "Language the AI agent speaks, explains and writes in, as a code such as en-US. Leave empty to use en-US."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:110
-msgid "Language the AI agent replies and speaks in, for example es-ES. Leave empty to reply in the participant's language."
-msgstr ""
-
-#: helpers/plugnmeet-help-texts.php:111
-msgid "Language the instructions in this form are written in, for example en-US. Leave empty to detect it automatically."
-msgstr ""
-
-#: helpers/aiSummaryHelper.php:356
+#: helpers/aiSummaryHelper.php:394
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:163
 msgid "Languages"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:366
+#: helpers/aiSummaryHelper.php:374
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:319
 msgid "Last completed activity"
 msgstr ""
 
-#: helpers/analyticsHelper.php:384
+#: helpers/analyticsHelper.php:388
 msgid "Left At"
 msgstr "离开时间"
 
-#: helpers/plugnmeet-help-texts.php:122
+#: helpers/plugnmeet-help-texts.php:120
 msgid "Lets the agent draw, clear and read the whiteboard (including snapshots). Turn it off to remove the whole whiteboard toolset; the minimum-drawings rule is then ignored."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:125
+#: helpers/plugnmeet-help-texts.php:123
 msgid "Lets the agent write and read the shared notepad. Turn it off to remove the whole notepad toolset; the minimum-notepad-entries rule is then ignored."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:123
+#: helpers/plugnmeet-help-texts.php:122
 msgid "Lets the AI agent create polls during the session."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:125
+#: helpers/plugnmeet-help-texts.php:124
 msgid "Lets the AI agent post messages in the chat."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:123
+#: helpers/plugnmeet-help-texts.php:121
 msgid "Lets the AI agent see the whiteboard so it can read and comment on what participants draw. Hidden when the whiteboard tools are off."
 msgstr ""
 
@@ -1394,7 +1450,7 @@ msgstr ""
 msgid "Lets the AI agent use the MCP tool servers that are enabled in the plugin settings. Disable this to keep the agent limited to the built-in workspace tools."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:153 helpers/plugnmeet-help-texts.php:189
+#: helpers/plugnmeet-help-texts.php:152 helpers/plugnmeet-help-texts.php:188
 msgid "Link an external .css file to overwrite or customize the interface styles."
 msgstr "链接外部.css文件以覆盖或自定义界面样式。"
 
@@ -1402,7 +1458,7 @@ msgstr "链接外部.css文件以覆盖或自定义界面样式。"
 msgid "Live Web Conference"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:438
+#: public/class-plugnmeet-public.php:449
 #: public/partials/parts/recordings.php:33
 msgid "Loading..."
 msgstr "加载中......"
@@ -1411,83 +1467,83 @@ msgstr "加载中......"
 msgid "Local client download url"
 msgstr "本地客户端下载 URL"
 
-#: helpers/helper.php:2163
+#: helpers/helper.php:2303
 msgid "Lock chat"
 msgstr "锁定聊天"
 
-#: helpers/helper.php:2193
+#: helpers/helper.php:2333
 msgid "Lock chat file share"
 msgstr "锁定聊天文件共享"
 
-#: helpers/helper.php:2178
+#: helpers/helper.php:2318
 msgid "Lock chat send message"
 msgstr "锁定聊天消息发送"
 
-#: helpers/plugnmeet-help-texts.php:137
+#: helpers/plugnmeet-help-texts.php:136
 msgid "Lock file sharing in chat for participants. They cannot share files in the chat until a moderator unlocks it."
 msgstr "在聊天中锁定参与者的文件共享。在版主解锁之前，他们不能在聊天中分享文件。"
 
-#: helpers/plugnmeet-help-texts.php:136
+#: helpers/plugnmeet-help-texts.php:135
 msgid "Lock message sending for participants. They can still read the chat but cannot send messages until a moderator unlocks it."
 msgstr "对参与者发送消息进行锁定。他们仍然可以阅读聊天内容，但在版主解锁之前不能发送消息。"
 
-#: helpers/helper.php:2088
+#: helpers/helper.php:2228
 msgid "Lock microphone"
 msgstr "锁定麦克风"
 
-#: helpers/helper.php:2208
+#: helpers/helper.php:2348
 msgid "Lock private chat"
 msgstr "锁定私人聊天"
 
-#: helpers/plugnmeet-help-texts.php:138
+#: helpers/plugnmeet-help-texts.php:137
 msgid "Lock private chat for participants. They cannot send private messages to other participants until a moderator unlocks it. They can still send private messages to moderators."
 msgstr "锁定参与者的私聊。在版主解锁之前，他们不能向其他参与者发送私信。他们仍然可以向版主发送私信。"
 
-#: helpers/helper.php:2223
+#: helpers/helper.php:2363
 msgid "Lock reactions"
 msgstr "锁定快捷回应"
 
-#: helpers/plugnmeet-help-texts.php:139
+#: helpers/plugnmeet-help-texts.php:138
 msgid "Lock reactions for participants. They cannot send reactions until a moderator unlocks it."
 msgstr "锁定参与者的反应。在版主解锁之前，他们无法发送反应。"
 
-#: helpers/helper.php:2118
+#: helpers/helper.php:2258
 msgid "Lock screen sharing"
 msgstr "锁定屏幕共享"
 
-#: helpers/plugnmeet-help-texts.php:132
+#: helpers/plugnmeet-help-texts.php:131
 msgid "Lock screen sharing for participants. They cannot share their screen until a moderator unlocks it."
 msgstr "参与者的屏锁共享。在版主解锁之前，他们不能共享屏幕。"
 
-#: helpers/helper.php:2148
+#: helpers/helper.php:2288
 msgid "Lock shared notepad"
 msgstr "锁定共享记事本"
 
-#: helpers/plugnmeet-help-texts.php:135
+#: helpers/plugnmeet-help-texts.php:134
 msgid "Lock the chat for participants. They cannot use the chat until a moderator unlocks it."
 msgstr "对参与者关闭聊天室。在版主解锁之前，他们无法使用聊天室。"
 
-#: helpers/plugnmeet-help-texts.php:130
+#: helpers/plugnmeet-help-texts.php:129
 msgid "Lock the microphone for participants. They cannot turn on or use their microphone until a moderator unlocks it."
 msgstr "为参与者锁定麦克风。在主持人解锁之前，他们不能开启或使用麦克风。"
 
-#: helpers/plugnmeet-help-texts.php:134
+#: helpers/plugnmeet-help-texts.php:133
 msgid "Lock the shared notepad for participants. They cannot write in the shared notepad until a moderator unlocks it."
 msgstr "对参与者进行共享笔记本锁定。在版主解锁之前，他们不能在共享笔记本中写字。"
 
-#: helpers/plugnmeet-help-texts.php:131
+#: helpers/plugnmeet-help-texts.php:130
 msgid "Lock the webcam for participants. They cannot share their camera until a moderator unlocks it."
 msgstr "对参与者关闭摄像头。在版主解锁摄像头之前，他们不能分享摄像头。"
 
-#: helpers/plugnmeet-help-texts.php:133
+#: helpers/plugnmeet-help-texts.php:132
 msgid "Lock the whiteboard for participants. They cannot draw or annotate on the whiteboard until a moderator unlocks it."
 msgstr "对参与者进行白板限制。在版主解锁白板之前，他们不能在白板上画画或做注释。"
 
-#: helpers/helper.php:2103
+#: helpers/helper.php:2243
 msgid "Lock webcam"
 msgstr "锁定网络摄像头"
 
-#: helpers/helper.php:2133
+#: helpers/helper.php:2273
 msgid "Lock whiteboard"
 msgstr "锁定白板"
 
@@ -1495,31 +1551,31 @@ msgstr "锁定白板"
 msgid "Logo"
 msgstr "商标"
 
-#: helpers/plugnmeet-help-texts.php:154 helpers/plugnmeet-help-texts.php:190
+#: helpers/plugnmeet-help-texts.php:153 helpers/plugnmeet-help-texts.php:189
 msgid "Main accent color used for buttons, active states, and highlights."
 msgstr "按钮、激活状态和高光的主要点缀色。"
 
-#: admin/class-plugnmeet-admin.php:260
+#: admin/class-plugnmeet-admin.php:264
 msgid "Manage artifacts"
 msgstr "管理会议产物"
 
-#: admin/class-plugnmeet-admin.php:250
+#: admin/class-plugnmeet-admin.php:254
 msgid "Manage recordings"
 msgstr "管理录制内容"
 
-#: admin/class-plugnmeet-admin.php:240
+#: admin/class-plugnmeet-admin.php:244
 msgid "Manage Rooms"
 msgstr "管理会议室"
 
-#: helpers/helper.php:1482
+#: helpers/helper.php:1628
 msgid "Mandatory agent actions & milestones"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:206
+#: helpers/plugnmeet-help-texts.php:205
 msgid "Master switch for knowledge sources. When enabled, each room can select uploaded files and public https:// URLs that the AI agent may read. When disabled, the room fields are hidden and no sources are sent to the server."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:331
+#: helpers/aiSummaryHelper.php:362
 msgid "Mastery level"
 msgstr ""
 
@@ -1531,7 +1587,7 @@ msgstr ""
 msgid "Maximum concurrent AI sessions"
 msgstr ""
 
-#: helpers/helper.php:1261
+#: helpers/helper.php:1404
 msgid "Maximum concurrent sessions"
 msgstr ""
 
@@ -1539,7 +1595,7 @@ msgstr ""
 msgid "Maximum participants"
 msgstr "最大参赛人数"
 
-#: helpers/helper.php:1340
+#: helpers/helper.php:1499
 msgid "Maximum session duration (minutes)"
 msgstr ""
 
@@ -1576,7 +1632,7 @@ msgstr ""
 msgid "Meeting date"
 msgstr "会议日期"
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:140
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:149
 msgid "Meeting Summary"
 msgstr "会议摘要"
 
@@ -1584,51 +1640,51 @@ msgstr "会议摘要"
 msgid "Merge Recordings"
 msgstr "合并录音"
 
-#: helpers/analyticsHelper.php:387
+#: helpers/analyticsHelper.php:391
 msgid "Mic Enabled Duration"
 msgstr "麦克风开启时长"
 
-#: helpers/analyticsHelper.php:386
+#: helpers/analyticsHelper.php:390
 msgid "Mic Muted Count"
 msgstr "麦克风静音次数"
 
-#: helpers/analyticsHelper.php:385
+#: helpers/analyticsHelper.php:389
 msgid "Mic Status Changes"
 msgstr "麦克风状态变更"
 
-#: admin/class-plugnmeet-room-page.php:209
+#: admin/class-plugnmeet-room-page.php:214
 msgid "MIME Type"
 msgstr "哑剧类型"
 
-#: helpers/helper.php:1504
+#: helpers/helper.php:1650
 msgid "Minimum notepad entries"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:119
+#: helpers/plugnmeet-help-texts.php:118
 msgid "Minimum number of hands-on exercises where the AI agent unlocks the whiteboard or notepad for participant practice (0 to 20)."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:117
+#: helpers/plugnmeet-help-texts.php:116
 msgid "Minimum number of quizzes or polls the AI agent must run during the session (0 to 20). Only applies when polls are allowed."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:118
+#: helpers/plugnmeet-help-texts.php:117
 msgid "Minimum number of structured shared-notepad entries the AI agent must write during the session (0 to 20). Only applies when notepad writing is allowed."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:116
+#: helpers/plugnmeet-help-texts.php:115
 msgid "Minimum number of whiteboard drawings or diagrams the AI agent must create during the session (0 to 20). Only applies when whiteboard writing is allowed."
 msgstr ""
 
-#: helpers/helper.php:1512
+#: helpers/helper.php:1658
 msgid "Minimum participant exercises"
 msgstr ""
 
-#: helpers/helper.php:1496
+#: helpers/helper.php:1642
 msgid "Minimum quizzes"
 msgstr ""
 
-#: helpers/helper.php:1488
+#: helpers/helper.php:1634
 msgid "Minimum whiteboard drawings"
 msgstr ""
 
@@ -1636,7 +1692,7 @@ msgstr ""
 msgid "Mode"
 msgstr ""
 
-#: helpers/helper.php:328
+#: helpers/helper.php:476
 msgid "Moderator join first"
 msgstr "版主先加入"
 
@@ -1649,15 +1705,15 @@ msgstr "版主密码"
 msgid "Modern"
 msgstr "现代风格"
 
-#: helpers/helper.php:343
+#: helpers/helper.php:491
 msgid "Mute on start"
 msgstr "启动时静音"
 
-#: helpers/analyticsHelper.php:377 public/partials/parts/login-form.php:33
+#: helpers/analyticsHelper.php:381 public/partials/parts/login-form.php:33
 msgid "Name"
 msgstr "名字"
 
-#: helpers/aiSummaryHelper.php:337
+#: helpers/aiSummaryHelper.php:368
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:83
 msgid "Narrative summary"
 msgstr ""
@@ -1666,40 +1722,41 @@ msgstr ""
 msgid "Next"
 msgstr "下一个"
 
-#: helpers/aiSummaryHelper.php:370
+#: helpers/aiSummaryHelper.php:378
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:357
 msgid "Next concrete action"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:339
+#: helpers/aiSummaryHelper.php:370
 msgid "Next session focus"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:282
+#: helpers/aiSummaryHelper.php:716
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:349
 msgid "Next session plan"
 msgstr ""
 
-#: helpers/analyticsHelper.php:106 helpers/analyticsHelper.php:122
-#: helpers/analyticsHelper.php:288 helpers/analyticsHelper.php:326
-#: helpers/helper.php:335 helpers/helper.php:350 helpers/helper.php:365
-#: helpers/helper.php:380 helpers/helper.php:395 helpers/helper.php:410
-#: helpers/helper.php:425 helpers/helper.php:440 helpers/helper.php:455
-#: helpers/helper.php:470 helpers/helper.php:485 helpers/helper.php:500
-#: helpers/helper.php:527 helpers/helper.php:542 helpers/helper.php:557
-#: helpers/helper.php:572 helpers/helper.php:599 helpers/helper.php:614
-#: helpers/helper.php:641 helpers/helper.php:656 helpers/helper.php:683
-#: helpers/helper.php:710 helpers/helper.php:737 helpers/helper.php:764
-#: helpers/helper.php:796 helpers/helper.php:828 helpers/helper.php:855
-#: helpers/helper.php:882 helpers/helper.php:909 helpers/helper.php:924
-#: helpers/helper.php:939 helpers/helper.php:954 helpers/helper.php:981
-#: helpers/helper.php:996 helpers/helper.php:1011 helpers/helper.php:1038
-#: helpers/helper.php:1054 helpers/helper.php:1069 helpers/helper.php:1084
-#: helpers/helper.php:1101 helpers/helper.php:1118 helpers/helper.php:1134
-#: helpers/helper.php:1151 helpers/helper.php:1536 helpers/helper.php:2095
-#: helpers/helper.php:2110 helpers/helper.php:2125 helpers/helper.php:2140
-#: helpers/helper.php:2155 helpers/helper.php:2170 helpers/helper.php:2185
-#: helpers/helper.php:2200 helpers/helper.php:2215 helpers/helper.php:2230
-#: helpers/aiSummaryHelper.php:506 admin/class-plugnmeet-settings-page.php:607
+#: helpers/analyticsHelper.php:110 helpers/analyticsHelper.php:126
+#: helpers/analyticsHelper.php:292 helpers/analyticsHelper.php:330
+#: helpers/helper.php:483 helpers/helper.php:498 helpers/helper.php:513
+#: helpers/helper.php:528 helpers/helper.php:543 helpers/helper.php:558
+#: helpers/helper.php:573 helpers/helper.php:588 helpers/helper.php:603
+#: helpers/helper.php:618 helpers/helper.php:633 helpers/helper.php:648
+#: helpers/helper.php:675 helpers/helper.php:690 helpers/helper.php:705
+#: helpers/helper.php:720 helpers/helper.php:747 helpers/helper.php:762
+#: helpers/helper.php:789 helpers/helper.php:804 helpers/helper.php:831
+#: helpers/helper.php:858 helpers/helper.php:885 helpers/helper.php:912
+#: helpers/helper.php:944 helpers/helper.php:976 helpers/helper.php:1003
+#: helpers/helper.php:1030 helpers/helper.php:1057 helpers/helper.php:1072
+#: helpers/helper.php:1087 helpers/helper.php:1102 helpers/helper.php:1129
+#: helpers/helper.php:1144 helpers/helper.php:1159 helpers/helper.php:1186
+#: helpers/helper.php:1202 helpers/helper.php:1217 helpers/helper.php:1232
+#: helpers/helper.php:1249 helpers/helper.php:1266 helpers/helper.php:1282
+#: helpers/helper.php:1299 helpers/helper.php:1682 helpers/helper.php:2235
+#: helpers/helper.php:2250 helpers/helper.php:2265 helpers/helper.php:2280
+#: helpers/helper.php:2295 helpers/helper.php:2310 helpers/helper.php:2325
+#: helpers/helper.php:2340 helpers/helper.php:2355 helpers/helper.php:2370
+#: helpers/aiSummaryHelper.php:553 admin/class-plugnmeet-settings-page.php:607
 #: admin/class-plugnmeet-settings-page.php:662
 #: admin/class-plugnmeet-settings-page.php:717
 #: admin/class-plugnmeet-settings-page.php:773
@@ -1707,23 +1764,47 @@ msgstr ""
 msgid "No"
 msgstr "不"
 
-#: admin/class-plugnmeet-admin.php:753
+#: helpers/helper.php:272
+msgid "No active room found"
+msgstr ""
+
+#: helpers/helper.php:273
+msgid "No administrator is online in the room."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:156
+msgid "No artifacts found"
+msgstr ""
+
+#: helpers/helper.php:218
+msgid "No file was received."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:759
 msgid "No id was sent"
 msgstr "未提供 ID。"
 
-#: public/class-plugnmeet-public.php:433
+#: public/class-plugnmeet-public.php:444 admin/class-plugnmeet-admin.php:131
 msgid "No recordings found"
 msgstr "未发现录音"
 
-#: public/class-plugnmeet-public.php:365
+#: public/class-plugnmeet-public.php:376
 msgid "no room found"
 msgstr "未找到房间"
+
+#: helpers/helper.php:275
+msgid "No room found."
+msgstr ""
 
 #: admin/class-plugnmeet-rooms-list-table.php:64
 msgid "No rooms found."
 msgstr "找不到房间。"
 
-#: admin/class-plugnmeet-admin.php:204
+#: helpers/helper.php:274
+msgid "No user is online in the room."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:208
 msgid "No users found."
 msgstr ""
 
@@ -1736,49 +1817,73 @@ msgstr ""
 msgid "Notepad"
 msgstr ""
 
-#: helpers/analyticsHelper.php:368
+#: helpers/analyticsHelper.php:372
 msgid "Notepad Status Count"
 msgstr "记事本状态计数"
 
-#: helpers/aiSummaryHelper.php:612
+#: helpers/aiSummaryHelper.php:659
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:204
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:247
 msgid "Notes"
 msgstr ""
 
-#: helpers/helper.php:804
+#: helpers/helper.php:952
 msgid "Number of rooms"
 msgstr "房间数"
 
-#: helpers/aiSummaryHelper.php:582
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:177
-msgid "Occurrences"
-msgstr ""
-
-#: helpers/aiSummaryHelper.php:707
+#: helpers/aiSummaryHelper.php:724
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:372
 msgid "Objective"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:329
+#: helpers/aiSummaryHelper.php:629
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:177
+msgid "Occurrences"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:360
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:20
 msgid "Off-topic redirects"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:186
+#: helpers/helper.php:261
+msgid "One or more of the requested recordings could not be found."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:190
 msgid "Only %d knowledge sources can be used. Remove a file or a URL first."
+msgstr ""
+
+#: helpers/helper.php:237
+msgid "Only admin can perform this task."
+msgstr ""
+
+#: helpers/helper.php:238
+msgid "Only admin can view other users' selections."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:24
 msgid "Only allow moderators to use their webcams."
 msgstr "只允许版主使用他们的摄像头。"
 
-#: helpers/aiSummaryHelper.php:369
+#: helpers/helper.php:271
+msgid "Only http and https URLs are allowed."
+msgstr ""
+
+#: helpers/helper.php:253
+msgid "Only rtmp and rtmps URLs are allowed."
+msgstr ""
+
+#: helpers/helper.php:220
+msgid "Only the presenter can perform this task."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:377
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:330
 msgid "Open questions and loops"
 msgstr ""
 
-#: helpers/helper.php:1252
+#: helpers/helper.php:1395
 msgid "Open session for each user"
 msgstr ""
 
@@ -1790,40 +1895,40 @@ msgstr ""
 msgid "OpenAI / Compatible"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:177
+#: helpers/plugnmeet-help-texts.php:176
 msgid "Optimizes performance by dynamically pausing video layers that are not being viewed by participants. This significantly reduces server-side CPU and bandwidth usage."
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:79
+#: admin/class-plugnmeet-room-page.php:83
 msgid "Optional custom API credentials and model overrides for AI agent sessions."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:220
+#: helpers/plugnmeet-help-texts.php:219
 msgid "Optional header format used to send the API key, for example Bearer {key}. Leave empty to use the provider default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:213
+#: helpers/plugnmeet-help-texts.php:212
 msgid "Optional header name used to send the avatar API key, for example <code>x-api-key</code> or <code>Authorization</code>."
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:80
+#: admin/class-plugnmeet-room-page.php:84
 msgid "Optional Model Context Protocol (MCP) tool servers available to AI agents and AI text chat."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:231
+#: helpers/plugnmeet-help-texts.php:230
 msgid "Optional request headers for MCP server %d as a JSON object, for example {\"Authorization\": \"Bearer YOUR_TOKEN\"}."
 msgstr ""
 
-#: helpers/analyticsHelper.php:237 admin/class-plugnmeet-settings-page.php:338
+#: helpers/analyticsHelper.php:241 admin/class-plugnmeet-settings-page.php:338
 msgid "Options"
 msgstr "选项"
 
-#: helpers/aiSummaryHelper.php:706
+#: helpers/aiSummaryHelper.php:723
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:371
 msgid "Order"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:120
+#: helpers/plugnmeet-help-texts.php:119
 msgid "Ordered list of mandatory milestones or activities the AI agent must complete during the session, one per line (up to 16 milestones of 240 characters each)."
 msgstr ""
 
@@ -1831,29 +1936,29 @@ msgstr ""
 msgid "Other features"
 msgstr "其他功能"
 
-#: helpers/aiSummaryHelper.php:675
+#: helpers/aiSummaryHelper.php:692
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:299
 msgid "Outcome"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:330
+#: helpers/aiSummaryHelper.php:361
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:53
 msgid "Overall score"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:355
+#: helpers/aiSummaryHelper.php:393
 msgid "Overall verdict"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:315
+#: helpers/aiSummaryHelper.php:346
 msgid "Overview"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:130 admin/class-plugnmeet-admin.php:153
+#: admin/class-plugnmeet-admin.php:130 admin/class-plugnmeet-admin.php:155
 msgid "Page"
 msgstr "页面"
 
-#: helpers/aiSummaryHelper.php:332
+#: helpers/aiSummaryHelper.php:363
 msgid "Participation"
 msgstr ""
 
@@ -1862,7 +1967,7 @@ msgstr ""
 msgid "Participation: %s"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:493
+#: helpers/aiSummaryHelper.php:540
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:123
 msgid "Passed"
 msgstr ""
@@ -1871,7 +1976,7 @@ msgstr ""
 msgid "Password"
 msgstr "密码"
 
-#: helpers/plugnmeet-help-texts.php:126
+#: helpers/plugnmeet-help-texts.php:125
 msgid "PDF, Word, Excel, PowerPoint, PNG, JPEG, WebP, TXT or MD. Maximum 10 MB per file. Only the first 25 pages of a document are read; scanned pages are transcribed only for the first 10. Images and scans need a vision-capable AI provider. Files and URLs share a limit of 20 sources."
 msgstr ""
 
@@ -1880,12 +1985,12 @@ msgstr ""
 msgid "Permission"
 msgstr "许可"
 
-#: helpers/aiSummaryHelper.php:532
+#: helpers/aiSummaryHelper.php:579
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:200
 msgid "Phonetic heard"
 msgstr ""
 
-#: public/class-plugnmeet-public.php:435
+#: public/class-plugnmeet-public.php:446
 msgid "Play"
 msgstr "播放"
 
@@ -1893,11 +1998,37 @@ msgstr "播放"
 msgid "Play external videos in sync for everyone."
 msgstr "为所有人同步播放外部视频。"
 
-#: helpers/ajaxHelper.php:489
+#: helpers/helper.php:239
+msgid "Please enter text for every option."
+msgstr ""
+
+#: helpers/helper.php:246
+msgid "Please enter your answer before submitting."
+msgstr ""
+
+#: helpers/ajaxHelper.php:493
 msgid "Please enter your name to join the meeting."
 msgstr "请输入您的名字以加入会议。"
 
-#: admin/class-plugnmeet-admin.php:229 admin/class-plugnmeet-admin.php:230
+#: helpers/helper.php:243
+msgid "Please enter your question."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:157
+#: admin/partials/plugnmeet-admin-display-artifacts.php:50
+msgid "Please select a room to view artifacts."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:132
+#: admin/partials/plugnmeet-admin-display-recordings.php:60
+msgid "Please select a room to view recordings."
+msgstr ""
+
+#: helpers/helper.php:234
+msgid "Please select an option before submitting."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:233 admin/class-plugnmeet-admin.php:234
 msgid "Plug-N-Meet"
 msgstr "即插即用"
 
@@ -1925,12 +2056,24 @@ msgstr "plugNmeet 秘密"
 msgid "plugNmeet Server URL"
 msgstr "plugNmeet 服务器 URL"
 
-#: helpers/analyticsHelper.php:230
+#: helpers/helper.php:232
+msgid "Poll duration cannot exceed 60 minutes."
+msgstr ""
+
+#: helpers/helper.php:241
+msgid "Poll ID is required."
+msgstr ""
+
+#: helpers/helper.php:242
+msgid "Poll not found."
+msgstr ""
+
+#: helpers/analyticsHelper.php:234
 #: admin/partials/plugnmeet-admin-edit-room.php:173
 msgid "Polls"
 msgstr "民调"
 
-#: helpers/analyticsHelper.php:410
+#: helpers/analyticsHelper.php:414
 msgid "Poor"
 msgstr "较差"
 
@@ -1938,15 +2081,15 @@ msgstr "较差"
 msgid "Pre"
 msgstr "前"
 
-#: helpers/plugnmeet-help-texts.php:204
+#: helpers/plugnmeet-help-texts.php:203
 msgid "Pre-filled maximum AI session duration in minutes for new rooms (applies to session, audio, and avatar)."
 msgstr ""
 
-#: helpers/helper.php:1313
+#: helpers/helper.php:1472
 msgid "Preset instructions"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:301
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:393
 msgid "Previous session context"
 msgstr ""
 
@@ -1956,11 +2099,11 @@ msgstr ""
 msgid "Primary Color"
 msgstr "原色"
 
-#: helpers/analyticsHelper.php:399
+#: helpers/analyticsHelper.php:403
 msgid "Private Chat Messages"
 msgstr "私人聊天消息"
 
-#: helpers/aiSummaryHelper.php:607
+#: helpers/aiSummaryHelper.php:654
 msgid "Progress Log"
 msgstr ""
 
@@ -1968,18 +2111,22 @@ msgstr ""
 msgid "Progress log"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:403
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:312
+#: helpers/aiSummaryHelper.php:445
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:404
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:63
 msgid "Prompt tokens"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:632 admin/class-plugnmeet-room-page.php:280
+#: helpers/aiSummaryHelper.php:847 admin/class-plugnmeet-room-page.php:286
 msgid "Pronunciation assessment"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:536
+#: helpers/aiSummaryHelper.php:583
 msgid "Pronunciation issues"
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:113
+msgid "Provider specific avatar or face ID for this room. Leave empty to use the site default."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:79
@@ -1990,19 +2137,19 @@ msgstr "通过加密参与者之间的视频和音频流，提供强有力的安
 msgid "Public chat and file sharing."
 msgstr "公开聊天和文件共享。"
 
-#: helpers/analyticsHelper.php:398
+#: helpers/analyticsHelper.php:402
 msgid "Public Chat Messages"
 msgstr "公共聊天消息"
 
-#: helpers/plugnmeet-help-texts.php:127
+#: helpers/plugnmeet-help-texts.php:126
 msgid "Public web pages the AI agent may read for this session, one https:// URL on port 443 per line. No IP addresses or internal hosts. Files and URLs share a limit of 20 sources."
 msgstr ""
 
-#: helpers/helper.php:2251 admin/class-plugnmeet-rooms-list-table.php:77
+#: helpers/helper.php:2391 admin/class-plugnmeet-rooms-list-table.php:77
 msgid "Published"
 msgstr "发表"
 
-#: helpers/plugnmeet-help-texts.php:149
+#: helpers/plugnmeet-help-texts.php:148
 msgid "Published rooms are available to users on the room page. Unpublished rooms stay hidden until you publish them again."
 msgstr "已发布的房间会在房间页面上对用户开放。未发布的房间会保持隐藏，直到你再次发布它们。"
 
@@ -2010,12 +2157,12 @@ msgstr "已发布的房间会在房间页面上对用户开放。未发布的房
 msgid "Push high-quality streams via OBS/RTMP/WHIP."
 msgstr "通过OBS/RTMP/WHIP推送高质量流媒体。"
 
-#: helpers/analyticsHelper.php:236 helpers/aiSummaryHelper.php:489
+#: helpers/analyticsHelper.php:240 helpers/aiSummaryHelper.php:536
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:119
 msgid "Question"
 msgstr "问题"
 
-#: helpers/aiSummaryHelper.php:481
+#: helpers/aiSummaryHelper.php:528
 msgid "Quiz"
 msgstr ""
 
@@ -2023,7 +2170,11 @@ msgstr ""
 msgid "Quiz evaluation"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:347
+#: helpers/helper.php:244
+msgid "Quiz polls must have at least one correct answer."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:385
 msgid "Quizzes"
 msgstr ""
 
@@ -2032,7 +2183,7 @@ msgstr ""
 msgid "Quizzes: %1$d · Correct answers: %2$d · Accuracy: %3$d%%"
 msgstr ""
 
-#: helpers/analyticsHelper.php:392
+#: helpers/analyticsHelper.php:396
 msgid "Raise Hand Count"
 msgstr "举手计数"
 
@@ -2057,21 +2208,21 @@ msgstr ""
 msgid "Recording date"
 msgstr "录制日期"
 
-#: helpers/analyticsHelper.php:364
+#: helpers/analyticsHelper.php:368
 msgid "Recording Status Count"
 msgstr "记录状态计数"
 
-#: admin/class-plugnmeet-admin.php:251
+#: admin/class-plugnmeet-admin.php:255
 #: admin/class-plugnmeet-rooms-list-table.php:110
 #: public/partials/parts/recordings.php:20
 msgid "Recordings"
 msgstr "录音"
 
-#: helpers/aiSummaryHelper.php:573
+#: helpers/aiSummaryHelper.php:620
 msgid "Recurring pronunciation issues"
 msgstr ""
 
-#: helpers/ajaxHelper.php:631
+#: helpers/ajaxHelper.php:635
 msgid "Redirecting you to the meeting..."
 msgstr "正在跳转至会议..."
 
@@ -2079,36 +2230,36 @@ msgstr "正在跳转至会议..."
 msgid "Redirecting..."
 msgstr "转向......"
 
-#: helpers/helper.php:291 admin/class-plugnmeet-admin.php:187
+#: helpers/helper.php:439 admin/class-plugnmeet-admin.php:191
 msgid "Remove"
 msgstr ""
 
-#: helpers/helper.php:1563 admin/class-plugnmeet-admin.php:205
+#: helpers/helper.php:1709 admin/class-plugnmeet-admin.php:209
 msgid "Remove user"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:201
+#: admin/class-plugnmeet-admin.php:205
 msgid "Replace the current agent instructions with the selected preset?"
-msgstr ""
-
-#: helpers/helper.php:1363
-msgid "Reply language"
 msgstr ""
 
 #: admin/partials/form-parts/permission.php:84
 msgid "Require <br/> Password"
 msgstr "需要 <br/> 密码"
 
-#: helpers/plugnmeet-help-texts.php:166
+#: helpers/plugnmeet-help-texts.php:165
 msgid "Require users with this role to enter a password before joining, depending on their join mode."
 msgstr "要求拥有此角色的用户在加入前输入密码，具体取决于他们的加入模式。"
 
-#: helpers/helper.php:1520
+#: helpers/helper.php:1666
 msgid "Required milestones (one per line)"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:402
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:311
+#: helpers/helper.php:249
+msgid "Results will be available once the poll is closed."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:444
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:403
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:62
 #: admin/partials/form-parts/permission.php:81
 msgid "Role"
@@ -2122,15 +2273,15 @@ msgstr "房间"
 msgid "Room access per WordPress role."
 msgstr "按WordPress角色访问房间。"
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:102
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:111
 msgid "Room Analytics"
 msgstr "房间分析"
 
-#: helpers/analyticsHelper.php:359
+#: helpers/analyticsHelper.php:363
 msgid "Room Creation Time"
 msgstr "房间创建时间"
 
-#: admin/class-plugnmeet-admin.php:773
+#: admin/class-plugnmeet-admin.php:779
 msgid "Room deleted successfully"
 msgstr "房间已成功删除"
 
@@ -2138,15 +2289,15 @@ msgstr "房间已成功删除"
 msgid "Room description"
 msgstr "房间描述"
 
-#: helpers/analyticsHelper.php:361
+#: helpers/analyticsHelper.php:365
 msgid "Room Duration"
 msgstr "房间时长"
 
-#: helpers/helper.php:323
+#: helpers/helper.php:471
 msgid "Room duration"
 msgstr "房间时长"
 
-#: helpers/analyticsHelper.php:360
+#: helpers/analyticsHelper.php:364
 msgid "Room Ended Time"
 msgstr "房间结束时间"
 
@@ -2159,7 +2310,7 @@ msgstr "客房特色"
 msgid "Room Host Page"
 msgstr "房间主持页面"
 
-#: helpers/analyticsHelper.php:357 admin/class-plugnmeet-room-page.php:200
+#: helpers/analyticsHelper.php:361 admin/class-plugnmeet-room-page.php:205
 msgid "Room ID"
 msgstr "房间编号"
 
@@ -2172,7 +2323,11 @@ msgstr "房间 ID"
 msgid "room Id is missing"
 msgstr "房间 ID 缺失"
 
-#: public/class-plugnmeet-public.php:348
+#: helpers/helper.php:245
+msgid "Room ID is required."
+msgstr ""
+
+#: public/class-plugnmeet-public.php:359
 msgid "Room ID not provided for the shortcode."
 msgstr "短码未提供房间编号。"
 
@@ -2180,7 +2335,7 @@ msgstr "短码未提供房间编号。"
 msgid "Room identity, passwords and welcome message."
 msgstr "房间身份、密码和欢迎信息。"
 
-#: helpers/analyticsHelper.php:176
+#: helpers/analyticsHelper.php:180
 msgid "Room Info"
 msgstr "房间信息"
 
@@ -2192,11 +2347,11 @@ msgstr ""
 msgid "Room Slug Path"
 msgstr "房间蛞蝓之路"
 
-#: helpers/helper.php:2260
+#: helpers/helper.php:2400
 msgid "Room Status"
 msgstr "房间状态"
 
-#: helpers/analyticsHelper.php:358
+#: helpers/analyticsHelper.php:362
 #: admin/class-plugnmeet-rooms-list-table.php:88
 msgid "Room Title"
 msgstr "房间标题"
@@ -2205,22 +2360,26 @@ msgstr "房间标题"
 msgid "Room title"
 msgstr "房间标题"
 
-#: admin/class-plugnmeet-admin.php:241
+#: helpers/helper.php:208
+msgid "Room-Id header is missing"
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:245
 #: admin/class-plugnmeet-rooms-list-table.php:24
 #: admin/partials/plugnmeet-admin-display-rooms.php:21
 msgid "Rooms"
 msgstr "房间"
 
-#: helpers/analyticsHelper.php:365
+#: helpers/analyticsHelper.php:369
 msgid "RTMP Status Count"
 msgstr "RTMP状态计数"
 
-#: helpers/aiSummaryHelper.php:338
+#: helpers/aiSummaryHelper.php:369
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:88
 msgid "Rubric notes"
 msgstr ""
 
-#: helpers/helper.php:1243
+#: helpers/helper.php:1386
 msgid "Run AI agent in this room"
 msgstr ""
 
@@ -2228,12 +2387,12 @@ msgstr ""
 msgid "Runs an AI agent in this room. The agent takes part in the conversation and follows the limits and instructions set below. In AI agent room mode the agent always runs, so this option is not shown."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:534
+#: helpers/aiSummaryHelper.php:581
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:202
 msgid "Score"
 msgstr ""
 
-#: helpers/analyticsHelper.php:396
+#: helpers/analyticsHelper.php:400
 msgid "Screen Share Status Changes"
 msgstr "屏幕共享状态变更"
 
@@ -2249,7 +2408,7 @@ msgstr "搜索"
 msgid "Search by name or email"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:203
+#: admin/class-plugnmeet-admin.php:207
 msgid "Searching…"
 msgstr ""
 
@@ -2259,11 +2418,11 @@ msgstr ""
 msgid "Secondary Color"
 msgstr "辅助颜色"
 
-#: helpers/analyticsHelper.php:136
+#: helpers/analyticsHelper.php:140
 msgid "See Excel Report"
 msgstr "参见Excel报告"
 
-#: helpers/aiSummaryHelper.php:578
+#: helpers/aiSummaryHelper.php:625
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:173
 msgid "Segment"
 msgstr ""
@@ -2276,7 +2435,7 @@ msgstr "选择页面"
 msgid "Select All"
 msgstr "全选"
 
-#: admin/class-plugnmeet-admin.php:181
+#: admin/class-plugnmeet-admin.php:185
 msgid "Select knowledge files"
 msgstr ""
 
@@ -2293,27 +2452,33 @@ msgstr ""
 msgid "Selected"
 msgstr ""
 
-#: helpers/helper.php:1574
+#: helpers/helper.php:1720
 msgid "Selected users"
+msgstr ""
+
+#. %s: the raw error message returned by the plugNmeet server.
+#: helpers/helper.php:179
+#, php-format
+msgid "Server message: %s"
 msgstr ""
 
 #: admin/class-plugnmeet-settings-page.php:275
 msgid "Server Settings"
 msgstr "服务器设置"
 
-#: helpers/aiSummaryHelper.php:629 admin/class-plugnmeet-room-page.php:277
+#: helpers/aiSummaryHelper.php:844 admin/class-plugnmeet-room-page.php:283
 msgid "Session"
 msgstr ""
 
-#: helpers/helper.php:1250
+#: helpers/helper.php:1393
 msgid "Session mode"
 msgstr ""
 
-#: helpers/helper.php:1326
+#: helpers/helper.php:1485
 msgid "Session topic"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:148
+#: helpers/plugnmeet-help-texts.php:147
 msgid "Set this value to limit how many users can join the session at the same time. Set it to 0 to allow unlimited participants. This value cannot be changed after the session has started — the new limit will apply from the next session, or you can end the current session to apply it immediately."
 msgstr "设置此值以限制同时加入会话的用户数量。将该值设为0以允许无限参与者。会话开始后该值无法更改——新的限制将从下一次会话开始生效，或者你可以立即结束当前会话以立即应用。"
 
@@ -2321,7 +2486,7 @@ msgstr "设置此值以限制同时加入会话的用户数量。将该值设为
 msgid "Setting saved"
 msgstr "设置已保存"
 
-#: admin/class-plugnmeet-admin.php:270 admin/class-plugnmeet-admin.php:271
+#: admin/class-plugnmeet-admin.php:274 admin/class-plugnmeet-admin.php:275
 msgid "Settings"
 msgstr "设置"
 
@@ -2333,7 +2498,7 @@ msgstr ""
 msgid "Shared notepad"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:229
+#: helpers/plugnmeet-help-texts.php:228
 msgid "Short identifier used to reference MCP server %d."
 msgstr ""
 
@@ -2353,7 +2518,11 @@ msgstr "在会话中展示外部内容。"
 msgid "Show recordings"
 msgstr "显示录音"
 
-#: helpers/plugnmeet-help-texts.php:114
+#: helpers/helper.php:1425
+msgid "Show the AI agent as a lip-synced talking avatar during the session. Avatar video minutes are limited by the session duration and billed separately."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:112
 msgid "Show the AI agent with a lip-synced talking avatar during the session."
 msgstr ""
 
@@ -2370,20 +2539,28 @@ msgstr ""
 msgid "SIP dial-in"
 msgstr ""
 
-#: helpers/helper.php:1383
+#: helpers/helper.php:284
+msgid "SIP dial-in is already enabled for this room."
+msgstr ""
+
+#: helpers/helper.php:226
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: helpers/helper.php:1582
 msgid "Speaking rate"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:517
+#: helpers/aiSummaryHelper.php:564
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:148
 msgid "Speech evaluation"
 msgstr ""
 
-#: helpers/analyticsHelper.php:366
+#: helpers/analyticsHelper.php:370
 msgid "Speech Service Total Usage"
 msgstr "语音服务总使用量"
 
-#: helpers/analyticsHelper.php:397
+#: helpers/analyticsHelper.php:401
 msgid "Speech Services Usage"
 msgstr "语音服务的使用"
 
@@ -2391,20 +2568,16 @@ msgstr "语音服务的使用"
 msgid "Split participants into sub-rooms."
 msgstr "将参与者分成子房间。"
 
-#: helpers/helper.php:1356
-msgid "Spoken language"
-msgstr ""
-
 #: public/partials/parts/login-form.php:55
 msgid "Start AI Session"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:324
+#: helpers/aiSummaryHelper.php:355
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:17
 msgid "Started at"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:612
+#: helpers/aiSummaryHelper.php:659
 #: admin/class-plugnmeet-rooms-list-table.php:93
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:246
 msgid "Status"
@@ -2418,26 +2591,26 @@ msgstr "静音时停止麦克风轨道"
 msgid "Stream the session to external platforms."
 msgstr "将会话流式传输到外部平台。"
 
-#: helpers/helper.php:1467
+#: helpers/helper.php:1613
 msgid "Strict topic enforcement"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:335
+#: helpers/aiSummaryHelper.php:366
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:34
 msgid "Struggled with"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:320 helpers/aiSummaryHelper.php:529
+#: helpers/aiSummaryHelper.php:351 helpers/aiSummaryHelper.php:576
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:197
 msgid "Student"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:674
+#: helpers/aiSummaryHelper.php:691
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:298
 msgid "Student did"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:75
+#: admin/class-plugnmeet-room-page.php:79
 msgid "Styling for the room page on your site."
 msgstr "为你网站上的房间页面做样式设计。"
 
@@ -2449,21 +2622,21 @@ msgstr "提交"
 msgid "Subtopics the AI agent may discuss, one per line. Leave empty to allow any subtopic of the session topic."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:371 helpers/aiSummaryHelper.php:709
+#: helpers/aiSummaryHelper.php:379 helpers/aiSummaryHelper.php:726
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:361
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:374
 msgid "Success criteria"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:483
+#: admin/class-plugnmeet-admin.php:487
 msgid "Successfully saved room data"
 msgstr "已成功保存会议室数据"
 
-#: admin/class-plugnmeet-admin.php:520
+#: admin/class-plugnmeet-admin.php:524
 msgid "Successfully updated room data"
 msgstr "已成功更新会议室数据"
 
-#: helpers/aiSummaryHelper.php:631 admin/class-plugnmeet-room-page.php:279
+#: helpers/aiSummaryHelper.php:846 admin/class-plugnmeet-room-page.php:285
 msgid "Summaries"
 msgstr ""
 
@@ -2471,108 +2644,182 @@ msgstr ""
 msgid "Summarize model"
 msgstr ""
 
-#: helpers/helper.php:1159
+#: helpers/helper.php:1307
 msgid "Summary instructions"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:672
+#: helpers/aiSummaryHelper.php:689
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:296
 msgid "Surface"
 msgstr ""
 
-#: helpers/analyticsHelper.php:388
+#: helpers/analyticsHelper.php:392
 msgid "Talked Count"
 msgstr "发言次数"
 
-#: helpers/analyticsHelper.php:389
+#: helpers/analyticsHelper.php:393
 msgid "Talked Duration"
 msgstr "通话时长"
+
+#: helpers/helper.php:1424
+msgid "Talking avatar"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:403 helpers/aiSummaryHelper.php:448
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:408
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:67
+msgid "Text items"
+msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:44
 msgid "The absolute master switch for all chat functions. If disabled, the entire chat area is removed for everyone, including moderators. No public or private chat will be possible."
 msgstr "所有聊天功能的绝对主开关。如果禁用，整个聊天区域将被移除，包括版主。公开或私密聊天将不复存在。"
 
-#: helpers/plugnmeet-help-texts.php:155 helpers/plugnmeet-help-texts.php:191
+#: helpers/plugnmeet-help-texts.php:154 helpers/plugnmeet-help-texts.php:190
 msgid "The accent color used for secondary UI elements."
 msgstr "用于辅助UI元素的点缀色。"
 
-#: admin/class-plugnmeet-admin.php:651
+#: admin/class-plugnmeet-admin.php:655
 msgid "The AI agent needs a topic. Please fill in the session topic."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:657
+#: admin/class-plugnmeet-admin.php:661
 msgid "The AI agent needs instructions. Please fill in the agent instructions."
 msgstr ""
 
-#: helpers/helper.php:1294
+#: helpers/helper.php:1453
 msgid "The AI agent reads these files and pages during the session and grounds its answers in them. Without any source it answers mostly from its general training knowledge."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:654
+#: admin/class-plugnmeet-admin.php:658
 msgid "The AI agent session topic must be 200 characters or shorter."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:576
+#: admin/class-plugnmeet-admin.php:580
 msgid "The AI agent uses at most %d knowledge sources. Remove some files or URLs."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:211
+#: helpers/helper.php:196
+msgid "The analytics could not be fetched."
+msgstr ""
+
+#: helpers/helper.php:192
+msgid "The analytics file could not be deleted."
+msgstr ""
+
+#: helpers/helper.php:198
+msgid "The analytics file could not be found."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:210
 msgid "The API key used to authenticate against the avatar provider. It is never stored in the room metadata."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:218
+#: helpers/plugnmeet-help-texts.php:217
 msgid "The API key used to authenticate against the custom AI provider. It is stored unencrypted in the WordPress options table."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:174
+#: helpers/plugnmeet-help-texts.php:173
 msgid "The API secret provided by your PlugNmeet server used for secure authentication."
 msgstr "你的 PlugNmeet 服务器提供的 API 秘密用于安全认证。"
 
-#: helpers/plugnmeet-help-texts.php:182
+#: helpers/helper.php:199
+msgid "The artifact could not be deleted."
+msgstr ""
+
+#: helpers/helper.php:205
+msgid "The artifact could not be found."
+msgstr ""
+
+#: helpers/helper.php:203
+msgid "The artifact does not have a downloadable file."
+msgstr ""
+
+#: helpers/helper.php:201
+msgid "The artifacts could not be fetched."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:181
 msgid "The audio quality profile optimized for the session."
 msgstr "音频质量配置文件为会话优化。"
 
-#: helpers/plugnmeet-help-texts.php:209
+#: helpers/plugnmeet-help-texts.php:208
 msgid "The avatar provider used for bring-your-own-key requests."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:172
+#: helpers/plugnmeet-help-texts.php:171
 msgid "The base URL of your PlugNmeet server (e.g., https://pnm.example.com)."
 msgstr "你 PlugNmeet 服务器的基础网址（例如 https://pnm.example.com）。"
 
-#: helpers/plugnmeet-help-texts.php:179
+#: helpers/helper.php:214
+msgid "The document link is not a valid URL."
+msgstr ""
+
+#: helpers/helper.php:195
+msgid "The download link could not be created."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:178
 msgid "The encoding standard for video transmission. VP8 is the default and offers the widest browser compatibility. VP9 offers a superior balance of video quality, CPU efficiency and low latency, and automatically falls back to VP8 on older browsers. <strong>Warning:</strong> Advanced codecs like AV1 require modern browser support; ensure your users are on compatible setups if you deviate from the default."
 msgstr "视频传输的编码标准。VP8是默认格式，提供最广泛的浏览器兼容性。VP9在视频质量、CPU效率和低延迟之间实现了更优的平衡，并在旧浏览器上自动回退到VP8。 <strong>警告：</strong> 像AV1这样的高级编解码器需要现代浏览器支持;如果你偏离默认设置，请确保用户使用兼容的设置。"
 
-#: helpers/plugnmeet-help-texts.php:230
+#: helpers/plugnmeet-help-texts.php:229
 msgid "The endpoint URL of MCP server %d."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:188
+#: helpers/helper.php:212
+msgid "The file could not be converted."
+msgstr ""
+
+#: helpers/helper.php:217
+msgid "The file could not be finalized. Please try again."
+msgstr ""
+
+#: helpers/helper.php:219
+msgid "The file could not be found."
+msgstr ""
+
+#: helpers/helper.php:227
+msgid "The file could not be uploaded. Please try again."
+msgstr ""
+
+#: helpers/helper.php:221
+msgid "The file is larger than the maximum allowed size."
+msgstr ""
+
+#: helpers/helper.php:213
+msgid "The file path is missing."
+msgstr ""
+
+#: helpers/helper.php:215
+msgid "The file path is not valid."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:187
 msgid "The first part of every room link. The default plugnmeet/room gives links like yoursite.com/plugnmeet/room/room-id; you can change it to any word you prefer, e.g. meetings. After changing it, go to Settings > Permalinks and simply click \"Save Changes\"."
 msgstr "每个房间链接的第一部分。默认的 plugnmeet/room 会提供像 yoursite.com/plugnmeet/room/room-id;你可以改成任何你喜欢的词，比如会议。更改后，进入设置>永久链接，点击“保存更改”。"
 
-#: helpers/plugnmeet-help-texts.php:205
+#: helpers/plugnmeet-help-texts.php:204
 msgid "The highest AI session duration in minutes that a room can set (maximum 120)."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:203
+#: helpers/plugnmeet-help-texts.php:202
 msgid "The highest number of AI sessions a room can allow to run at the same time."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:180
+#: helpers/plugnmeet-help-texts.php:179
 msgid "The initial resolution setting for participant cameras."
 msgstr "参与式摄像头的初始分辨率设置。"
 
-#: helpers/plugnmeet-help-texts.php:181
+#: helpers/plugnmeet-help-texts.php:180
 msgid "The initial resolution setting for screen sharing."
 msgstr "屏幕共享的初始分辨率设置。"
 
-#: helpers/ajaxHelper.php:336
+#: helpers/ajaxHelper.php:340
 msgid "The item was deleted successfully."
 msgstr "该项目已成功删除。"
 
-#: helpers/plugnmeet-help-texts.php:198
+#: helpers/plugnmeet-help-texts.php:197
 msgid "The main color of the selected frontend design: the Join button, accents and focus rings on the room page. Leave blank to use the design's default."
 msgstr "所选前端设计的主色：房间页面上的“加入”按钮、强调和焦点环。保留空白以使用设计默认颜色。"
 
@@ -2580,23 +2827,35 @@ msgstr "所选前端设计的主色：房间页面上的“加入”按钮、强
 msgid "The master switch for all AI-powered capabilities. If disabled, specific features like AI Chat and Meeting Summarization will be hidden, even if Insights is active."
 msgstr "所有AI驱动功能的主开关。如果禁用，像AI聊天和会议摘要这样的特定功能将被隐藏，即使Insights处于激活状态。"
 
+#: helpers/helper.php:255
+msgid "The maximum allowed storage capacity has been exceeded."
+msgstr ""
+
+#: helpers/helper.php:254
+msgid "The maximum number of concurrent recorder tasks has been reached."
+msgstr ""
+
 #: helpers/plugnmeet-help-texts.php:62
 msgid "The maximum number of sub-rooms a moderator can create within a single session."
 msgstr "主持人在单场次内最多可创建的子房间数量。"
 
-#: helpers/ajaxHelper.php:563
+#: helpers/ajaxHelper.php:567
 msgid "The meeting has not started yet. Please wait for a moderator to begin the session."
 msgstr "会议还没开始。请等待主持人开始本场。"
 
-#: helpers/plugnmeet-help-texts.php:221
+#: helpers/helper.php:230
+msgid "The meeting is full. You cannot join at this time."
+msgstr ""
+
+#: helpers/plugnmeet-help-texts.php:220
 msgid "The model used for realtime voice sessions. Leave empty to use the provider default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:222
+#: helpers/plugnmeet-help-texts.php:221
 msgid "The model used for tool delegation tasks. Leave empty to use the provider default."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:223
+#: helpers/plugnmeet-help-texts.php:222
 msgid "The model used to summarize AI sessions. Leave empty to use the provider default."
 msgstr ""
 
@@ -2604,27 +2863,27 @@ msgstr ""
 msgid "The name participants see for the AI agent."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:143
+#: helpers/plugnmeet-help-texts.php:142
 msgid "The name used for the meeting header. It helps participants identify the session."
 msgstr "会议标题的名称。它帮助参与者识别会议内容。"
 
-#: helpers/plugnmeet-help-texts.php:187
+#: helpers/plugnmeet-help-texts.php:186
 msgid "The page a room link opens on. By default the room opens inside your theme's normal layout; for a clean, distraction-free meeting view, create an empty page (Pages > Add New) and select it here. After changing, go to Settings > Permalinks and simply click \"Save Changes\"."
 msgstr "房间链接打开的页面。默认情况下，房间会在你主题的正常布局中打开;为了获得干净、无干扰的会议视图，创建一个空白页面（页面>添加新页面），并在这里选择。更改后，进入设置>永久链接，点击“保存更改”即可。"
 
-#: helpers/plugnmeet-help-texts.php:145
+#: helpers/plugnmeet-help-texts.php:144
 msgid "The password required to join this room as a moderator. It is auto-generated when the room is created and can be replaced."
 msgstr "作为主持人加入该房间所需的密码。该密码在创建房间时自动生成，可以更换。"
 
-#: helpers/plugnmeet-help-texts.php:146
+#: helpers/plugnmeet-help-texts.php:145
 msgid "The password required to join this room as an attendee. It is auto-generated when the room is created and can be replaced."
 msgstr "作为参与者加入该房间所需的密码。该密码在房间创建时自动生成，可以替换。"
 
-#: helpers/ajaxHelper.php:692
+#: helpers/ajaxHelper.php:696
 msgid "The password you entered is incorrect. Please try again."
 msgstr "你输入的密码是错误的。请再试一次。"
 
-#: helpers/plugnmeet-help-texts.php:156 helpers/plugnmeet-help-texts.php:192
+#: helpers/plugnmeet-help-texts.php:155 helpers/plugnmeet-help-texts.php:191
 msgid "The primary background color of the interface."
 msgstr "界面的主背景色。"
 
@@ -2640,43 +2899,107 @@ msgstr "所有数据驱动功能的主开关。如果禁用，所有子选项，
 msgid "The primary master switch for all recording features. If disabled, both cloud and local recording options will be hidden from moderators."
 msgstr "所有录制功能的主主交换机。如果禁用，云端和本地录制选项都会对版主隐藏。"
 
-#: helpers/plugnmeet-help-texts.php:217
+#: helpers/plugnmeet-help-texts.php:216
 msgid "The provider used for bring-your-own-key requests."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:210
+#: helpers/plugnmeet-help-texts.php:209
 msgid "The provider-specific avatar or face ID used for custom avatar requests. Leave empty to use the provider default."
 msgstr ""
 
-#: helpers/ajaxHelper.php:414
+#: helpers/helper.php:250
+msgid "The recording could not be deleted."
+msgstr ""
+
+#: helpers/helper.php:259
+msgid "The recording could not be found."
+msgstr ""
+
+#: helpers/helper.php:265
+msgid "The recording could not be updated."
+msgstr ""
+
+#: helpers/helper.php:260
+msgid "The recording request could not be completed. Please try again."
+msgstr ""
+
+#: helpers/ajaxHelper.php:418
 msgid "The recording was deleted successfully."
 msgstr "该录音被成功删除。"
 
-#: helpers/ajaxHelper.php:462
+#: helpers/ajaxHelper.php:466
 msgid "The recordings are being merged. This may take a few moments."
 msgstr "录音正在合并。这可能需要几分钟。"
 
-#: admin/class-plugnmeet-admin.php:696
+#: helpers/helper.php:251
+msgid "The recordings could not be fetched."
+msgstr ""
+
+#: helpers/helper.php:256
+msgid "The recordings could not be merged."
+msgstr ""
+
+#: helpers/helper.php:279
+msgid "The requested room does not match your session."
+msgstr ""
+
+#: admin/class-plugnmeet-admin.php:698
 msgid "The required activity count must be between 0 and 20."
 msgstr ""
 
-#: helpers/ajaxHelper.php:504 helpers/ajaxHelper.php:655
+#: helpers/helper.php:266
+msgid "The room could not be ended. Please try again."
+msgstr ""
+
+#: helpers/helper.php:283
+msgid "The room could not be found."
+msgstr ""
+
+#: helpers/helper.php:281
+msgid "The room ID is missing."
+msgstr ""
+
+#: helpers/helper.php:292
+msgid "The room information could not be found."
+msgstr ""
+
+#: helpers/helper.php:262
+msgid "The room information is missing, so the recording task cannot be started."
+msgstr ""
+
+#: helpers/helper.php:294
+msgid "The room session does not match your session."
+msgstr ""
+
+#: helpers/ajaxHelper.php:508 helpers/ajaxHelper.php:659
 msgid "The room you are trying to join does not exist."
 msgstr "你想加入的房间不存在。"
 
-#: helpers/plugnmeet-help-texts.php:199
+#: helpers/plugnmeet-help-texts.php:198
 msgid "The secondary color of the selected frontend design: soft backgrounds and the recordings table header. Leave blank to use the design's default."
 msgstr "所选前端设计的次要颜色：柔和背景和录制表头。保留空格以使用设计默认。"
 
-#: helpers/plugnmeet-help-texts.php:173
+#: helpers/plugnmeet-help-texts.php:172
 msgid "The unique API key provided by your PlugNmeet server."
 msgstr "你的PlugMeet服务器提供的独特API密钥。"
 
-#: helpers/plugnmeet-help-texts.php:142
+#: helpers/plugnmeet-help-texts.php:141
 msgid "The unique ID of this room and everything tied to it. The SDK uses this ID to create the room, and recordings, artifacts and other room data will always be linked to it. It is generated automatically and cannot be changed. The second field shows the WordPress shortcode you can paste into any post or page to embed this room."
 msgstr "该房间及其相关内容的唯一ID。SDK使用该ID创建房间，录音、文物和其他房间数据始终关联到该ID。该ID自动生成，无法更改。第二个字段显示WordPress的短代码，您可以粘贴到任何帖子或页面中嵌入该房间。"
 
-#: helpers/helper.php:1510
+#: helpers/helper.php:211
+msgid "The uploaded file parts could not be found. Please upload the file again."
+msgstr ""
+
+#: helpers/helper.php:286
+msgid "The user could not be found."
+msgstr ""
+
+#: helpers/helper.php:288
+msgid "The user ID may only contain letters, numbers, '-' and '_'."
+msgstr ""
+
+#: helpers/helper.php:1513
 msgid "The whiteboard and notepad give the agent extra tools. Each enabled tool is sent to the model on every turn, so turning off the ones you do not need keeps sessions faster and cheaper."
 msgstr ""
 
@@ -2692,51 +3015,99 @@ msgstr "主题默认（无插件CSS）"
 msgid "This AI session is restricted to selected registered users. Please log in to your account to start the session."
 msgstr ""
 
-#: helpers/ajaxHelper.php:534
+#: helpers/ajaxHelper.php:538
 msgid "This AI session is restricted to selected users. Guest access is not available; please log in with an authorized account."
 msgstr ""
 
-#: helpers/helper.php:295
+#: helpers/helper.php:204
+msgid "This artifact type is not downloadable."
+msgstr ""
+
+#: helpers/helper.php:267
+msgid "This feature is not enabled for this room."
+msgstr ""
+
+#: helpers/helper.php:443
 msgid "This file no longer exists"
+msgstr ""
+
+#: helpers/helper.php:222
+msgid "This file type is not allowed."
+msgstr ""
+
+#: helpers/helper.php:291
+msgid "This meeting has ended."
+msgstr ""
+
+#: helpers/helper.php:293
+msgid "This meeting is not running."
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:58
 msgid "This message is shown to users while they are waiting to be admitted to the room. Use it to share instructions, expectations, or helpful information before the session starts."
 msgstr "该信息在用户等待进入房间时会显示。在会议开始前，请用它分享指示、期望或有用信息。"
 
-#: helpers/ajaxHelper.php:507 helpers/ajaxHelper.php:659
+#: helpers/helper.php:289
+msgid "This name is reserved and can't be used."
+msgstr ""
+
+#: helpers/helper.php:240
+msgid "This poll is closed."
+msgstr ""
+
+#: helpers/helper.php:280
+msgid "This room ID is not allowed."
+msgstr ""
+
+#: helpers/helper.php:282
+msgid "This room is not active."
+msgstr ""
+
+#: helpers/ajaxHelper.php:511 helpers/ajaxHelper.php:663
 msgid "This room is not currently active. Please contact the administrator."
 msgstr "该房间目前不活跃。请联系管理员。"
 
-#: helpers/aiSummaryHelper.php:581
+#: helpers/helper.php:290
+msgid "This user ID is reserved and can't be used."
+msgstr ""
+
+#: helpers/helper.php:296
+msgid "This user is not online."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:628
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:176
 msgid "Tip"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:671
+#: helpers/aiSummaryHelper.php:688
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:295
 msgid "Title"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:291 admin/class-plugnmeet-admin.php:393
-#: admin/class-plugnmeet-admin.php:744
+#: admin/class-plugnmeet-admin.php:295 admin/class-plugnmeet-admin.php:397
+#: admin/class-plugnmeet-admin.php:750
 msgid "Token mismatched"
 msgstr "令牌不匹配"
 
-#: admin/class-plugnmeet-room-page.php:213
+#: admin/class-plugnmeet-room-page.php:218
 msgid "Token Usage"
 msgstr "令牌使用"
 
-#: helpers/aiSummaryHelper.php:323
+#: helpers/helper.php:276
+msgid "Too many pre-assigned breakout rooms."
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:354
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:16
 msgid "Topic"
 msgstr ""
 
-#: helpers/helper.php:1450
+#: helpers/helper.php:1596
 msgid "Topic boundaries & guardrails"
 msgstr ""
 
-#: helpers/helper.php:1474
+#: helpers/helper.php:1620
 msgid "Topic reminder interval (turns)"
 msgstr ""
 
@@ -2744,22 +3115,22 @@ msgstr ""
 msgid "Topics the AI agent must not discuss, one per line. When a participant brings one of them up, the agent politely redirects the conversation back to the session topic."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:431
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:337
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:86
+#: helpers/aiSummaryHelper.php:477
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:435
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:92
 msgid "Total"
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:152
+#: admin/class-plugnmeet-admin.php:154
 msgid "Total artifacts"
 msgstr "会议产物总数"
 
-#: helpers/aiSummaryHelper.php:343
+#: helpers/aiSummaryHelper.php:381
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:29
 msgid "Total cost"
 msgstr ""
 
-#: helpers/analyticsHelper.php:362
+#: helpers/analyticsHelper.php:366
 msgid "Total Participants"
 msgstr "参赛总人数"
 
@@ -2767,9 +3138,9 @@ msgstr "参赛总人数"
 msgid "Total recordings"
 msgstr "总录音"
 
-#: helpers/aiSummaryHelper.php:342 helpers/aiSummaryHelper.php:405
+#: helpers/aiSummaryHelper.php:380 helpers/aiSummaryHelper.php:447
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:28
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:314
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:406
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:65
 msgid "Total tokens"
 msgstr ""
@@ -2782,23 +3153,23 @@ msgstr "跟踪本次会议的参与和参与度数据。"
 msgid "Transcription, chat translation and AI tools."
 msgstr "转录、聊天翻译和AI工具。"
 
-#: helpers/aiSummaryHelper.php:327
+#: helpers/aiSummaryHelper.php:358
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:27
 msgid "Turns"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:201
+#: admin/class-plugnmeet-room-page.php:206
 #: admin/partials/plugnmeet-admin-display-artifacts.php:40
 msgid "Type"
 msgstr "类型"
 
-#: helpers/helper.php:1523
+#: helpers/helper.php:1669
 msgid "Understand the problem statement\n"
 "Complete a practice example"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:341
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:291
+#: helpers/aiSummaryHelper.php:372
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:340
 msgid "Unfinished subtopics"
 msgstr ""
 
@@ -2806,11 +3177,11 @@ msgstr ""
 msgid "Unlocks an interactive drawing space for the session. Use it for sketching diagrams, solving math problems visually, or letting participants annotate shared content."
 msgstr "为课程解锁互动绘图空间。用于绘制图表、视觉解题或让参与者批注共享内容。"
 
-#: helpers/helper.php:2255 admin/class-plugnmeet-rooms-list-table.php:77
+#: helpers/helper.php:2395 admin/class-plugnmeet-rooms-list-table.php:77
 msgid "Unpublished"
 msgstr "发表"
 
-#: admin/class-plugnmeet-admin.php:338
+#: admin/class-plugnmeet-admin.php:342
 msgid "Unzip failed"
 msgstr "解压缩失败"
 
@@ -2818,11 +3189,11 @@ msgstr "解压缩失败"
 msgid "Update"
 msgstr "更新"
 
-#: admin/class-plugnmeet-admin.php:335
+#: admin/class-plugnmeet-admin.php:339
 msgid "Updated client successfully"
 msgstr "已成功更新客户端"
 
-#: helpers/plugnmeet-help-texts.php:158 helpers/plugnmeet-help-texts.php:184
+#: helpers/plugnmeet-help-texts.php:157 helpers/plugnmeet-help-texts.php:183
 msgid "Upload your logo to the meeting room. If left blank, the default PlugNmeet logo will be used."
 msgstr "将您的标志上传到会议室。如果留空，将使用默认的PlugNmeet标志。"
 
@@ -2832,30 +3203,30 @@ msgstr "将您的标志上传到会议室。如果留空，将使用默认的Plu
 msgid "Upload/Select image"
 msgstr "上传/选择图片"
 
-#: helpers/aiSummaryHelper.php:393
+#: helpers/aiSummaryHelper.php:435
 msgid "Usage"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:307
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:399
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:58
 msgid "Usage breakdown"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:373 helpers/aiSummaryHelper.php:470
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:377
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:97
+#: helpers/aiSummaryHelper.php:415 helpers/aiSummaryHelper.php:517
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:478
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:106
 msgid "Usage marked as included ran on your own provider key and is billed by that provider, not by plugNmeet."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:182
+#: admin/class-plugnmeet-admin.php:186
 msgid "Use these files"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:216
+#: helpers/plugnmeet-help-texts.php:215
 msgid "Use your own AI provider credentials and models instead of the plugNmeet defaults."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:208
+#: helpers/plugnmeet-help-texts.php:207
 msgid "Use your own avatar provider credentials and avatar instead of the plugNmeet defaults."
 msgstr ""
 
@@ -2864,12 +3235,12 @@ msgstr ""
 msgid "Used"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:115
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:124
 msgid "User Analytics"
 msgstr "用户分析"
 
-#: helpers/analyticsHelper.php:378 helpers/analyticsHelper.php:379
-#: helpers/analyticsHelper.php:380 helpers/aiSummaryHelper.php:321
+#: helpers/analyticsHelper.php:382 helpers/analyticsHelper.php:383
+#: helpers/analyticsHelper.php:384 helpers/aiSummaryHelper.php:352
 msgid "User ID"
 msgstr "用户ID"
 
@@ -2878,19 +3249,23 @@ msgstr "用户ID"
 msgid "User ID: %s"
 msgstr ""
 
-#: helpers/analyticsHelper.php:197
+#: helpers/helper.php:295
+msgid "User information is required."
+msgstr ""
+
+#: helpers/analyticsHelper.php:201
 msgid "Users Info"
 msgstr "用户信息"
 
-#: helpers/plugnmeet-help-texts.php:165
+#: helpers/plugnmeet-help-texts.php:164
 msgid "Users with this role join as attendees: regular participants whose permissions are limited by the room features and default lock settings."
 msgstr "拥有此角色的用户作为参与者加入：通常参与者，权限受限于房间功能和默认锁定设置。"
 
-#: helpers/plugnmeet-help-texts.php:164
+#: helpers/plugnmeet-help-texts.php:163
 msgid "Users with this role join as moderators and can manage the session: mute or lock participants, control recordings, polls and breakout rooms."
 msgstr "拥有此角色的用户作为版主加入，可以管理会议：静音或锁定参与者，控制录音、投票和分组讨论。"
 
-#: helpers/aiSummaryHelper.php:535
+#: helpers/aiSummaryHelper.php:582
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:203
 msgid "Verdict"
 msgstr ""
@@ -2899,23 +3274,23 @@ msgstr ""
 msgid "Video Codec"
 msgstr "视频编解码器"
 
-#: admin/class-plugnmeet-admin.php:150
+#: admin/class-plugnmeet-admin.php:152
 msgid "View"
 msgstr "景观"
 
-#: helpers/helper.php:1377
+#: helpers/helper.php:1576
 msgid "Voice"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:112
+#: helpers/plugnmeet-help-texts.php:110
 msgid "Voice the AI agent speaks with. Must be a voice available on your plugNmeet server. Leave empty to use the server default voice."
 msgstr ""
 
-#: helpers/analyticsHelper.php:393
+#: helpers/analyticsHelper.php:397
 msgid "Voted Poll Count"
 msgstr "投票计票数"
 
-#: helpers/aiSummaryHelper.php:491
+#: helpers/aiSummaryHelper.php:538
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:121
 msgid "Votes"
 msgstr ""
@@ -2924,37 +3299,37 @@ msgstr ""
 msgid "Waiting room"
 msgstr ""
 
-#: helpers/helper.php:772
+#: helpers/helper.php:920
 msgid "Waiting room message"
 msgstr "等候室消息"
 
-#: helpers/aiSummaryHelper.php:340
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:287
+#: helpers/aiSummaryHelper.php:371
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:354
 msgid "Warm up"
 msgstr ""
 
-#: helpers/ajaxHelper.php:319
+#: helpers/ajaxHelper.php:323
 msgid "We couldn't find the item you're trying to delete. Please try again."
 msgstr "我们找不到你想删除的那个物品。请再试一次。"
 
-#: helpers/ajaxHelper.php:209 helpers/ajaxHelper.php:247
-#: helpers/ajaxHelper.php:285
+#: helpers/ajaxHelper.php:213 helpers/ajaxHelper.php:251
+#: helpers/ajaxHelper.php:289
 msgid "We couldn't find the item you're trying to download. Please try again."
 msgstr "我们找不到你想下载的那个物品。请再试一次。"
 
-#: helpers/ajaxHelper.php:397
+#: helpers/ajaxHelper.php:401
 msgid "We couldn't find the recording you're trying to delete. Please try again."
 msgstr "我们找不到你想删除的录音。请再试一次。"
 
-#: helpers/ajaxHelper.php:361
+#: helpers/ajaxHelper.php:365
 msgid "We couldn't find the recording you're trying to download. Please try again."
 msgstr "我们找不到你想下载的录音。请再试一次。"
 
-#: helpers/ajaxHelper.php:95 helpers/ajaxHelper.php:142
+#: helpers/ajaxHelper.php:99 helpers/ajaxHelper.php:146
 msgid "We couldn't find the room you're looking for. Please check the link and try again."
 msgstr "我们找不到你要找的房间。请查看链接并重新尝试。"
 
-#: helpers/ajaxHelper.php:484
+#: helpers/ajaxHelper.php:488
 msgid "We couldn't find the room you're trying to join. Please check the link and try again."
 msgstr "我们找不到你想加入的那个房间。请查看链接并重新尝试。"
 
@@ -2966,7 +3341,7 @@ msgstr ""
 msgid "Web Conference + AI"
 msgstr ""
 
-#: helpers/analyticsHelper.php:391
+#: helpers/analyticsHelper.php:395
 msgid "Webcam Enabled Duration"
 msgstr "摄像头支持时长"
 
@@ -2974,7 +3349,7 @@ msgstr "摄像头支持时长"
 msgid "Webcam Resolution"
 msgstr "网络摄像头分辨率"
 
-#: helpers/analyticsHelper.php:390
+#: helpers/analyticsHelper.php:394
 msgid "Webcam Status Changes"
 msgstr "摄像头状态变更"
 
@@ -2994,7 +3369,7 @@ msgstr "参与者加入后可以做什么。"
 msgid "What this AI session is about, in 200 characters or less. The agent uses it to keep the conversation on topic and to remind participants what the session is for."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:365
+#: helpers/aiSummaryHelper.php:373
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:282
 msgid "What was covered"
 msgstr ""
@@ -3003,7 +3378,7 @@ msgstr ""
 msgid "When enabled, the AI agent only answers within the allowed subtopics and declines requests that fall outside them. When disabled, it can follow the participant but reminds them of the session topic."
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:183
+#: helpers/plugnmeet-help-texts.php:182
 msgid "When enabled, the microphone track is fully stopped while muted instead of just being silenced, so no audio data is sent while muted."
 msgstr "启用时，麦克风轨道在静音时完全停止，而不是静音，所以静音时不会发送音频数据。"
 
@@ -3019,7 +3394,7 @@ msgstr "启用后，系统会为每个连接创建一个新的ID，使同一用�
 msgid "Where the session stopped"
 msgstr ""
 
-#: helpers/plugnmeet-help-texts.php:233
+#: helpers/plugnmeet-help-texts.php:232
 msgid "Where the tools of MCP server %d are available: AI agent only, AI text chat only, or shared between both."
 msgstr ""
 
@@ -3028,15 +3403,15 @@ msgstr ""
 msgid "Whiteboard"
 msgstr ""
 
-#: helpers/analyticsHelper.php:394
+#: helpers/analyticsHelper.php:398
 msgid "Whiteboard Annotated Count"
 msgstr "白板注释计数"
 
-#: helpers/analyticsHelper.php:262
+#: helpers/analyticsHelper.php:266
 msgid "Whiteboard Files"
 msgstr "白板文件"
 
-#: helpers/analyticsHelper.php:395
+#: helpers/analyticsHelper.php:399
 msgid "Whiteboard Files Count"
 msgstr "白板文件数量"
 
@@ -3044,27 +3419,27 @@ msgstr "白板文件数量"
 msgid "Workspace activity"
 msgstr ""
 
-#: helpers/analyticsHelper.php:106 helpers/analyticsHelper.php:122
-#: helpers/analyticsHelper.php:288 helpers/analyticsHelper.php:326
-#: helpers/helper.php:331 helpers/helper.php:346 helpers/helper.php:361
-#: helpers/helper.php:376 helpers/helper.php:391 helpers/helper.php:406
-#: helpers/helper.php:421 helpers/helper.php:436 helpers/helper.php:451
-#: helpers/helper.php:466 helpers/helper.php:481 helpers/helper.php:496
-#: helpers/helper.php:523 helpers/helper.php:538 helpers/helper.php:553
-#: helpers/helper.php:568 helpers/helper.php:595 helpers/helper.php:610
-#: helpers/helper.php:637 helpers/helper.php:652 helpers/helper.php:679
-#: helpers/helper.php:706 helpers/helper.php:733 helpers/helper.php:760
-#: helpers/helper.php:792 helpers/helper.php:824 helpers/helper.php:851
-#: helpers/helper.php:878 helpers/helper.php:905 helpers/helper.php:920
-#: helpers/helper.php:935 helpers/helper.php:950 helpers/helper.php:977
-#: helpers/helper.php:992 helpers/helper.php:1007 helpers/helper.php:1034
-#: helpers/helper.php:1050 helpers/helper.php:1065 helpers/helper.php:1080
-#: helpers/helper.php:1097 helpers/helper.php:1114 helpers/helper.php:1130
-#: helpers/helper.php:1147 helpers/helper.php:1535 helpers/helper.php:2091
-#: helpers/helper.php:2106 helpers/helper.php:2121 helpers/helper.php:2136
-#: helpers/helper.php:2151 helpers/helper.php:2166 helpers/helper.php:2181
-#: helpers/helper.php:2196 helpers/helper.php:2211 helpers/helper.php:2226
-#: helpers/aiSummaryHelper.php:506 admin/class-plugnmeet-settings-page.php:607
+#: helpers/analyticsHelper.php:110 helpers/analyticsHelper.php:126
+#: helpers/analyticsHelper.php:292 helpers/analyticsHelper.php:330
+#: helpers/helper.php:479 helpers/helper.php:494 helpers/helper.php:509
+#: helpers/helper.php:524 helpers/helper.php:539 helpers/helper.php:554
+#: helpers/helper.php:569 helpers/helper.php:584 helpers/helper.php:599
+#: helpers/helper.php:614 helpers/helper.php:629 helpers/helper.php:644
+#: helpers/helper.php:671 helpers/helper.php:686 helpers/helper.php:701
+#: helpers/helper.php:716 helpers/helper.php:743 helpers/helper.php:758
+#: helpers/helper.php:785 helpers/helper.php:800 helpers/helper.php:827
+#: helpers/helper.php:854 helpers/helper.php:881 helpers/helper.php:908
+#: helpers/helper.php:940 helpers/helper.php:972 helpers/helper.php:999
+#: helpers/helper.php:1026 helpers/helper.php:1053 helpers/helper.php:1068
+#: helpers/helper.php:1083 helpers/helper.php:1098 helpers/helper.php:1125
+#: helpers/helper.php:1140 helpers/helper.php:1155 helpers/helper.php:1182
+#: helpers/helper.php:1198 helpers/helper.php:1213 helpers/helper.php:1228
+#: helpers/helper.php:1245 helpers/helper.php:1262 helpers/helper.php:1278
+#: helpers/helper.php:1295 helpers/helper.php:1681 helpers/helper.php:2231
+#: helpers/helper.php:2246 helpers/helper.php:2261 helpers/helper.php:2276
+#: helpers/helper.php:2291 helpers/helper.php:2306 helpers/helper.php:2321
+#: helpers/helper.php:2336 helpers/helper.php:2351 helpers/helper.php:2366
+#: helpers/aiSummaryHelper.php:553 admin/class-plugnmeet-settings-page.php:607
 #: admin/class-plugnmeet-settings-page.php:662
 #: admin/class-plugnmeet-settings-page.php:717
 #: admin/class-plugnmeet-settings-page.php:773
@@ -3072,464 +3447,82 @@ msgstr ""
 msgid "Yes"
 msgstr "是的"
 
-#: helpers/ajaxHelper.php:748
+#: helpers/ajaxHelper.php:752
 msgid "You are not allowed to search users."
 msgstr ""
 
-#: admin/class-plugnmeet-admin.php:202
+#: admin/class-plugnmeet-admin.php:206
 msgid "You can select up to 32 users."
 msgstr ""
 
-#: helpers/ajaxHelper.php:647 helpers/ajaxHelper.php:682
+#: helpers/helper.php:287
+msgid "You can't remove yourself."
+msgstr ""
+
+#: helpers/ajaxHelper.php:651 helpers/ajaxHelper.php:686
 msgid "You do not have permission to join this room."
 msgstr "您没有权限加入此房间。"
 
-#: helpers/ajaxHelper.php:214 helpers/ajaxHelper.php:252
-#: helpers/ajaxHelper.php:290 helpers/ajaxHelper.php:324
-#: helpers/ajaxHelper.php:439
+#: helpers/ajaxHelper.php:218 helpers/ajaxHelper.php:256
+#: helpers/ajaxHelper.php:294 helpers/ajaxHelper.php:328
+#: helpers/ajaxHelper.php:443
 msgid "You do not have permission to perform this action."
 msgstr "你没有权限执行此操作。"
 
-#: helpers/ajaxHelper.php:147
+#: helpers/ajaxHelper.php:151
 msgid "You do not have permission to view this page."
 msgstr "您无权查看本页面。"
 
-#: helpers/ajaxHelper.php:434
+#: helpers/helper.php:231
+msgid "You have already voted in this poll."
+msgstr ""
+
+#: helpers/ajaxHelper.php:438
 msgid "You must select at least two recordings to merge."
 msgstr "你必须至少选择两个录音进行合并。"
 
-#: helpers/ajaxHelper.php:540
+#: helpers/ajaxHelper.php:544
 msgid "Your account is not on the allowed participant list for this AI session."
 msgstr ""
 
-#: helpers/ajaxHelper.php:83 helpers/ajaxHelper.php:130
-#: helpers/ajaxHelper.php:200 helpers/ajaxHelper.php:234
-#: helpers/ajaxHelper.php:272 helpers/ajaxHelper.php:310
-#: helpers/ajaxHelper.php:350 helpers/ajaxHelper.php:387
-#: helpers/ajaxHelper.php:424 helpers/ajaxHelper.php:471
-#: helpers/ajaxHelper.php:755
+#: helpers/helper.php:197
+msgid "Your analytics request could not be validated."
+msgstr ""
+
+#: helpers/helper.php:247
+msgid "Your answer cannot exceed 500 characters."
+msgstr ""
+
+#: helpers/helper.php:202
+msgid "Your artifact request could not be validated."
+msgstr ""
+
+#: helpers/helper.php:216
+msgid "Your file request could not be validated."
+msgstr ""
+
+#: helpers/helper.php:252
+msgid "Your recording request could not be validated."
+msgstr ""
+
+#: helpers/helper.php:270
+msgid "Your request could not be validated."
+msgstr ""
+
+#: helpers/ajaxHelper.php:87 helpers/ajaxHelper.php:134
+#: helpers/ajaxHelper.php:204 helpers/ajaxHelper.php:238
+#: helpers/ajaxHelper.php:276 helpers/ajaxHelper.php:314
+#: helpers/ajaxHelper.php:354 helpers/ajaxHelper.php:391
+#: helpers/ajaxHelper.php:428 helpers/ajaxHelper.php:475
+#: helpers/ajaxHelper.php:759
 msgid "Your session has expired. Please refresh the page and try again."
 msgstr "会话已过期。请刷新页面后重试。"
 
-#: admin/class-plugnmeet-admin.php:597
+#: admin/class-plugnmeet-admin.php:601
 msgid "Your uploads folder is not reachable at a public https:// URL on port 443, so uploaded knowledge files cannot be downloaded by the plugNmeet server. Use public https knowledge URLs instead."
 msgstr ""
 
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:25
 msgid "—"
-msgstr ""
-
-#: helpers/helper.php:1289
-msgid "Avatar ID (optional)"
-msgstr ""
-
-#: helpers/helper.php:1281
-msgid "Talking avatar"
-msgstr ""
-
-#: helpers/helper.php:1282
-msgid "Show the AI agent as a lip-synced talking avatar during the session. Avatar video minutes are limited by the session duration and billed separately."
-msgstr ""
-
-#: helpers/plugnmeet-help-texts.php:115
-msgid "Provider specific avatar or face ID for this room. Leave empty to use the site default."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The analytics file could not be deleted."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The download link could not be created."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The analytics could not be fetched."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Your analytics request could not be validated."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The analytics file could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The artifact could not be deleted."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Deleting this artifact type is not allowed."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The artifacts could not be fetched."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Your artifact request could not be validated."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The artifact does not have a downloadable file."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This artifact type is not downloadable."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The artifact could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "API key is invalid"
-msgstr ""
-
-#: helpers/helper.php
-msgid "API key is missing"
-msgstr ""
-
-#: helpers/helper.php
-msgid "Room-Id header is missing"
-msgstr ""
-
-#: helpers/helper.php
-msgid "Hash signature could not be verified"
-msgstr ""
-
-#: helpers/helper.php
-msgid "Hash signature is missing"
-msgstr ""
-
-#: helpers/helper.php
-msgid "The uploaded file parts could not be found. Please upload the file again."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The file could not be converted."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The file path is missing."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The document link is not a valid URL."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The file path is not valid."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Your file request could not be validated."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The file could not be finalized. Please try again."
-msgstr ""
-
-#: helpers/helper.php
-msgid "No file was received."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The file could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Only the presenter can perform this task."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The file is larger than the maximum allowed size."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This file type is not allowed."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Something went wrong. Please try again."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The file could not be uploaded. Please try again."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Another whiteboard file upload is already in progress for this room."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Error occurred"
-msgstr ""
-
-#: helpers/helper.php
-msgid "You have already voted in this poll."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Poll duration cannot exceed 60 minutes."
-msgstr ""
-
-#: helpers/helper.php
-msgid "A poll must have at least two options."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Please select an option before submitting."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Only admin can perform this task."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Only admin can view other users' selections."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Please enter text for every option."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This poll is closed."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Poll ID is required."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Poll not found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Please enter your question."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Quiz polls must have at least one correct answer."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Room ID is required."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Please enter your answer before submitting."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Your answer cannot exceed 500 characters."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Both user ID and poll ID are required."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Results will be available once the poll is closed."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The recording could not be deleted."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The recordings could not be fetched."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Your recording request could not be validated."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Only rtmp and rtmps URLs are allowed."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The maximum number of concurrent recorder tasks has been reached."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The maximum allowed storage capacity has been exceeded."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The recordings could not be merged."
-msgstr ""
-
-#: helpers/helper.php
-msgid "A recording merge is already in progress for this room."
-msgstr ""
-
-#: helpers/helper.php
-msgid "At least two recordings are required to merge."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The recording could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The recording request could not be completed. Please try again."
-msgstr ""
-
-#: helpers/helper.php
-msgid "One or more of the requested recordings could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The room information is missing, so the recording task cannot be started."
-msgstr ""
-
-#: helpers/helper.php
-msgid "An RTMP URL is required to start RTMP streaming."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Another recording request is already in progress. Please wait a moment and try again."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The recording could not be updated."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The room could not be ended. Please try again."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This feature is not enabled for this room."
-msgstr ""
-
-#: helpers/helper.php
-msgid "A live stream is already running for this room."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Your request could not be validated."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Only http and https URLs are allowed."
-msgstr ""
-
-#: helpers/helper.php
-msgid "No active room found"
-msgstr ""
-
-#: helpers/helper.php
-msgid "No administrator is online in the room."
-msgstr ""
-
-#: helpers/helper.php
-msgid "No user is online in the room."
-msgstr ""
-
-#: helpers/helper.php
-msgid "No room found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "Too many pre-assigned breakout rooms."
-msgstr ""
-
-#: helpers/helper.php
-msgid "A user is pre-assigned to multiple breakout rooms."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The requested room does not match your session."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This room ID is not allowed."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The room ID is missing."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This room is not active."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The room could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "SIP dial-in is already enabled for this room."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The user could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "You can't remove yourself."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The user ID may only contain letters, numbers, '-' and '_'."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This name is reserved and can't be used."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This user ID is reserved and can't be used."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This meeting has ended."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The room information could not be found."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This meeting is not running."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The room session does not match your session."
-msgstr ""
-
-#: helpers/helper.php
-msgid "User information is required."
-msgstr ""
-
-#: helpers/helper.php
-msgid "This user is not online."
-msgstr ""
-
-#: helpers/helper.php
-msgid "The meeting is full. You cannot join at this time."
-msgstr ""
-
-#: admin/class-plugnmeet-admin.php
-msgid "No artifacts found"
-msgstr ""
-
-#: admin/partials/plugnmeet-admin-display-recordings.php
-msgid "Please select a room to view recordings."
-msgstr ""
-
-#: admin/partials/plugnmeet-admin-display-artifacts.php
-msgid "Please select a room to view artifacts."
-msgstr ""
-
-#. translators: %s: the raw error message returned by the plugNmeet server.
-#: helpers/helper.php
-#, php-format
-msgid "Server message: %s"
 msgstr ""
 
