@@ -63,6 +63,9 @@ $paged         = isset( $_GET['paged'] ) ? sanitize_text_field( $_GET['paged'] )
                 <th class="pnm-ai-report-center"><?php echo __( 'Prompt tokens', 'plugnmeet' ); ?></th>
                 <th class="pnm-ai-report-center"><?php echo __( 'Completion tokens', 'plugnmeet' ); ?></th>
                 <th class="pnm-ai-report-center"><?php echo __( 'Total tokens', 'plugnmeet' ); ?></th>
+                <?php if ( ! empty( $context['usage_breakdown_has_text_items'] ) ) : ?>
+                    <th class="pnm-ai-report-center"><?php echo __( 'Text items', 'plugnmeet' ); ?></th>
+                <?php endif; ?>
                 <?php if ( ! empty( $context['usage_breakdown_has_audio'] ) ) : ?>
                     <th class="pnm-ai-report-center"><?php echo __( 'Billed audio', 'plugnmeet' ); ?></th>
                 <?php endif; ?>
@@ -75,6 +78,9 @@ $paged         = isset( $_GET['paged'] ) ? sanitize_text_field( $_GET['paged'] )
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $usage_row['prompt_tokens'] ); ?></td>
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $usage_row['completion_tokens'] ); ?></td>
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $usage_row['total_tokens'] ); ?></td>
+                    <?php if ( ! empty( $context['usage_breakdown_has_text_items'] ) ) : ?>
+                        <td class="pnm-ai-report-center"><?php echo $usage_row['has_text_items'] ? esc_html( number_format_i18n( $usage_row['text_items'] ) ) : '—'; ?></td>
+                    <?php endif; ?>
                     <?php if ( ! empty( $context['usage_breakdown_has_audio'] ) ) : ?>
                         <td class="pnm-ai-report-center"><?php echo esc_html( $usage_row['audio_formatted'] ?: '—' ); ?></td>
                     <?php endif; ?>
@@ -87,6 +93,9 @@ $paged         = isset( $_GET['paged'] ) ? sanitize_text_field( $_GET['paged'] )
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $context['usage_breakdown_totals']['prompt_tokens'] ); ?></td>
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $context['usage_breakdown_totals']['completion_tokens'] ); ?></td>
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $context['usage_breakdown_totals']['total_tokens'] ); ?></td>
+                <?php if ( ! empty( $context['usage_breakdown_has_text_items'] ) ) : ?>
+                    <td class="pnm-ai-report-center"><?php echo number_format_i18n( $context['usage_breakdown_totals']['text_items'] ); ?></td>
+                <?php endif; ?>
                 <?php if ( ! empty( $context['usage_breakdown_has_audio'] ) ) : ?>
                     <td class="pnm-ai-report-center"><?php echo esc_html( $context['usage_breakdown_totals']['audio_formatted'] ); ?></td>
                 <?php endif; ?>

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 21:20+0000\n"
+"POT-Creation-Date: 2026-12-20 19:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -50,7 +50,7 @@ msgid ""
 "%d knowledge URLs cannot be read by the plugNmeet server and will be skipped."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:349
+#: helpers/aiSummaryHelper.php:357
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:25
 msgid "%d min"
 msgstr ""
@@ -105,7 +105,7 @@ msgstr ""
 msgid "A user is pre-assigned to multiple breakout rooms."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:379
+#: helpers/aiSummaryHelper.php:387
 msgid "Accuracy"
 msgstr ""
 
@@ -117,12 +117,12 @@ msgstr ""
 msgid "Activate waiting room"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:367
+#: helpers/aiSummaryHelper.php:375
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:322
 msgid "Active activity at stop"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:708
+#: helpers/aiSummaryHelper.php:725
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:373
 msgid "Activity"
 msgstr ""
@@ -146,7 +146,7 @@ msgid ""
 "client load is set to Local."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:345
+#: helpers/aiSummaryHelper.php:353
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:15
 msgid "Agent"
 msgstr ""
@@ -179,7 +179,7 @@ msgstr ""
 msgid "AI Agent & Autonomous Session Settings"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:383
+#: admin/class-plugnmeet-room-page.php:393
 msgid "AI Agent Avatar Usage"
 msgstr ""
 
@@ -187,7 +187,7 @@ msgstr ""
 msgid "AI agent only"
 msgstr ""
 
-#: helpers/ajaxHelper.php:738 admin/class-plugnmeet-room-page.php:380
+#: helpers/ajaxHelper.php:738 admin/class-plugnmeet-room-page.php:390
 msgid "AI Agent Usage"
 msgstr ""
 
@@ -200,7 +200,7 @@ msgstr ""
 msgid "AI Avatar (BYOK)"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:673
+#: helpers/aiSummaryHelper.php:690
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:297
 msgid "AI did"
 msgstr ""
@@ -209,11 +209,11 @@ msgstr ""
 msgid "AI Session Report"
 msgstr ""
 
-#: helpers/ajaxHelper.php:735 admin/class-plugnmeet-room-page.php:377
+#: helpers/ajaxHelper.php:735 admin/class-plugnmeet-room-page.php:387
 msgid "AI Session Summary"
 msgstr ""
 
-#: helpers/ajaxHelper.php:741 admin/class-plugnmeet-room-page.php:386
+#: helpers/ajaxHelper.php:741 admin/class-plugnmeet-room-page.php:396
 msgid "AI Session Transcript"
 msgstr ""
 
@@ -538,7 +538,7 @@ msgstr ""
 msgid "Artifact Details"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:203
+#: admin/class-plugnmeet-room-page.php:204
 #: admin/partials/plugnmeet-admin-display-artifacts.php:37
 msgid "Artifact ID"
 msgstr ""
@@ -609,13 +609,13 @@ msgstr ""
 msgid "Avatar authorization header"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:390 helpers/aiSummaryHelper.php:478
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:447
+#: helpers/aiSummaryHelper.php:398 helpers/aiSummaryHelper.php:495
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:456
 msgid "Avatar duration"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:391 helpers/aiSummaryHelper.php:480
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:448
+#: helpers/aiSummaryHelper.php:399 helpers/aiSummaryHelper.php:497
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:457
 msgid "Avatar estimated cost"
 msgstr ""
 
@@ -627,12 +627,12 @@ msgstr ""
 msgid "Avatar provider"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:474
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:443
+#: helpers/aiSummaryHelper.php:491
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:452
 msgid "Avatar usage"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:384
+#: helpers/aiSummaryHelper.php:392
 msgid "Average pronunciation score"
 msgstr ""
 
@@ -691,13 +691,13 @@ msgstr ""
 msgid "Beyond Presence"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:395 helpers/aiSummaryHelper.php:438
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:408
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:67
+#: helpers/aiSummaryHelper.php:407 helpers/aiSummaryHelper.php:451
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:411
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:70
 msgid "Billed audio"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:403
+#: helpers/aiSummaryHelper.php:415
 msgid "Billing note"
 msgstr ""
 
@@ -732,7 +732,7 @@ msgstr ""
 msgid "Candidate Interview & Skill Assessment"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:238
+#: admin/class-plugnmeet-room-page.php:240
 msgid "Character Count Usage"
 msgstr ""
 
@@ -801,28 +801,28 @@ msgid ""
 "all tools."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:663
+#: helpers/aiSummaryHelper.php:680
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:291
 msgid "Completed activities"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:434
+#: helpers/aiSummaryHelper.php:446
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:405
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:64
 msgid "Completion tokens"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:642
+#: helpers/aiSummaryHelper.php:659
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:245
 msgid "Concept"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:356
+#: helpers/aiSummaryHelper.php:364
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:32
 msgid "Concepts mastered"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:357
+#: helpers/aiSummaryHelper.php:365
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:33
 msgid "Concepts practiced"
 msgstr ""
@@ -858,16 +858,16 @@ msgstr ""
 msgid "Copyright text"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:378
+#: helpers/aiSummaryHelper.php:386
 msgid "Correct answers"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:520
+#: helpers/aiSummaryHelper.php:537
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:120
 msgid "Correct option"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:522
+#: helpers/aiSummaryHelper.php:539
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:122
 msgid "Correct votes"
 msgstr ""
@@ -877,7 +877,7 @@ msgid "Created"
 msgstr ""
 
 #: helpers/analyticsHelper.php:242 helpers/analyticsHelper.php:272
-#: admin/class-plugnmeet-room-page.php:206
+#: admin/class-plugnmeet-room-page.php:207
 msgid "Created At"
 msgstr ""
 
@@ -943,7 +943,7 @@ msgid ""
 "or you can end the current session to apply it immediately."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:828 admin/class-plugnmeet-room-page.php:282
+#: helpers/aiSummaryHelper.php:845 admin/class-plugnmeet-room-page.php:284
 msgid "Delegated model"
 msgstr ""
 
@@ -1003,12 +1003,12 @@ msgstr ""
 msgid "Download Excel"
 msgstr ""
 
-#: helpers/analyticsHelper.php:386 helpers/aiSummaryHelper.php:349
+#: helpers/analyticsHelper.php:386 helpers/aiSummaryHelper.php:357
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:24
 msgid "Duration"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:231
+#: admin/class-plugnmeet-room-page.php:233
 msgid "Duration Usage"
 msgstr ""
 
@@ -1163,7 +1163,7 @@ msgstr ""
 msgid "Encrypt media streams between participants."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:351
+#: helpers/aiSummaryHelper.php:359
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:19
 msgid "End reason"
 msgstr ""
@@ -1172,7 +1172,7 @@ msgstr ""
 msgid "End-to-end encryption"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:348
+#: helpers/aiSummaryHelper.php:356
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:18
 msgid "Ended at"
 msgstr ""
@@ -1193,18 +1193,18 @@ msgstr ""
 msgid "Error occurred"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:218
-#: admin/class-plugnmeet-room-page.php:232
-#: admin/class-plugnmeet-room-page.php:239
+#: admin/class-plugnmeet-room-page.php:219
+#: admin/class-plugnmeet-room-page.php:234
+#: admin/class-plugnmeet-room-page.php:241
 msgid "Estimated Cost"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:440
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:410
+#: helpers/aiSummaryHelper.php:453
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:413
 msgid "Estimated cost"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:383
+#: helpers/aiSummaryHelper.php:391
 msgid "Evaluations"
 msgstr ""
 
@@ -1213,7 +1213,7 @@ msgstr ""
 msgid "Evaluations: %1$d · Average pronunciation score: %2$d"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:368
+#: helpers/aiSummaryHelper.php:376
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:325
 msgid "Exact stopping point"
 msgstr ""
@@ -1226,12 +1226,12 @@ msgstr ""
 msgid "Expand all"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:610
+#: helpers/aiSummaryHelper.php:627
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:175
 msgid "Expected"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:561
+#: helpers/aiSummaryHelper.php:578
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:199
 msgid "Expected text"
 msgstr ""
@@ -1268,7 +1268,7 @@ msgstr ""
 msgid "File Name"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:212
+#: admin/class-plugnmeet-room-page.php:213
 msgid "File Size"
 msgstr ""
 
@@ -1325,15 +1325,15 @@ msgstr ""
 msgid "Google Gemini"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:567
+#: helpers/aiSummaryHelper.php:584
 msgid "Grammar issues"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:399 helpers/aiSummaryHelper.php:493
+#: helpers/aiSummaryHelper.php:411 helpers/aiSummaryHelper.php:510
 msgid "Grand total"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:462
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:471
 msgid "Grand total estimated cost"
 msgstr ""
 
@@ -1350,7 +1350,7 @@ msgstr ""
 msgid "Header Color"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:609
+#: helpers/aiSummaryHelper.php:626
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:174
 msgid "Heard"
 msgstr ""
@@ -1423,14 +1423,14 @@ msgstr ""
 msgid "ID"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:831 admin/class-plugnmeet-room-page.php:285
+#: helpers/aiSummaryHelper.php:848 admin/class-plugnmeet-room-page.php:287
 msgid "Image reading (vision)"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:184 helpers/aiSummaryHelper.php:295
-#: admin/class-plugnmeet-room-page.php:220
-#: admin/class-plugnmeet-room-page.php:234
-#: admin/class-plugnmeet-room-page.php:241
+#: helpers/aiSummaryHelper.php:189 helpers/aiSummaryHelper.php:303
+#: admin/class-plugnmeet-room-page.php:221
+#: admin/class-plugnmeet-room-page.php:236
+#: admin/class-plugnmeet-room-page.php:243
 msgid "Included"
 msgstr ""
 
@@ -1467,7 +1467,7 @@ msgid ""
 "explain complex concepts, and facilitate discussion."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:563
+#: helpers/aiSummaryHelper.php:580
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:201
 msgid "Intended text"
 msgstr ""
@@ -1517,7 +1517,7 @@ msgstr ""
 msgid "Joined At"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:359
+#: helpers/aiSummaryHelper.php:367
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:35
 msgid "Key terms"
 msgstr ""
@@ -1534,7 +1534,7 @@ msgstr ""
 msgid "Knowledge URLs"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:560
+#: helpers/aiSummaryHelper.php:577
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:198
 msgid "Language"
 msgstr ""
@@ -1550,15 +1550,15 @@ msgstr ""
 #: helpers/plugnmeet-help-texts.php:109
 msgid ""
 "Language the AI agent speaks, explains and writes in, as a code such as en-"
-"US. Leave empty to use English."
+"US. Leave empty to use en-US."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:386
+#: helpers/aiSummaryHelper.php:394
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:163
 msgid "Languages"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:366
+#: helpers/aiSummaryHelper.php:374
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:319
 msgid "Last completed activity"
 msgstr ""
@@ -1751,7 +1751,7 @@ msgid ""
 "disabled, the room fields are hidden and no sources are sent to the server."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:354
+#: helpers/aiSummaryHelper.php:362
 msgid "Mastery level"
 msgstr ""
 
@@ -1808,7 +1808,7 @@ msgstr ""
 msgid "Meeting date"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:140
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:149
 msgid "Meeting Summary"
 msgstr ""
 
@@ -1828,7 +1828,7 @@ msgstr ""
 msgid "Mic Status Changes"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:213
+#: admin/class-plugnmeet-room-page.php:214
 msgid "MIME Type"
 msgstr ""
 
@@ -1898,7 +1898,7 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:360
+#: helpers/aiSummaryHelper.php:368
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:83
 msgid "Narrative summary"
 msgstr ""
@@ -1907,16 +1907,16 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:370
+#: helpers/aiSummaryHelper.php:378
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:357
 msgid "Next concrete action"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:362
+#: helpers/aiSummaryHelper.php:370
 msgid "Next session focus"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:699
+#: helpers/aiSummaryHelper.php:716
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:349
 msgid "Next session plan"
 msgstr ""
@@ -1941,7 +1941,7 @@ msgstr ""
 #: helpers/helper.php:2250 helpers/helper.php:2265 helpers/helper.php:2280
 #: helpers/helper.php:2295 helpers/helper.php:2310 helpers/helper.php:2325
 #: helpers/helper.php:2340 helpers/helper.php:2355 helpers/helper.php:2370
-#: helpers/aiSummaryHelper.php:536 admin/class-plugnmeet-settings-page.php:607
+#: helpers/aiSummaryHelper.php:553 admin/class-plugnmeet-settings-page.php:607
 #: admin/class-plugnmeet-settings-page.php:662
 #: admin/class-plugnmeet-settings-page.php:717
 #: admin/class-plugnmeet-settings-page.php:773
@@ -2006,7 +2006,7 @@ msgstr ""
 msgid "Notepad Status Count"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:642
+#: helpers/aiSummaryHelper.php:659
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:204
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:247
 msgid "Notes"
@@ -2016,17 +2016,17 @@ msgstr ""
 msgid "Number of rooms"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:707
+#: helpers/aiSummaryHelper.php:724
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:372
 msgid "Objective"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:612
+#: helpers/aiSummaryHelper.php:629
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:177
 msgid "Occurrences"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:352
+#: helpers/aiSummaryHelper.php:360
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:20
 msgid "Off-topic redirects"
 msgstr ""
@@ -2063,7 +2063,7 @@ msgstr ""
 msgid "Only the presenter can perform this task."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:369
+#: helpers/aiSummaryHelper.php:377
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:330
 msgid "Open questions and loops"
 msgstr ""
@@ -2123,7 +2123,7 @@ msgstr ""
 msgid "Options"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:706
+#: helpers/aiSummaryHelper.php:723
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:371
 msgid "Order"
 msgstr ""
@@ -2139,21 +2139,21 @@ msgstr ""
 msgid "Other features"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:675
+#: helpers/aiSummaryHelper.php:692
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:299
 msgid "Outcome"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:353
+#: helpers/aiSummaryHelper.php:361
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:53
 msgid "Overall score"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:385
+#: helpers/aiSummaryHelper.php:393
 msgid "Overall verdict"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:338
+#: helpers/aiSummaryHelper.php:346
 msgid "Overview"
 msgstr ""
 
@@ -2161,7 +2161,7 @@ msgstr ""
 msgid "Page"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:355
+#: helpers/aiSummaryHelper.php:363
 msgid "Participation"
 msgstr ""
 
@@ -2170,7 +2170,7 @@ msgstr ""
 msgid "Participation: %s"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:523
+#: helpers/aiSummaryHelper.php:540
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:123
 msgid "Passed"
 msgstr ""
@@ -2192,7 +2192,7 @@ msgstr ""
 msgid "Permission"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:562
+#: helpers/aiSummaryHelper.php:579
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:200
 msgid "Phonetic heard"
 msgstr ""
@@ -2312,7 +2312,7 @@ msgstr ""
 msgid "Private Chat Messages"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:637
+#: helpers/aiSummaryHelper.php:654
 msgid "Progress Log"
 msgstr ""
 
@@ -2320,17 +2320,17 @@ msgstr ""
 msgid "Progress log"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:433
+#: helpers/aiSummaryHelper.php:445
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:404
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:63
 msgid "Prompt tokens"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:830 admin/class-plugnmeet-room-page.php:284
+#: helpers/aiSummaryHelper.php:847 admin/class-plugnmeet-room-page.php:286
 msgid "Pronunciation assessment"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:566
+#: helpers/aiSummaryHelper.php:583
 msgid "Pronunciation issues"
 msgstr ""
 
@@ -2376,12 +2376,12 @@ msgstr ""
 msgid "Push high-quality streams via OBS/RTMP/WHIP."
 msgstr ""
 
-#: helpers/analyticsHelper.php:240 helpers/aiSummaryHelper.php:519
+#: helpers/analyticsHelper.php:240 helpers/aiSummaryHelper.php:536
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:119
 msgid "Question"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:511
+#: helpers/aiSummaryHelper.php:528
 msgid "Quiz"
 msgstr ""
 
@@ -2393,7 +2393,7 @@ msgstr ""
 msgid "Quiz polls must have at least one correct answer."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:377
+#: helpers/aiSummaryHelper.php:385
 msgid "Quizzes"
 msgstr ""
 
@@ -2437,7 +2437,7 @@ msgstr ""
 msgid "Recordings"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:603
+#: helpers/aiSummaryHelper.php:620
 msgid "Recurring pronunciation issues"
 msgstr ""
 
@@ -2479,7 +2479,7 @@ msgstr ""
 msgid "Results will be available once the poll is closed."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:432
+#: helpers/aiSummaryHelper.php:444
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:403
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:62
 #: admin/partials/form-parts/permission.php:81
@@ -2494,7 +2494,7 @@ msgstr ""
 msgid "Room access per WordPress role."
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:102
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:111
 msgid "Room Analytics"
 msgstr ""
 
@@ -2531,7 +2531,7 @@ msgstr ""
 msgid "Room Host Page"
 msgstr ""
 
-#: helpers/analyticsHelper.php:361 admin/class-plugnmeet-room-page.php:204
+#: helpers/analyticsHelper.php:361 admin/class-plugnmeet-room-page.php:205
 msgid "Room ID"
 msgstr ""
 
@@ -2595,7 +2595,7 @@ msgstr ""
 msgid "RTMP Status Count"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:361
+#: helpers/aiSummaryHelper.php:369
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:88
 msgid "Rubric notes"
 msgstr ""
@@ -2611,7 +2611,7 @@ msgid ""
 "agent always runs, so this option is not shown."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:564
+#: helpers/aiSummaryHelper.php:581
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:202
 msgid "Score"
 msgstr ""
@@ -2646,7 +2646,7 @@ msgstr ""
 msgid "See Excel Report"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:608
+#: helpers/aiSummaryHelper.php:625
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:173
 msgid "Segment"
 msgstr ""
@@ -2690,7 +2690,7 @@ msgstr ""
 msgid "Server Settings"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:827 admin/class-plugnmeet-room-page.php:281
+#: helpers/aiSummaryHelper.php:844 admin/class-plugnmeet-room-page.php:283
 msgid "Session"
 msgstr ""
 
@@ -2781,7 +2781,7 @@ msgstr ""
 msgid "Speaking rate"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:547
+#: helpers/aiSummaryHelper.php:564
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:148
 msgid "Speech evaluation"
 msgstr ""
@@ -2802,12 +2802,12 @@ msgstr ""
 msgid "Start AI Session"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:347
+#: helpers/aiSummaryHelper.php:355
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:17
 msgid "Started at"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:642
+#: helpers/aiSummaryHelper.php:659
 #: admin/class-plugnmeet-rooms-list-table.php:93
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:246
 msgid "Status"
@@ -2825,17 +2825,17 @@ msgstr ""
 msgid "Strict topic enforcement"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:358
+#: helpers/aiSummaryHelper.php:366
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:34
 msgid "Struggled with"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:343 helpers/aiSummaryHelper.php:559
+#: helpers/aiSummaryHelper.php:351 helpers/aiSummaryHelper.php:576
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:197
 msgid "Student"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:674
+#: helpers/aiSummaryHelper.php:691
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:298
 msgid "Student did"
 msgstr ""
@@ -2854,7 +2854,7 @@ msgid ""
 "subtopic of the session topic."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:371 helpers/aiSummaryHelper.php:709
+#: helpers/aiSummaryHelper.php:379 helpers/aiSummaryHelper.php:726
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:361
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:374
 msgid "Success criteria"
@@ -2868,7 +2868,7 @@ msgstr ""
 msgid "Successfully updated room data"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:829 admin/class-plugnmeet-room-page.php:283
+#: helpers/aiSummaryHelper.php:846 admin/class-plugnmeet-room-page.php:285
 msgid "Summaries"
 msgstr ""
 
@@ -2880,7 +2880,7 @@ msgstr ""
 msgid "Summary instructions"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:672
+#: helpers/aiSummaryHelper.php:689
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:296
 msgid "Surface"
 msgstr ""
@@ -2895,6 +2895,12 @@ msgstr ""
 
 #: helpers/helper.php:1424
 msgid "Talking avatar"
+msgstr ""
+
+#: helpers/aiSummaryHelper.php:403 helpers/aiSummaryHelper.php:448
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:408
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:67
+msgid "Text items"
 msgstr ""
 
 #: helpers/plugnmeet-help-texts.php:44
@@ -3382,12 +3388,12 @@ msgstr ""
 msgid "This user is not online."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:611
+#: helpers/aiSummaryHelper.php:628
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:176
 msgid "Tip"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:671
+#: helpers/aiSummaryHelper.php:688
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:295
 msgid "Title"
 msgstr ""
@@ -3397,7 +3403,7 @@ msgstr ""
 msgid "Token mismatched"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:217
+#: admin/class-plugnmeet-room-page.php:218
 msgid "Token Usage"
 msgstr ""
 
@@ -3405,7 +3411,7 @@ msgstr ""
 msgid "Too many pre-assigned breakout rooms."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:346
+#: helpers/aiSummaryHelper.php:354
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:16
 msgid "Topic"
 msgstr ""
@@ -3425,9 +3431,9 @@ msgid ""
 "the session topic."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:461
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:429
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:86
+#: helpers/aiSummaryHelper.php:477
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:435
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:92
 msgid "Total"
 msgstr ""
 
@@ -3435,7 +3441,7 @@ msgstr ""
 msgid "Total artifacts"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:373
+#: helpers/aiSummaryHelper.php:381
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:29
 msgid "Total cost"
 msgstr ""
@@ -3448,7 +3454,7 @@ msgstr ""
 msgid "Total recordings"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:372 helpers/aiSummaryHelper.php:435
+#: helpers/aiSummaryHelper.php:380 helpers/aiSummaryHelper.php:447
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:28
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:406
 #: admin/partials/plugnmeet-admin-display-artifact-details.php:65
@@ -3463,12 +3469,12 @@ msgstr ""
 msgid "Transcription, chat translation and AI tools."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:350
+#: helpers/aiSummaryHelper.php:358
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:27
 msgid "Turns"
 msgstr ""
 
-#: admin/class-plugnmeet-room-page.php:205
+#: admin/class-plugnmeet-room-page.php:206
 #: admin/partials/plugnmeet-admin-display-artifacts.php:40
 msgid "Type"
 msgstr ""
@@ -3479,7 +3485,7 @@ msgid ""
 "Complete a practice example"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:364
+#: helpers/aiSummaryHelper.php:372
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:340
 msgid "Unfinished subtopics"
 msgstr ""
@@ -3519,7 +3525,7 @@ msgstr ""
 msgid "Upload/Select image"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:423
+#: helpers/aiSummaryHelper.php:435
 msgid "Usage"
 msgstr ""
 
@@ -3528,9 +3534,9 @@ msgstr ""
 msgid "Usage breakdown"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:403 helpers/aiSummaryHelper.php:500
-#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:469
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:97
+#: helpers/aiSummaryHelper.php:415 helpers/aiSummaryHelper.php:517
+#: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:478
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:106
 msgid ""
 "Usage marked as included ran on your own provider key and is billed by that "
 "provider, not by plugNmeet."
@@ -3557,12 +3563,12 @@ msgstr ""
 msgid "Used"
 msgstr ""
 
-#: admin/partials/plugnmeet-admin-display-artifact-details.php:115
+#: admin/partials/plugnmeet-admin-display-artifact-details.php:124
 msgid "User Analytics"
 msgstr ""
 
 #: helpers/analyticsHelper.php:382 helpers/analyticsHelper.php:383
-#: helpers/analyticsHelper.php:384 helpers/aiSummaryHelper.php:344
+#: helpers/analyticsHelper.php:384 helpers/aiSummaryHelper.php:352
 msgid "User ID"
 msgstr ""
 
@@ -3591,7 +3597,7 @@ msgid ""
 "lock participants, control recordings, polls and breakout rooms."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:565
+#: helpers/aiSummaryHelper.php:582
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:203
 msgid "Verdict"
 msgstr ""
@@ -3618,7 +3624,7 @@ msgstr ""
 msgid "Voted Poll Count"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:521
+#: helpers/aiSummaryHelper.php:538
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:121
 msgid "Votes"
 msgstr ""
@@ -3631,7 +3637,7 @@ msgstr ""
 msgid "Waiting room message"
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:363
+#: helpers/aiSummaryHelper.php:371
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:354
 msgid "Warm up"
 msgstr ""
@@ -3706,7 +3712,7 @@ msgid ""
 "session is for."
 msgstr ""
 
-#: helpers/aiSummaryHelper.php:365
+#: helpers/aiSummaryHelper.php:373
 #: admin/partials/plugnmeet-admin-display-artifact-ai-summary.php:282
 msgid "What was covered"
 msgstr ""
@@ -3793,7 +3799,7 @@ msgstr ""
 #: helpers/helper.php:2246 helpers/helper.php:2261 helpers/helper.php:2276
 #: helpers/helper.php:2291 helpers/helper.php:2306 helpers/helper.php:2321
 #: helpers/helper.php:2336 helpers/helper.php:2351 helpers/helper.php:2366
-#: helpers/aiSummaryHelper.php:536 admin/class-plugnmeet-settings-page.php:607
+#: helpers/aiSummaryHelper.php:553 admin/class-plugnmeet-settings-page.php:607
 #: admin/class-plugnmeet-settings-page.php:662
 #: admin/class-plugnmeet-settings-page.php:717
 #: admin/class-plugnmeet-settings-page.php:773

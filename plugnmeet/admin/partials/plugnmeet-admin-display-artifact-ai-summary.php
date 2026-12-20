@@ -404,6 +404,9 @@ $ai_groups = array(
                 <th class="pnm-ai-report-center"><?php echo __( 'Prompt tokens', 'plugnmeet' ); ?></th>
                 <th class="pnm-ai-report-center"><?php echo __( 'Completion tokens', 'plugnmeet' ); ?></th>
                 <th class="pnm-ai-report-center"><?php echo __( 'Total tokens', 'plugnmeet' ); ?></th>
+                <?php if ( ! empty( $ai['has_usage_text_items'] ) ) : ?>
+                    <th class="pnm-ai-report-center"><?php echo __( 'Text items', 'plugnmeet' ); ?></th>
+                <?php endif; ?>
                 <?php if ( ! empty( $ai['has_usage_audio'] ) ) : ?>
                     <th class="pnm-ai-report-center"><?php echo __( 'Billed audio', 'plugnmeet' ); ?></th>
                 <?php endif; ?>
@@ -417,6 +420,9 @@ $ai_groups = array(
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai_usage['prompt_tokens'] ); ?></td>
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai_usage['completion_tokens'] ); ?></td>
                     <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai_usage['total_tokens'] ); ?></td>
+                    <?php if ( ! empty( $ai['has_usage_text_items'] ) ) : ?>
+                        <td class="pnm-ai-report-center"><?php echo esc_html( $ai_usage['text_items_formatted'] ?: '—' ); ?></td>
+                    <?php endif; ?>
                     <?php if ( ! empty( $ai['has_usage_audio'] ) ) : ?>
                         <td class="pnm-ai-report-center"><?php echo esc_html( $ai_usage['audio_formatted'] ?: '—' ); ?></td>
                     <?php endif; ?>
@@ -430,6 +436,9 @@ $ai_groups = array(
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai['total_prompt_tokens'] ); ?></td>
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai['total_completion_tokens'] ); ?></td>
                 <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai['total_tokens'] ); ?></td>
+                <?php if ( ! empty( $ai['has_usage_text_items'] ) ) : ?>
+                    <td class="pnm-ai-report-center"><?php echo number_format_i18n( $ai['usage_total_text_items'] ); ?></td>
+                <?php endif; ?>
                 <?php if ( ! empty( $ai['has_usage_audio'] ) ) : ?>
                     <td class="pnm-ai-report-center"><?php echo esc_html( $ai['usage_total_audio_formatted'] ); ?></td>
                 <?php endif; ?>

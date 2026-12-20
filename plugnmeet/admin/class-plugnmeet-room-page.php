@@ -195,6 +195,7 @@ class Plugnmeet_RoomPage {
                 'details'                 => [],
                 'has_usage_breakdown'     => false,
                 'usage_breakdown'         => [],
+                'usage_breakdown_has_text_items' => false,
                 'usage_breakdown_has_audio' => false,
                 'has_usage_billing_note'  => false,
         ];
@@ -222,6 +223,7 @@ class Plugnmeet_RoomPage {
                 $breakdown                                = $this->build_usage_breakdown( (array) $usage->getBreakdown() );
                 $context['has_usage_breakdown']           = $breakdown['has_rows'];
                 $context['usage_breakdown']               = $breakdown['rows'];
+                $context['usage_breakdown_has_text_items'] = $breakdown['has_text_items'];
                 $context['usage_breakdown_has_audio']     = $breakdown['has_audio'];
                 $context['usage_breakdown_totals']        = $breakdown['totals'];
                 $context['has_usage_billing_note']        = ! $usage->hasTotalTokensEstimatedCost();
@@ -289,19 +291,22 @@ class Plugnmeet_RoomPage {
         $prompt     = 0;
         $completion = 0;
         $audio_ms   = 0;
+        $text_items = 0;
 
         foreach ( $labels as $role => $label ) {
             $row_prompt     = (int) ( $breakdown[ $role . '_prompt_tokens' ] ?? 0 );
             $row_completion = (int) ( $breakdown[ $role . '_completion_tokens' ] ?? 0 );
             $row_audio      = 0;
+            $row_text_items = 0;
 
             if ( 'session' === $role ) {
-                $row_audio = (int) ( $breakdown['audio_millis'] ?? 0 );
+                $row_audio      = (int) ( $breakdown['audio_millis'] ?? 0 );
+                $row_text_items = (int) ( $breakdown['text_items'] ?? 0 );
             } elseif ( 'speech_eval' === $role ) {
                 $row_audio = (int) ( $breakdown['speech_eval_audio_millis'] ?? 0 );
             }
 
-            if ( $row_prompt < 1 && $row_completion < 1 && $row_audio < 1 ) {
+            if ( $row_prompt < 1 && $row_completion < 1 && $row_audio < 1 && $row_text_items < 1 ) {
                 continue;
             }
 
@@ -310,6 +315,8 @@ class Plugnmeet_RoomPage {
                     'prompt_tokens'     => $row_prompt,
                     'completion_tokens' => $row_completion,
                     'total_tokens'      => $row_prompt + $row_completion,
+                    'has_text_items'    => $row_text_items > 0,
+                    'text_items'        => $row_text_items,
                     'has_audio'         => $row_audio > 0,
                     'audio_formatted'   => $row_audio > 0 ? $this->format_usage_audio( $row_audio ) : '',
             ];
@@ -317,16 +324,19 @@ class Plugnmeet_RoomPage {
             $prompt     += $row_prompt;
             $completion += $row_completion;
             $audio_ms   += $row_audio;
+            $text_items += $row_text_items;
         }
 
         return [
-                'rows'      => $rows,
-                'has_rows'  => ! empty( $rows ),
-                'has_audio' => $audio_ms > 0,
-                'totals'    => [
+                'rows'            => $rows,
+                'has_rows'        => ! empty( $rows ),
+                'has_text_items'  => $text_items > 0,
+                'has_audio'       => $audio_ms > 0,
+                'totals'          => [
                         'prompt_tokens'     => $prompt,
                         'completion_tokens' => $completion,
                         'total_tokens'      => $prompt + $completion,
+                        'text_items'        => $text_items,
                         'audio_formatted'   => $audio_ms > 0 ? $this->format_usage_audio( $audio_ms ) : '',
                 ],
         ];
