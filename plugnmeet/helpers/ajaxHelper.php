@@ -487,7 +487,14 @@ class PlugNmeetAjaxHelper {
 		$name        = $this->get_post_param( 'name' );
 		$password    = $this->get_post_param( 'password' );
 		$current_url = $this->get_post_param( 'current_url', '', 'urldecode' );
-		$current_url = sanitize_url( $current_url );
+		// Only same-site targets survive; logoutUrl has to be an absolute HTTP(S) URL on this site.
+		$current_url = '' !== $current_url ? wp_validate_redirect( $current_url, '' ) : '';
+		if ( '' === $current_url ) {
+			$current_url = home_url( '/' );
+		} elseif ( ! preg_match( '#^https?://#i', $current_url ) ) {
+			// wp_validate_redirect() keeps site-relative paths.
+			$current_url = home_url( $current_url );
+		}
 
 		if ( empty( $id ) ) {
 			$output->msg = __( "We couldn't find the room you're trying to join. Please check the link and try again.", 'plugnmeet' );
@@ -524,7 +531,7 @@ class PlugNmeetAjaxHelper {
 		}
 		$isAdmin = $roleDetermine->isAdmin;
 
-		$logoutUrl = ! empty( $current_url ) ? add_query_arg( 'pnm-returned', 'true', $current_url ) : '';
+		$logoutUrl = add_query_arg( 'pnm-returned', 'true', $current_url );
 
 		$connect          = new plugNmeetConnect( $this->setting_params );
 		$isRoomActive     = false;

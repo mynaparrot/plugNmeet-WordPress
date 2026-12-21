@@ -168,7 +168,7 @@ class Plugnmeet_AnalyticsHelper {
 
 		$writer     = new Xlsx( $spreadsheet );
 		$upload_dir = wp_upload_dir();
-		$filename   = 'plugnmeet_analytics_' . $this->artifact_id . '.xlsx';
+		$filename   = 'plugnmeet_analytics_' . sanitize_file_name( $this->artifact_id ) . '.xlsx';
 		$path       = $upload_dir['path'] . '/' . $filename;
 		$writer->save( $path );
 

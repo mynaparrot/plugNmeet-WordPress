@@ -216,7 +216,7 @@ class Plugnmeet_Admin {
         if ( $notice = get_transient( 'plugnmeet_admin_notice' ) ) {
             ?>
             <div class="notice notice-<?php echo esc_attr( $notice['type'] ); ?> is-dismissible">
-                <p><?php echo $notice['message']; ?></p>
+                <p><?php echo wp_kses( $notice['message'], array( 'br' => array() ) ); ?></p>
             </div>
             <?php
             delete_transient( 'plugnmeet_admin_notice' );
@@ -294,7 +294,7 @@ class Plugnmeet_Admin {
         $output->status = false;
         $output->msg    = __( 'Token mismatched', 'plugnmeet' );
 
-        if ( ! wp_verify_nonce( $_REQUEST['nonce'], 'ajax_admin' ) ) {
+        if ( ! current_user_can( 'manage_options' ) || ! wp_verify_nonce( $_REQUEST['nonce'], 'ajax_admin' ) ) {
             wp_send_json( $output );
         }
 
@@ -304,67 +304,145 @@ class Plugnmeet_Admin {
             $client_download_url = "https://github.com/mynaparrot/plugNmeet-client/releases/latest/download/client.zip";
         }
 
+        require_once ABSPATH . 'wp-admin/includes/file.php';
+        global $wp_filesystem;
+        if ( ! is_object( $wp_filesystem ) ) {
+            WP_Filesystem();
+        }
+
+        // Without filesystem access nothing can be staged, so the active client stays untouched.
+        if ( ! is_object( $wp_filesystem ) ) {
+            $this->send_client_update_error( __( "Can't write file", "plugnmeet" ) );
+        }
+
+        if ( ! class_exists( 'ZipArchive' ) ) {
+            $this->send_client_update_error( __( "Unzip failed", "plugnmeet" ) );
+        }
+
         $response = wp_remote_get( $client_download_url, array(
                 "timeout" => 60
         ) );
 
         if ( is_wp_error( $response ) ) {
-            $output->msg = $response->errors;
-            wp_send_json( $output );
+            $this->send_client_update_error( $response->get_error_message() );
         }
 
-        $data          = wp_remote_retrieve_body( $response );
-        $clientZipFile = get_temp_dir() . "client.zip";
-        $file          = fopen( $clientZipFile, "w+" );
-
-        if ( ! $file ) {
-            $output->msg = __( "Can't write file", "plugnmeet" );
-            wp_send_json( $output );
+        $client_zip_file = wp_tempnam( 'plugnmeet-client.zip' );
+        if ( ! $client_zip_file || ! $wp_filesystem->put_contents( $client_zip_file, wp_remote_retrieve_body( $response ) ) ) {
+            $this->send_client_update_error( __( "Can't write file", "plugnmeet" ), (string) $client_zip_file );
         }
-        fputs( $file, $data );
-        fclose( $file );
 
         $zip = new ZipArchive;
-        $res = $zip->open( $clientZipFile );
-        if ( $res === true ) {
-            $extractPath = PLUGNMEET_ROOT_PATH . "/public/";
-            // for safety let's delete client first
-            $this->deleteDir( $extractPath . "client" );
-
-            $zip->extractTo( $extractPath );
-            $zip->close();
-            unlink( $clientZipFile );
-
-            $output->status = true;
-            $output->msg    = __( "Updated client successfully", "plugnmeet" );
-            $output->type   = 'success';
-        } else {
-            $output->msg  = __( "Unzip failed", "plugnmeet" );
-            $output->type = 'error';
+        if ( true !== $zip->open( $client_zip_file ) ) {
+            $this->send_client_update_error( __( "Unzip failed", "plugnmeet" ), $client_zip_file );
         }
+
+        $has_client_dir = false;
+        for ( $i = 0; $i < $zip->numFiles; $i ++ ) {
+            $entry = $zip->getNameIndex( $i );
+            // Refuse archives holding anything but plain relative entry paths.
+            if ( false === $entry || ! $this->is_safe_archive_entry( $entry ) ) {
+                $zip->close();
+                $this->send_client_update_error( __( "Unzip failed", "plugnmeet" ), $client_zip_file );
+            }
+            if ( 0 === strpos( str_replace( '\\', '/', $entry ), 'client/' ) ) {
+                $has_client_dir = true;
+            }
+        }
+        $zip->close();
+
+        if ( ! $has_client_dir ) {
+            $this->send_client_update_error( __( "Unzip failed", "plugnmeet" ), $client_zip_file );
+        }
+
+        $public_dir  = trailingslashit( PLUGNMEET_ROOT_PATH . '/public' );
+        $staging_dir = $public_dir . '.plugnmeet-client-staging-' . wp_generate_password( 16, false, false );
+
+        if ( ! $wp_filesystem->mkdir( $staging_dir ) ) {
+            $this->send_client_update_error( __( "Can't write file", "plugnmeet" ), $client_zip_file );
+        }
+
+        $extracted = unzip_file( $client_zip_file, $staging_dir );
+        wp_delete_file( $client_zip_file );
+        $client_zip_file = '';
+
+        if ( is_wp_error( $extracted ) ) {
+            $this->send_client_update_error( __( "Unzip failed", "plugnmeet" ), '', $staging_dir );
+        }
+
+        $staged_client = $staging_dir . '/client';
+        $live_client   = $public_dir . 'client';
+
+        // The client page loads its assets from client/dist/assets, so a staged client needs it too.
+        if ( ! $wp_filesystem->is_dir( $staged_client . '/dist/assets' ) ) {
+            $this->send_client_update_error( __( "Unzip failed", "plugnmeet" ), '', $staging_dir );
+        }
+
+        $backup_dir = $public_dir . '.plugnmeet-client-backup-' . wp_generate_password( 16, false, false );
+        $had_client = $wp_filesystem->is_dir( $live_client );
+
+        if ( $had_client && ! $wp_filesystem->move( $live_client, $backup_dir, false ) ) {
+            $this->send_client_update_error( __( "Can't write file", "plugnmeet" ), '', $staging_dir );
+        }
+
+        if ( ! $wp_filesystem->move( $staged_client, $live_client, false ) ) {
+            if ( $had_client ) {
+                // Put the previous client back so the site keeps working.
+                $wp_filesystem->move( $backup_dir, $live_client, false );
+            }
+            $this->send_client_update_error( __( "Can't write file", "plugnmeet" ), '', $staging_dir );
+        }
+
+        if ( $had_client ) {
+            $wp_filesystem->delete( $backup_dir, true );
+        }
+        $this->cleanup_client_update( '', $staging_dir );
+
+        $output->status = true;
+        $output->msg    = __( "Updated client successfully", "plugnmeet" );
+        $output->type   = 'success';
 
         wp_send_json( $output );
     }
 
-    private function deleteDir( $dirPath ) {
-        if ( ! is_dir( $dirPath ) ) {
-            return;
+    private function send_client_update_error( $message, $zip_file = '', $staging_dir = '' ) {
+        $this->cleanup_client_update( $zip_file, $staging_dir );
+
+        $output         = new stdClass();
+        $output->status = false;
+        $output->msg    = $message;
+        $output->type   = 'error';
+
+        wp_send_json( $output );
+    }
+
+    private function cleanup_client_update( $zip_file, $staging_dir ) {
+        if ( $zip_file ) {
+            wp_delete_file( $zip_file );
         }
-        if ( substr( $dirPath, strlen( $dirPath ) - 1, 1 ) != '/' ) {
-            $dirPath .= '/';
+
+        global $wp_filesystem;
+        if ( $staging_dir && is_object( $wp_filesystem ) && $wp_filesystem->is_dir( $staging_dir ) ) {
+            $wp_filesystem->delete( $staging_dir, true );
         }
-        $it    = new RecursiveDirectoryIterator( $dirPath, RecursiveDirectoryIterator::SKIP_DOTS );
-        $files = new RecursiveIteratorIterator( $it,
-                RecursiveIteratorIterator::CHILD_FIRST );
-        foreach ( $files as $file ) {
-            if ( $file->isDir() ) {
-                rmdir( $file->getRealPath() );
-            } else {
-                unlink( $file->getRealPath() );
+    }
+
+    private function is_safe_archive_entry( $entry ) {
+        $entry = str_replace( '\\', '/', (string) $entry );
+        if ( '' === $entry || false !== strpos( $entry, "\0" ) ) {
+            return false;
+        }
+        if ( '/' === substr( $entry, 0, 1 ) || preg_match( '#^[a-zA-Z]:#', $entry ) ) {
+            return false;
+        }
+
+        foreach ( explode( '/', $entry ) as $segment ) {
+            if ( '..' === $segment ) {
+                return false;
             }
         }
 
-        rmdir( $dirPath );
+        return true;
     }
 
     private function sanitize_value( $value, ?callable $sanitizer = null ) {
@@ -391,7 +469,7 @@ class Plugnmeet_Admin {
         $output->status = false;
         $output->url    = '';
 
-        if ( ! wp_verify_nonce( $_REQUEST['nonce'], 'save_room_data' ) ) {
+        if ( ! current_user_can( 'manage_options' ) || ! wp_verify_nonce( $_REQUEST['nonce'], 'save_room_data' ) ) {
             set_transient( 'plugnmeet_admin_notice', array(
                     'type'    => 'error',
                     'message' => __( 'Token mismatched', 'plugnmeet' ),
@@ -744,7 +822,7 @@ class Plugnmeet_Admin {
         $output         = new stdClass();
         $output->status = false;
 
-        if ( ! wp_verify_nonce( $_REQUEST['nonce'], 'ajax_admin' ) ) {
+        if ( ! current_user_can( 'manage_options' ) || ! wp_verify_nonce( $_REQUEST['nonce'], 'ajax_admin' ) ) {
             set_transient( 'plugnmeet_admin_notice', array(
                     'type'    => 'error',
                     'message' => __( 'Token mismatched', 'plugnmeet' ),

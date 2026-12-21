@@ -442,15 +442,19 @@ class Plugnmeet_RoomPage {
         return $fields_values;
     }
 
-    public function getRoomById( $id ) {
+    public function getRoomById( $id, $published_only = false ) {
         global $wpdb;
         if ( ! $id ) {
             return null;
         }
 
-        return $wpdb->get_row( $wpdb->prepare(
-                "SELECT * FROM " . $wpdb->prefix . "plugnmeet_rooms WHERE id = %d",
-                $id
-        ) );
+        $sql  = "SELECT * FROM " . $wpdb->prefix . "plugnmeet_rooms WHERE id = %d";
+        $args = array( $id );
+        if ( $published_only ) {
+            $sql    .= " AND published = %s";
+            $args[] = '1';
+        }
+
+        return $wpdb->get_row( $wpdb->prepare( $sql, $args ) );
     }
 }

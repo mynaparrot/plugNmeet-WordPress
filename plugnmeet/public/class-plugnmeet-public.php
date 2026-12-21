@@ -146,9 +146,15 @@ class Plugnmeet_Public {
 				$query->is_home     = false;
 				$query->is_archive  = false;
 
-				// Fetch and store room info
+				// Fetch and store room info. Only administrators may preview unpublished rooms.
 				global $wpdb;
-				$this->current_room_info = $wpdb->get_row( $wpdb->prepare( "SELECT * FROM " . $wpdb->prefix . "plugnmeet_rooms WHERE room_id = %s", $room_uuid ) );
+				$sql  = "SELECT * FROM " . $wpdb->prefix . "plugnmeet_rooms WHERE room_id = %s";
+				$args = array( $room_uuid );
+				if ( ! current_user_can( 'manage_options' ) ) {
+					$sql    .= " AND published = %s";
+					$args[] = '1';
+				}
+				$this->current_room_info = $wpdb->get_row( $wpdb->prepare( $sql, $args ) );
 			}
 		}
 	}
@@ -195,8 +201,12 @@ class Plugnmeet_Public {
 			require PLUGNMEET_ROOT_PATH . "/admin/class-plugnmeet-room-page.php";
 		}
 
-		$class         = new Plugnmeet_RoomPage();
-		$roomInfo      = $class->getRoomById( $id );
+		$class    = new Plugnmeet_RoomPage();
+		$roomInfo = $class->getRoomById( $id, ! current_user_can( 'manage_options' ) );
+		if ( ! $roomInfo ) {
+			wp_die( __( 'no room found', 'plugnmeet' ), '', array( 'response' => 404 ) );
+		}
+
 		$room_metadata = json_decode( $roomInfo->room_metadata, true );
 		[ $jsFiles, $cssFiles, $assetsPath, $serverUrl, $client_error ] = $this->getClientFiles();
 
@@ -370,7 +380,7 @@ class Plugnmeet_Public {
 		}
 
 		$class    = new Plugnmeet_RoomPage();
-		$roomInfo = $class->getRoomById( $roomId );
+		$roomInfo = $class->getRoomById( $roomId, ! current_user_can( 'manage_options' ) );
 
 		if ( ! $roomInfo ) {
 			return __( 'no room found', 'plugnmeet' );
