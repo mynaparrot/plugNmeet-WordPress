@@ -1,5 +1,26 @@
 # Changelog
 
+## [2.3.0](https://github.com/mynaparrot/plugNmeet-WordPress/compare/v2.2.9...v2.3.0) (2026-12-21)
+
+
+### Features
+
+* 1-on-1 AI agent ([fa526d1](https://github.com/mynaparrot/plugNmeet-WordPress/commit/fa526d10d335cc7246f1383a8d7ae783e40d07f0))
+
+
+### Bug Fixes
+
+* added separate `Agent workspace tools` section ([21ffbd1](https://github.com/mynaparrot/plugNmeet-WordPress/commit/21ffbd14c8a84c64a24c72f36257f8dc7c03352e))
+* **AI:** save and submit previous_session_context with details ([dab3553](https://github.com/mynaparrot/plugNmeet-WordPress/commit/dab35531c58783bf9f83878580476f656ab17ae6))
+* bump SDK ([1213e19](https://github.com/mynaparrot/plugNmeet-WordPress/commit/1213e19b55b66718a0b00f75abade01f43978439))
+* display `text_items` info ([50cad4a](https://github.com/mynaparrot/plugNmeet-WordPress/commit/50cad4ab1d084b61c1be5dd507be0d4c9ace2b0c))
+* display server error message as well ([a4fd8fd](https://github.com/mynaparrot/plugNmeet-WordPress/commit/a4fd8fd07031d281e9d7c62789f515c62f87ff63))
+* harden recording permissions and plugin security ([bbbbdad](https://github.com/mynaparrot/plugNmeet-WordPress/commit/bbbbdad833ebb46be6c4029b12ab071e181e5c00))
+* new Crowdin updates ([#93](https://github.com/mynaparrot/plugNmeet-WordPress/issues/93)) ([96d4f02](https://github.com/mynaparrot/plugNmeet-WordPress/commit/96d4f02718ae7956e9ed7e56414a24c1a0d01edc))
+* removed confusing string ([e404ca4](https://github.com/mynaparrot/plugNmeet-WordPress/commit/e404ca42db57c327dfa86262fdbd2105fdf3dbc4))
+* removed unnecessary fields ([ee091eb](https://github.com/mynaparrot/plugNmeet-WordPress/commit/ee091ebd9b7b6e4d89fbb55df16b29efcaa02df1))
+* whitelist client-supplied permission keys in recording download checks (reported by Zen) ([bfc2e1b](https://github.com/mynaparrot/plugNmeet-WordPress/commit/bfc2e1b2fc2e1594ef43a53c38c46431685caa04))
+
 ## [2.2.9](https://github.com/mynaparrot/plugNmeet-WordPress/compare/v2.2.8...v2.2.9) (2026-11-05)
 
 
