@@ -13,6 +13,7 @@ return array(
     'Psr\\SimpleCache\\' => array($vendorDir . '/psr/simple-cache/src'),
     'Psr\\Http\\Message\\' => array($vendorDir . '/psr/http-message/src', $vendorDir . '/psr/http-factory/src'),
     'Psr\\Http\\Client\\' => array($vendorDir . '/psr/http-client/src'),
+    'PhpOffice\\WMF\\' => array($vendorDir . '/phpoffice/wmf/src/WMF'),
     'PhpOffice\\PhpSpreadsheet\\' => array($vendorDir . '/phpoffice/phpspreadsheet/src/PhpSpreadsheet'),
     'Mynaparrot\\Plugnmeet\\' => array($vendorDir . '/mynaparrot/plugnmeet-sdk/src'),
     'Mynaparrot\\PlugnmeetProto\\' => array($vendorDir . '/mynaparrot/plugnmeet-sdk/src/gen/Mynaparrot/PlugnmeetProto'),
