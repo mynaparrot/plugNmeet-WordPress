@@ -361,6 +361,11 @@ class PlugNmeetAjaxHelper {
 		$roomId      = $this->get_post_param( 'roomId' );
 		$role        = $this->get_post_param( 'role', 'can_download' );
 
+		// Only playback may reuse this endpoint; anything else is a download check.
+		if ( ! in_array( $role, array( 'can_download', 'can_play' ), true ) ) {
+			$role = 'can_download';
+		}
+
 		if ( empty( $recordingId ) || empty( $roomId ) ) {
 			$output->msg = __( "We couldn't find the recording you're trying to download. Please try again.", 'plugnmeet' );
 			wp_send_json( $output );
@@ -719,8 +724,9 @@ class PlugNmeetAjaxHelper {
 
 	private function canAccess( $roomId, $checkFor ) {
 		$roleInfo       = $this->get_user_role_for_room( $roomId );
+		$role           = is_array( $roleInfo->role ) ? $roleInfo->role : array();
 		$output         = new stdClass();
-		$output->status = $roleInfo->status && ! empty( $roleInfo->role[ $checkFor ] );
+		$output->status = $roleInfo->status && isset( $role[ $checkFor ] ) && $role[ $checkFor ] === 'on';
 		$output->msg    = $roleInfo->msg;
 
 		if ( current_user_can( 'manage_options' ) ) {
